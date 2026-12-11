@@ -1,0 +1,39 @@
+{
+  "banks": [
+    {
+      "file": "bank-soal-21cld.json",
+      "title": "Bank Soal Simulasi Microsoft Certified Educator - Desain Pembelajaran Abad ke-21 (21CLD) Modul 1",
+      "count": 25
+    },
+    {
+      "file": "bank-soal-konstruksi-pengetahuan-hots.json",
+      "title": "Bank Soal HOTS Simulasi Microsoft Certified Educator - Dimensi Konstruksi Pengetahuan 21CLD (Modul 2)",
+      "count": 25
+    },
+    {
+      "file": "bank-soal-kolaborasi-hots.json",
+      "title": "Bank Soal HOTS Simulasi Microsoft Certified Educator - Dimensi Kolaborasi 21CLD (Modul 3)",
+      "count": 25
+    },
+    {
+      "file": "bank-soal-pemecahan-masalah-inovasi-hots.json",
+      "title": "Bank Soal HOTS Simulasi Microsoft Certified Educator - Dimensi Pemecahan Masalah dan Inovasi Dunia Nyata 21CLD (Modul 4)",
+      "count": 25
+    },
+    {
+      "file": "bank-soal-komunikasi-terampil-hots.json",
+      "title": "Bank Soal HOTS Simulasi Microsoft Certified Educator - Dimensi Komunikasi Terampil 21CLD (Modul 5)",
+      "count": 25
+    },
+    {
+      "file": "bank-soal-regulasi-diri-hots.json",
+      "title": "Bank Soal HOTS Simulasi Microsoft Certified Educator - Regulasi Diri 21CLD (Modul 6)",
+      "count": 25
+    },
+    {
+      "file": "bank-soal-tik-untuk-pembelajaran-hots.json",
+      "title": "Bank Soal HOTS Simulasi Microsoft Certified Educator - TIK untuk Pembelajaran 21CLD (Modul 7)",
+      "count": 25
+    }
+  ]
+}

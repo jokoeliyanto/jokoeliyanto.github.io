@@ -1,0 +1,361 @@
+{
+  "meta": {
+    "title": "Bank Soal Simulasi Microsoft Certified Educator - Desain Pembelajaran Abad ke-21 (21CLD) Modul 1",
+    "language": "id",
+    "total_questions": 25,
+    "source": "Modul 1: Mentransformasikan Pembelajaran dengan Desain Pembelajaran abad ke-21 (Microsoft Elevate x Mereka)",
+    "format_note": "Setiap soal memiliki 4 opsi (A-D). Field 'answer' berisi huruf opsi yang benar. Jika opsi diacak oleh aplikasi, cocokkan jawaban memakai teks opsi (options[answer]), bukan huruf."
+  },
+  "questions": [
+    {
+      "id": 1,
+      "topic": "Penelitian ITL",
+      "difficulty": "easy",
+      "question": "Praktik pengajaran inovatif yang dikembangkan dari penelitian ITL memiliki tiga cabang. Manakah yang benar?",
+      "options": {
+        "A": "Kurikulum nasional, asesmen sumatif, dan evaluasi program",
+        "B": "Pedagogi yang berpusat pada peserta didik, memperluas pembelajaran, dan integrasi TIK",
+        "C": "Konstruksi pengetahuan, kolaborasi, dan komunikasi",
+        "D": "Personalisasi, gamifikasi, dan otomatisasi"
+      },
+      "answer": "B",
+      "explanation": "Penelitian ITL menghasilkan tiga cabang praktik pengajaran inovatif: pedagogi yang berpusat pada peserta didik, memperluas pembelajaran, dan integrasi TIK."
+    },
+    {
+      "id": 2,
+      "topic": "Penelitian ITL",
+      "difficulty": "easy",
+      "question": "Kurikulum 21CLD dibangun di atas proyek penelitian internasional ITL. Apa kepanjangan ITL?",
+      "options": {
+        "A": "Integrated Technology Learning",
+        "B": "International Teaching and Literacy",
+        "C": "Interactive Teaching Laboratory",
+        "D": "Innovative Teaching and Learning"
+      },
+      "answer": "D",
+      "explanation": "ITL adalah singkatan dari Innovative Teaching and Learning."
+    },
+    {
+      "id": 3,
+      "topic": "Penelitian ITL",
+      "difficulty": "medium",
+      "question": "Apa temuan penting penelitian ITL terkait keterampilan abad ke-21 pada peserta didik?",
+      "options": {
+        "A": "Ada korelasi langsung antara tingkat keterampilan abad ke-21 dalam kegiatan pembelajaran dan tingkat keterampilan yang ditunjukkan dalam pekerjaan peserta didik",
+        "B": "Keterampilan abad ke-21 hanya berkembang pada peserta didik yang memiliki perangkat pribadi",
+        "C": "Keterampilan abad ke-21 berkembang dengan sendirinya tanpa perlu desain pembelajaran khusus",
+        "D": "Tidak ada hubungan antara desain kegiatan belajar dan keterampilan peserta didik"
+      },
+      "answer": "A",
+      "explanation": "ITL menemukan korelasi langsung: ketika pendidik memberi kesempatan berlatih keterampilan abad ke-21, peserta didik mengembangkan keterampilan tersebut. Ini menegaskan bahwa desain pembelajaran adalah elemen terpenting."
+    },
+    {
+      "id": 4,
+      "topic": "Enam Dimensi 21CLD",
+      "difficulty": "easy",
+      "question": "Berapa jumlah dimensi (keterampilan) yang menjadi kerangka 21CLD?",
+      "options": {
+        "A": "Empat",
+        "B": "Lima",
+        "C": "Enam",
+        "D": "Delapan"
+      },
+      "answer": "C",
+      "explanation": "21CLD memiliki enam dimensi: konstruksi pengetahuan, kolaborasi, pemecahan masalah dan inovasi dunia nyata, komunikasi yang terampil, regulasi diri, serta TIK untuk pembelajaran. Angka delapan adalah jumlah modul kurikulumnya."
+    },
+    {
+      "id": 5,
+      "topic": "Enam Dimensi 21CLD",
+      "difficulty": "easy",
+      "question": "Dimensi 21CLD manakah yang menuntut peserta didik melampaui menghafal informasi untuk menganalisis, menafsirkan, mensintesis, dan mengevaluasi informasi?",
+      "options": {
+        "A": "Kolaborasi",
+        "B": "Konstruksi pengetahuan",
+        "C": "Komunikasi yang terampil",
+        "D": "Regulasi diri"
+      },
+      "answer": "B",
+      "explanation": "Konstruksi pengetahuan menuntut pembelajar melampaui hafalan, lalu menerapkan pengetahuan baru dalam konteks baru dan membuat koneksi antar disiplin ilmu."
+    },
+    {
+      "id": 6,
+      "topic": "Enam Dimensi 21CLD",
+      "difficulty": "medium",
+      "question": "Pada tingkat terdalam dimensi kolaborasi, seperti apa pekerjaan peserta didik?",
+      "options": {
+        "A": "Setiap peserta didik mengerjakan bagiannya sendiri lalu digabung oleh guru",
+        "B": "Peserta didik hanya bertukar jawaban setelah selesai",
+        "C": "Pekerjaan peserta didik saling bergantung",
+        "D": "Peserta didik bekerja berpasangan tanpa pembagian tanggung jawab"
+      },
+      "answer": "C",
+      "explanation": "Kolaborasi melibatkan kerja sama, berbagi tanggung jawab, dan keputusan substantif bersama. Pada tingkat terdalam, pekerjaan peserta didik saling bergantung."
+    },
+    {
+      "id": 7,
+      "topic": "Enam Dimensi 21CLD",
+      "difficulty": "medium",
+      "question": "Dalam dimensi pemecahan masalah dan inovasi dunia nyata, seperti apa masalah yang digunakan?",
+      "options": {
+        "A": "Situasi otentik di luar konteks akademik sehingga solusi dapat diterapkan di dunia nyata",
+        "B": "Soal latihan dari buku teks dengan satu jawaban benar",
+        "C": "Studi kasus hipotetis yang hanya relevan di dalam kelas",
+        "D": "Masalah yang sudah dibahas guru langkah demi langkah"
+      },
+      "answer": "A",
+      "explanation": "Masalah harus berupa situasi otentik di luar konteks akademik dengan tantangan yang pasti bagi pelajar, sehingga solusinya dapat diterapkan di dunia nyata."
+    },
+    {
+      "id": 8,
+      "topic": "Enam Dimensi 21CLD",
+      "difficulty": "medium",
+      "question": "Pada tingkat terdalam dimensi komunikasi yang terampil, apa yang dilakukan pelajar?",
+      "options": {
+        "A": "Menyampaikan hafalan secara lisan di depan kelas",
+        "B": "Menulis jawaban singkat untuk guru",
+        "C": "Menyalin ringkasan dari sumber rujukan",
+        "D": "Menyusun komunikasi yang diperluas atau multimodal dengan bukti, ditujukan untuk audiens tertentu"
+      },
+      "answer": "D",
+      "explanation": "Komunikasi yang terampil menuntut komunikasi yang diperluas atau multimodal dengan bukti pendukung. Pada tingkat terdalam, pelajar menyusun komunikasinya untuk audiens tertentu."
+    },
+    {
+      "id": 9,
+      "topic": "Enam Dimensi 21CLD",
+      "difficulty": "medium",
+      "question": "Kegiatan belajar menuntut peserta didik mengerjakan tugas dalam waktu lama, merencanakan dengan memecah tanggung jawab, serta merevisi pekerjaan berdasarkan refleksi dan umpan balik rekan, pendidik, atau ahli. Dimensi 21CLD manakah ini?",
+      "options": {
+        "A": "Konstruksi pengetahuan",
+        "B": "Kolaborasi",
+        "C": "Regulasi diri",
+        "D": "TIK untuk pembelajaran"
+      },
+      "answer": "C",
+      "explanation": "Ciri-ciri tersebut (waktu panjang, perencanaan, revisi berdasarkan refleksi dan umpan balik) adalah inti dimensi regulasi diri."
+    },
+    {
+      "id": 10,
+      "topic": "Enam Dimensi 21CLD",
+      "difficulty": "hard",
+      "question": "Dimensi TIK untuk pembelajaran mendorong pelajar pada level yang paling mendalam untuk melakukan apa?",
+      "options": {
+        "A": "Menjadi perancang produk TIK yang digunakan orang lain",
+        "B": "Menggunakan TIK untuk mengetik tugas agar lebih rapi",
+        "C": "Mengunduh materi dari internet untuk dibaca",
+        "D": "Menggunakan TIK hanya saat presentasi guru"
+      },
+      "answer": "A",
+      "explanation": "TIK untuk pembelajaran menguji penggunaan teknologi oleh pembelajar untuk mendukung konstruksi pengetahuan dan mendorong mereka menjadi perancang produk TIK yang digunakan orang lain."
+    },
+    {
+      "id": 11,
+      "topic": "Rubrik dan Decision Tree",
+      "difficulty": "medium",
+      "question": "Seorang guru memberi kode '1' pada sebuah kegiatan belajar untuk dimensi kolaborasi. Apa arti kode tersebut?",
+      "options": {
+        "A": "Kegiatan tersebut berkualitas rendah dan harus diganti",
+        "B": "Guru gagal merancang kegiatan belajar",
+        "C": "Peserta didik mendapat nilai terendah",
+        "D": "Peserta didik tidak menggunakan dimensi kolaborasi dalam kegiatan tersebut"
+      },
+      "answer": "D",
+      "explanation": "Angka pada rubrik dan decision tree 21CLD adalah kode, bukan skor. Kode '1' hanya menunjukkan dimensi tersebut tidak digunakan, bukan penilaian kualitas kegiatan."
+    },
+    {
+      "id": 12,
+      "topic": "Rubrik dan Decision Tree",
+      "difficulty": "medium",
+      "question": "Pernyataan manakah yang paling tepat mengenai sistem penomoran pada rubrik 21CLD?",
+      "options": {
+        "A": "Angka tersebut adalah skor kualitas pengajaran guru",
+        "B": "Angka tersebut adalah kode yang menunjukkan tingkat keterampilan yang tertanam dalam kegiatan, bukan skor",
+        "C": "Angka tersebut adalah nilai yang diberikan kepada peserta didik",
+        "D": "Angka tersebut adalah peringkat sekolah"
+      },
+      "answer": "B",
+      "explanation": "Sistem penomoran 21CLD adalah kode untuk menganalisis seberapa dalam keterampilan tertanam dalam suatu kegiatan, bukan penilaian nilai atau kualitas."
+    },
+    {
+      "id": 13,
+      "topic": "Rubrik dan Decision Tree",
+      "difficulty": "easy",
+      "question": "Rubrik 21CLD terbentang dari angka berapa sampai berapa?",
+      "options": {
+        "A": "1 sampai 3",
+        "B": "0 sampai 10",
+        "C": "1 sampai 5",
+        "D": "0 sampai 100"
+      },
+      "answer": "C",
+      "explanation": "Rubrik 21CLD terbentang dari satu hingga lima, dan tiap nomor sesuai dengan tolok ukur tertentu."
+    },
+    {
+      "id": 14,
+      "topic": "Rubrik dan Decision Tree",
+      "difficulty": "hard",
+      "question": "Untuk memberi kode '2' pada dimensi konstruksi pengetahuan, kegiatan pembelajaran harus bagaimana?",
+      "options": {
+        "A": "Menuntut peserta didik mengonstruksi pengetahuan, tetapi konstruksi pengetahuan bukan persyaratan utama",
+        "B": "Tidak menuntut konstruksi pengetahuan sama sekali",
+        "C": "Menjadikan konstruksi pengetahuan persyaratan utama dan bersifat interdisipliner",
+        "D": "Meminta peserta didik menerapkan pengetahuan dalam konteks baru"
+      },
+      "answer": "A",
+      "explanation": "Kode '2' berarti kegiatan menuntut konstruksi pengetahuan, tetapi itu bukan persyaratan utama."
+    },
+    {
+      "id": 15,
+      "topic": "Rubrik dan Decision Tree",
+      "difficulty": "medium",
+      "question": "Bagaimana cara kerja decision tree 21CLD?",
+      "options": {
+        "A": "Pendidik menjawab semua pertanyaan lalu menjumlahkan jawaban 'ya'",
+        "B": "Jika jawabannya 'ya', lanjut ke pertanyaan berikutnya; jika 'tidak', berhenti dan beri kode sesuai nomor di titik itu",
+        "C": "Pendidik memilih salah satu pertanyaan secara acak",
+        "D": "Jika jawabannya 'tidak', pendidik tetap melanjutkan ke pertanyaan berikutnya"
+      },
+      "answer": "B",
+      "explanation": "Decision tree memecah ide besar dimensi menjadi pertanyaan ya/tidak. Jawaban 'ya' melanjutkan ke pertanyaan berikutnya, jawaban 'tidak' menghentikan proses dan kegiatan dikode sesuai nomor yang bersesuaian."
+    },
+    {
+      "id": 16,
+      "topic": "Rubrik dan Decision Tree",
+      "difficulty": "hard",
+      "question": "Sebuah kegiatan membutuhkan konstruksi pengetahuan, konstruksi pengetahuan adalah persyaratan utama, dan peserta didik diminta menerapkan pengetahuan dalam konteks baru. Namun kegiatan tersebut tidak bersifat interdisipliner. Berapa kode untuk dimensi konstruksi pengetahuan?",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "5",
+        "D": "4"
+      },
+      "answer": "D",
+      "explanation": "Tiga pertanyaan pertama dijawab 'ya', lalu pertanyaan keempat (interdisipliner) dijawab 'tidak'. Maka kegiatan dikode 4. Kode 5 hanya jika keempat pertanyaan dijawab 'ya'."
+    },
+    {
+      "id": 17,
+      "topic": "Anchor Lesson",
+      "difficulty": "medium",
+      "question": "Apa yang dimaksud dengan anchor lesson dalam jalur pembelajaran 21CLD?",
+      "options": {
+        "A": "Pelajaran model yang sempurna dan wajib ditiru oleh semua pendidik",
+        "B": "Pelajaran nyata yang digunakan pendidik sungguhan dan dipilih untuk merangsang diskusi seputar desain pembelajaran",
+        "C": "Pelajaran fiktif yang dibuat khusus oleh tim peneliti",
+        "D": "Soal ujian yang dipakai untuk menilai pendidik"
+      },
+      "answer": "B",
+      "explanation": "Anchor lesson adalah pelajaran nyata yang 'menjangkar' pemikiran pendidik di sekitar dimensi 21CLD. Pelajaran ini tidak dimaksudkan sebagai contoh sempurna dan tidak dinilai."
+    },
+    {
+      "id": 18,
+      "topic": "Rubrik dan Decision Tree",
+      "difficulty": "hard",
+      "question": "Mengapa tidak semua kegiatan pembelajaran perlu dikode pada tingkat tertinggi untuk setiap dimensi?",
+      "options": {
+        "A": "Karena peserta didik juga perlu berlatih bekerja mandiri, dan tingkat yang dipilih bergantung pada hasil belajar serta kebutuhan peserta didik",
+        "B": "Karena kode tertinggi terlalu sulit dicapai oleh semua guru",
+        "C": "Karena kode rendah selalu menunjukkan kegiatan yang lebih berkualitas",
+        "D": "Karena rubrik hanya berlaku untuk satu dimensi"
+      },
+      "answer": "A",
+      "explanation": "Contohnya kolaborasi: vital, tetapi kemandirian juga penting. Peserta didik perlu berlatih bekerja mandiri, bekerja sama untuk keputusan substantif, dan bekerja saling bergantung, bergantung pada hasil belajar yang diinginkan dan kebutuhan mereka."
+    },
+    {
+      "id": 19,
+      "topic": "Lingkungan Belajar Abad ke-21",
+      "difficulty": "medium",
+      "question": "Untuk menjawab tantangan dunia yang kompleks dan terhubung, lingkungan pembelajaran abad ke-21 sebaiknya didominasi oleh model apa?",
+      "options": {
+        "A": "Ceramah searah dari guru",
+        "B": "Latihan soal berulang secara individual",
+        "C": "Berbasis inkuiri",
+        "D": "Hafalan terstruktur"
+      },
+      "answer": "C",
+      "explanation": "Dalam lingkungan berbasis inkuiri, peserta didik terlibat aktif, mengambil kepemilikan atas pendidikan mereka, dan menjadi pengambil keputusan mandiri. Sekolah perlu beralih dari model individualitas ke model inkuiri kolaboratif."
+    },
+    {
+      "id": 20,
+      "topic": "Lingkungan Belajar Abad ke-21",
+      "difficulty": "medium",
+      "question": "Bagaimana pergeseran peran pendidik dalam paradigma pembelajaran abad ke-21?",
+      "options": {
+        "A": "Dari fasilitator menjadi penilai tunggal",
+        "B": "Dari perancang kegiatan menjadi pengawas kelas",
+        "C": "Dari pemberi tugas menjadi pengumpul tugas",
+        "D": "Dari sekadar sumber pengetahuan menjadi co-konstruktor pengetahuan dengan pendekatan kolaboratif"
+      },
+      "answer": "D",
+      "explanation": "Pendidik beralih dari sekadar sumber pengetahuan menjadi co-konstruktor pengetahuan bersama peserta didik, sambil terus mengembangkan diri lewat penelitian berbasis situs dan praktik reflektif."
+    },
+    {
+      "id": 21,
+      "topic": "Lingkungan Belajar Abad ke-21",
+      "difficulty": "easy",
+      "question": "Banyak lingkungan belajar saat ini dirancang pada masa revolusi industri. Apa salah satu tujuan sekolah pada masa itu?",
+      "options": {
+        "A": "Mempersiapkan anak-anak untuk hidup sebagai pekerja pabrik",
+        "B": "Mempersiapkan anak-anak menjadi pembelajar seumur hidup",
+        "C": "Mengembangkan kolaborasi global berbasis teknologi",
+        "D": "Melatih anak-anak merancang produk TIK"
+      },
+      "answer": "A",
+      "explanation": "Pada masa revolusi industri hidup lebih dapat diprediksi, dan sekolah bertujuan mempersiapkan anak-anak untuk menjadi pekerja pabrik, sehingga berbeda dari kebutuhan masyarakat abad ke-21."
+    },
+    {
+      "id": 22,
+      "topic": "Enam Dimensi 21CLD",
+      "difficulty": "medium",
+      "question": "Dalam kerangka 21CLD, apa yang dimaksud dengan 'kegiatan belajar'?",
+      "options": {
+        "A": "Hanya tugas yang dikerjakan dalam satu jam pelajaran di kelas",
+        "B": "Hanya proyek akhir semester",
+        "C": "Setiap tugas yang dilakukan peserta didik sebagai bagian dari pekerjaan terkait sekolah, baik satu periode kelas maupun waktu yang diperpanjang di dalam dan di luar sekolah",
+        "D": "Hanya tugas yang dinilai dengan angka"
+      },
+      "answer": "C",
+      "explanation": "Kegiatan belajar adalah setiap tugas yang dilakukan peserta didik sebagai bagian dari pekerjaan sekolah, baik yang selesai dalam satu periode kelas maupun yang diperpanjang dengan pekerjaan di dalam dan di luar sekolah."
+    },
+    {
+      "id": 23,
+      "topic": "Penerapan Kasus",
+      "difficulty": "hard",
+      "question": "Seorang guru meminta peserta didik menghafal daftar ibu kota negara lalu menuliskannya kembali saat kuis. Jika dikode dengan decision tree konstruksi pengetahuan, kegiatan ini paling tepat dikode berapa?",
+      "options": {
+        "A": "5",
+        "B": "1",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "B",
+      "explanation": "Kegiatan hafalan tidak menuntut konstruksi pengetahuan (analisis, interpretasi, sintesis, evaluasi). Pertanyaan pertama decision tree dijawab 'tidak', sehingga kegiatan dikode 1. Ingat, ini kode, bukan penilaian buruknya kegiatan."
+    },
+    {
+      "id": 24,
+      "topic": "Penelitian ITL",
+      "difficulty": "medium",
+      "question": "Manakah yang BUKAN ciri pedagogi yang berpusat pada peserta didik menurut penelitian ITL?",
+      "options": {
+        "A": "Pembelajaran dipersonalisasi",
+        "B": "Pembelajaran bersifat kolaboratif",
+        "C": "Pembelajaran mendorong pengaturan diri",
+        "D": "Pendidik menjadi satu-satunya sumber pengetahuan"
+      },
+      "answer": "D",
+      "explanation": "Pedagogi yang berpusat pada peserta didik berarti pembelajaran dipersonalisasi, kolaboratif, membangun pengetahuan, dan mendorong pengaturan diri."
+    },
+    {
+      "id": 25,
+      "topic": "Penelitian ITL",
+      "difficulty": "medium",
+      "question": "Manakah yang termasuk ciri 'memperluas pembelajaran' dalam penelitian ITL?",
+      "options": {
+        "A": "Pembelajaran dibatasi pada jam pelajaran di kelas",
+        "B": "Pembelajaran meluas di luar tembok sekolah sehingga ada kesempatan belajar 24/7, mendorong pemecahan masalah, dan mengembangkan pemahaman global dan budaya",
+        "C": "Pembelajaran berfokus pada penghafalan materi buku teks",
+        "D": "Pembelajaran hanya dilakukan secara individual"
+      },
+      "answer": "B",
+      "explanation": "Pembelajaran yang diperluas mendorong pemecahan masalah, meluas di luar tembok sekolah untuk kesempatan belajar 24/7, dan mengembangkan pemahaman global dan budaya."
+    }
+  ]
+}

@@ -1,0 +1,387 @@
+{
+  "meta": {
+    "title": "Bank Soal HOTS Simulasi Microsoft Certified Educator - TIK untuk Pembelajaran 21CLD (Modul 7)",
+    "language": "id",
+    "total_questions": 25,
+    "level": "HOTS - Analyze, Evaluate, Create (dengan beberapa Apply berbasis skenario)",
+    "source": "Modul 7: Memperdalam Pengalaman Pendidikan dengan 21CLD TIK untuk Dimensi Pembelajaran (Microsoft Elevate x Mereka)",
+    "format_note": "Pilihan ganda A-D. answer berisi huruf jawaban benar; explanation berisi alasan. Jika aplikasi mengacak opsi, gunakan teks options[answer] sebagai kunci, bukan posisi huruf."
+  },
+  "questions": [
+    {
+      "id": 1,
+      "topic": "Decision Tree",
+      "cognitive_level": "Analyze",
+      "difficulty": "hard",
+      "question": "Guru menampilkan simulasi virtual replikasi sel melalui proyektor. Peserta didik hanya mengamati dan mencatat hasil yang dijelaskan guru. Berdasarkan rubrik TIK untuk Pembelajaran, kode yang paling tepat adalah ...",
+      "options": {
+        "A": "Kode 1, karena peserta didik tidak menggunakan TIK secara langsung",
+        "B": "Kode 2, karena guru menggunakan perangkat digital",
+        "C": "Kode 3, karena simulasi menampilkan proses ilmiah",
+        "D": "Kode 4, karena simulasi sulit dibuat secara manual"
+      },
+      "answer": "A",
+      "explanation": "Rubrik menilai penggunaan TIK oleh peserta didik. Menonton guru mengoperasikan simulasi tidak memberi peserta didik kesempatan menggunakan TIK."
+    },
+    {
+      "id": 2,
+      "topic": "Kesempatan Menggunakan TIK",
+      "cognitive_level": "Evaluate",
+      "difficulty": "hard",
+      "question": "Siswa mengerjakan soal matematika dengan lembar kerja cetak. Guru kemudian menggunakan Word untuk memberi komentar dan melacak perubahan pada jawaban siswa. Penilaian yang paling tepat adalah ...",
+      "options": {
+        "A": "Kode 2 karena Word digunakan dalam proses penilaian",
+        "B": "Kode 1 karena peserta didik tidak memiliki kesempatan menggunakan TIK dalam kegiatan",
+        "C": "Kode 3 karena komentar digital membangun pengetahuan",
+        "D": "Kode 4 karena teknologi membantu guru"
+      },
+      "answer": "B",
+      "explanation": "Modul secara eksplisit memberi contoh penggunaan Word oleh guru untuk memberi saran dan melacak perubahan sebagai situasi ketika peserta didik tidak menggunakan TIK."
+    },
+    {
+      "id": 3,
+      "topic": "Konstruksi Pengetahuan",
+      "cognitive_level": "Analyze",
+      "difficulty": "hard",
+      "question": "Peserta didik mengetik esai sejarah yang sudah mereka tulis di kertas ke Microsoft Word. Mereka tidak mengubah struktur, menganalisis sumber, atau menyintesis gagasan. Apa alasan utama kegiatan ini belum menunjukkan konstruksi pengetahuan melalui TIK?",
+      "options": {
+        "A": "Karena Word bukan alat pembelajaran",
+        "B": "Karena mengetik ulang produk yang sudah selesai hanya mereproduksi informasi, bukan menghasilkan pemahaman baru melalui TIK",
+        "C": "Karena semua esai harus dibuat dengan PowerPoint",
+        "D": "Karena konstruksi pengetahuan hanya terjadi dalam kelompok"
+      },
+      "answer": "B",
+      "explanation": "Modul membedakan mengetik esai yang sudah ditulis (tidak mendukung konstruksi pengetahuan) dari menggunakan Word untuk mengatur dan menyintesis ide ketika menulis."
+    },
+    {
+      "id": 4,
+      "topic": "Konstruksi Pengetahuan",
+      "cognitive_level": "Evaluate",
+      "difficulty": "hard",
+      "question": "Dua kelompok menggunakan Excel. Kelompok A menjumlahkan angka dari lembar kerja. Kelompok B menganalisis pola hasil percobaan dan menarik kesimpulan berdasarkan pola tersebut. Penilaian paling tepat adalah ...",
+      "options": {
+        "A": "Keduanya sama-sama mengonstruksi pengetahuan karena memakai Excel",
+        "B": "Hanya kelompok A karena melakukan perhitungan",
+        "C": "Kelompok B menggunakan TIK untuk konstruksi pengetahuan, sedangkan kelompok A hanya melakukan perhitungan rutin",
+        "D": "Tidak satu pun karena Excel bukan perangkat analisis"
+      },
+      "answer": "C",
+      "explanation": "Rubrik menekankan penafsiran, analisis, sintesis, dan evaluasi. Modul memberi contoh penjumlahan angka sebagai bukan konstruksi pengetahuan dan analisis hasil eksperimen sebagai konstruksi pengetahuan."
+    },
+    {
+      "id": 5,
+      "topic": "Konstruksi Pengetahuan",
+      "cognitive_level": "Analyze",
+      "difficulty": "hard",
+      "question": "Siswa membuat daftar karakter dalam novel menggunakan Microsoft Whiteboard. Pada tugas berikutnya, mereka membuat diagram hubungan antarkarakter untuk menafsirkan konflik dan perkembangan cerita. Mengapa tugas kedua lebih kuat?",
+      "options": {
+        "A": "Karena Whiteboard hanya dapat digunakan untuk menggambar",
+        "B": "Karena diagram hubungan membantu siswa menafsirkan dan menganalisis hubungan gagasan, bukan sekadar mencatat informasi",
+        "C": "Karena daftar karakter tidak boleh dibuat secara digital",
+        "D": "Karena diagram otomatis merupakan produk TIK untuk publik"
+      },
+      "answer": "B",
+      "explanation": "Modul membedakan daftar karakter yang tidak mendukung konstruksi pengetahuan dengan plot/diagram karakter yang saling berhubungan."
+    },
+    {
+      "id": 6,
+      "topic": "Konstruksi Pengetahuan",
+      "cognitive_level": "Evaluate",
+      "difficulty": "hard",
+      "question": "Peserta didik membuat kolase digital yang menggabungkan karya beberapa seniman, tetapi hanya menyusun gambar tanpa menganalisis gaya atau pengaruh antar-seniman. Kesimpulan paling akurat adalah ...",
+      "options": {
+        "A": "Sudah mengonstruksi pengetahuan karena kolase merupakan produk digital",
+        "B": "Belum tentu mengonstruksi pengetahuan; penggabungan gambar saja belum menunjukkan interpretasi, analisis, sintesis, atau evaluasi",
+        "C": "Pasti Kode 5 karena menggunakan aplikasi kolase",
+        "D": "Tidak termasuk TIK karena gambar bukan teks"
+      },
+      "answer": "B",
+      "explanation": "Modul membedakan kolase gambar gabungan tanpa konstruksi pengetahuan dengan komposit yang mencerminkan gaya dan pengaruh seniman pilihan."
+    },
+    {
+      "id": 7,
+      "topic": "Konstruksi Pengetahuan",
+      "cognitive_level": "Apply",
+      "difficulty": "hard",
+      "question": "Siswa belum mempelajari konsep jumlah sudut segitiga. Mereka bereksperimen dengan kalkulator grafik, memasukkan berbagai nilai sudut, lalu membuat hipotesis tentang jumlah sudut segitiga. Mengapa penggunaan TIK mendukung konstruksi pengetahuan?",
+      "options": {
+        "A": "Siswa sedang berlatih mengetik angka",
+        "B": "Eksperimen membantu siswa membangun hipotesis dan pemahaman baru melalui eksplorasi",
+        "C": "Kalkulator grafik selalu diperlukan dalam semua pembelajaran geometri",
+        "D": "Siswa hanya menyalin rumus dari layar"
+      },
+      "answer": "B",
+      "explanation": "Modul memberi contoh ini sebagai konstruksi pengetahuan karena peserta didik belum mempelajari konsep dan menggunakan eksperimen untuk membentuk hipotesis."
+    },
+    {
+      "id": 8,
+      "topic": "Kebutuhan TIK",
+      "cognitive_level": "Evaluate",
+      "difficulty": "hard",
+      "question": "Siswa meneliti tiga berita dari koran lokal daring dan menganalisis isinya. Tujuan belajar tercapai dengan cara yang sama jika mereka menggunakan koran cetak. Pada tahap ketiga decision tree, kesimpulan yang tepat adalah ...",
+      "options": {
+        "A": "TIK diperlukan karena sumbernya berasal dari internet",
+        "B": "TIK tidak diperlukan untuk konstruksi pengetahuan tersebut karena tujuan yang sama dapat dicapai secara praktis tanpa TIK",
+        "C": "Kegiatan otomatis Kode 5 karena menganalisis berita",
+        "D": "TIK diperlukan jika siswa bekerja sendiri"
+      },
+      "answer": "B",
+      "explanation": "Modul memberi contoh membaca koran lokal daring dan menganalisis tiga cerita sebagai kegiatan konstruksi pengetahuan yang tidak membutuhkan TIK."
+    },
+    {
+      "id": 9,
+      "topic": "Kebutuhan TIK",
+      "cognitive_level": "Analyze",
+      "difficulty": "hard",
+      "question": "Siswa meneliti pemberitaan peristiwa yang sama dari tiga negara berbeda untuk membandingkan perspektif. Mengapa penggunaan internet dapat dinilai diperlukan dalam konteks ini?",
+      "options": {
+        "A": "Karena membaca berita cetak tidak pernah menghasilkan pengetahuan",
+        "B": "Karena akses ke sumber dari beberapa negara dalam konteks tugas tersebut sulit atau tidak praktis diperoleh tanpa TIK",
+        "C": "Karena semua kegiatan analisis wajib menggunakan internet",
+        "D": "Karena internet otomatis menjamin kredibilitas sumber"
+      },
+      "answer": "B",
+      "explanation": "Modul membedakan koran lokal yang dapat diganti sumber cetak dengan akses berita dari tiga negara yang difasilitasi internet."
+    },
+    {
+      "id": 10,
+      "topic": "Kebutuhan TIK",
+      "cognitive_level": "Evaluate",
+      "difficulty": "hard",
+      "question": "Peserta didik menggunakan Excel untuk menghitung total data sebelum menganalisisnya. Mereka dapat melakukan perhitungan yang sama secara praktis dengan kalkulator biasa. Bagaimana tahap kebutuhan TIK seharusnya dinilai?",
+      "options": {
+        "A": "TIK pasti diperlukan karena Excel lebih cepat",
+        "B": "TIK tidak terbukti diperlukan hanya karena digunakan; periksa apakah tujuan konstruksi pengetahuan yang sama dapat dicapai secara praktis tanpa TIK",
+        "C": "Kode 5 karena Excel menghasilkan angka",
+        "D": "Kode 1 karena kalkulator bukan komputer"
+      },
+      "answer": "B",
+      "explanation": "Modul menyebut penggunaan Excel untuk menghitung total yang akan dipakai menganalisis data sebagai contoh TIK yang tidak harus digunakan."
+    },
+    {
+      "id": 11,
+      "topic": "Kebutuhan TIK",
+      "cognitive_level": "Analyze",
+      "difficulty": "hard",
+      "question": "Siswa menggunakan simulasi komputer untuk menyelidiki bagaimana bintang terbentuk. Guru menilai proses tersebut tidak praktis dilakukan melalui pengamatan langsung atau sumber biasa dalam kegiatan kelas. Tahap decision tree yang paling mungkin terpenuhi adalah ...",
+      "options": {
+        "A": "Peserta didik tidak menggunakan TIK",
+        "B": "TIK mendukung konstruksi pengetahuan tetapi tidak diperlukan",
+        "C": "TIK diperlukan untuk membangun pengetahuan",
+        "D": "Peserta didik otomatis menjadi desainer produk TIK"
+      },
+      "answer": "C",
+      "explanation": "Modul menyebut simulasi berbasis komputer untuk menyelidiki pembentukan bintang sebagai contoh TIK yang diperlukan untuk konstruksi pengetahuan."
+    },
+    {
+      "id": 12,
+      "topic": "Desainer Produk TIK",
+      "cognitive_level": "Evaluate",
+      "difficulty": "hard",
+      "question": "Siswa membuat video wawancara dengan anggota masyarakat, tetapi video hanya dikumpulkan kepada guru sebagai tugas. Tidak ada audiens lain yang ditentukan atau kebutuhan pengguna yang dipertimbangkan. Apakah siswa bertindak sebagai desainer produk TIK?",
+      "options": {
+        "A": "Ya, karena semua video adalah produk untuk publik",
+        "B": "Ya, karena wawancara melibatkan masyarakat",
+        "C": "Belum, karena produk tidak dirancang untuk audiens tertentu dan hanya diserahkan kepada guru",
+        "D": "Belum, karena video tidak boleh menjadi produk TIK"
+      },
+      "answer": "C",
+      "explanation": "Modul menyebut video wawancara yang hanya diserahkan kepada pendidik sebagai contoh bukan desainer produk TIK."
+    },
+    {
+      "id": 13,
+      "topic": "Desainer Produk TIK",
+      "cognitive_level": "Analyze",
+      "difficulty": "hard",
+      "question": "Siswa membuat lagu tentang dinosaurus dan mengunggahnya agar dapat diakses publik. Mereka tidak menentukan kelompok sasaran atau menyesuaikan isi untuk kebutuhan audiens tertentu. Penilaian yang paling tepat adalah ...",
+      "options": {
+        "A": "Pasti desainer produk TIK karena diunggah di internet",
+        "B": "Belum memenuhi kriteria desainer produk TIK karena akses publik saja tidak menggantikan perancangan untuk audiens tertentu",
+        "C": "Pasti Kode 5 karena produk berupa lagu",
+        "D": "Tidak menggunakan TIK karena lagu adalah karya seni"
+      },
+      "answer": "B",
+      "explanation": "Modul memberi contoh lagu tentang dinosaurus yang diposting untuk akses umum tanpa audiens tertentu sebagai bukan desain produk TIK."
+    },
+    {
+      "id": 14,
+      "topic": "Desainer Produk TIK",
+      "cognitive_level": "Evaluate",
+      "difficulty": "hard",
+      "question": "Dua kelompok merancang aplikasi. Kelompok A membuat aplikasi yang membuat ponsel bergetar setiap kali foto diambil tanpa mengidentifikasi pengguna atau kebutuhan tertentu. Kelompok B membuat aplikasi yang membantu warga lanjut usia menjalankan kegiatan sehari-hari. Kelompok mana yang lebih jelas menjadi desainer produk TIK?",
+      "options": {
+        "A": "Kelompok A karena fiturnya lebih teknis",
+        "B": "Kelompok B karena produk dirancang untuk kebutuhan audiens tertentu",
+        "C": "Keduanya otomatis desainer karena membuat aplikasi",
+        "D": "Tidak satu pun karena aplikasi tidak dapat menjadi produk pembelajaran"
+      },
+      "answer": "B",
+      "explanation": "Desain produk TIK mensyaratkan pemikiran tentang audiens autentik, kebutuhan, dan preferensinya. Modul menggunakan aplikasi untuk warga lanjut usia sebagai contoh."
+    },
+    {
+      "id": 15,
+      "topic": "Desainer Produk TIK",
+      "cognitive_level": "Create",
+      "difficulty": "hard",
+      "question": "Siswa mempelajari produsen pangan lokal, menghubungi mereka, lalu membuat aplikasi untuk membantu keluarga di komunitas memilih lebih banyak produk lokal. Unsur yang paling kuat menunjukkan peran siswa sebagai desainer produk TIK adalah ...",
+      "options": {
+        "A": "Aplikasi dibuat menggunakan perangkat lunak terbaru",
+        "B": "Produk digital ditujukan untuk membantu keluarga sebagai audiens tertentu dalam mengambil keputusan",
+        "C": "Siswa mengumpulkan banyak tautan internet",
+        "D": "Laporan penelitian dikumpulkan kepada guru"
+      },
+      "answer": "B",
+      "explanation": "Produk dirancang untuk pengguna yang jelas, yaitu keluarga di komunitas, dengan kebutuhan nyata dalam memilih produk pangan lokal."
+    },
+    {
+      "id": 16,
+      "topic": "Kode 2 atau 3",
+      "cognitive_level": "Evaluate",
+      "difficulty": "hard",
+      "question": "Siswa menggunakan PowerPoint untuk menyalin dan menampilkan ringkasan materi sejarah yang sudah disiapkan guru. Mereka tidak menafsirkan, menganalisis, menyintesis, atau mengevaluasi informasi. Dengan asumsi siswa menggunakan TIK secara langsung, kode yang paling tepat adalah ...",
+      "options": {
+        "A": "Kode 1",
+        "B": "Kode 2",
+        "C": "Kode 3",
+        "D": "Kode 4"
+      },
+      "answer": "B",
+      "explanation": "Peserta didik menggunakan TIK, tetapi hanya untuk mempraktikkan atau mereproduksi informasi, bukan konstruksi pengetahuan."
+    },
+    {
+      "id": 17,
+      "topic": "Kode 3 atau 4",
+      "cognitive_level": "Evaluate",
+      "difficulty": "hard",
+      "question": "Siswa menggunakan Word untuk menyintesis berbagai sumber menjadi esai analitis. Mereka dapat melakukan proses yang sama secara praktis menggunakan kertas dan buku cetak. Tidak ada produk TIK untuk audiens luar. Kode yang paling tepat adalah ...",
+      "options": {
+        "A": "Kode 2",
+        "B": "Kode 3",
+        "C": "Kode 4",
+        "D": "Kode 5"
+      },
+      "answer": "B",
+      "explanation": "TIK mendukung konstruksi pengetahuan, tetapi tidak diperlukan karena proses yang sama dapat dilakukan tanpa TIK. Siswa juga tidak merancang produk untuk orang lain."
+    },
+    {
+      "id": 18,
+      "topic": "Kode 4 atau 5",
+      "cognitive_level": "Evaluate",
+      "difficulty": "hard",
+      "question": "Siswa berkomunikasi melalui Teams dengan pakar di beberapa negara untuk menganalisis dampak kekeringan. Pertukaran cepat lintas lokasi tidak praktis dilakukan tanpa TIK. Hasilnya berupa laporan analitis yang hanya diserahkan kepada guru. Kode paling tepat adalah ...",
+      "options": {
+        "A": "Kode 2",
+        "B": "Kode 3",
+        "C": "Kode 4",
+        "D": "Kode 5"
+      },
+      "answer": "C",
+      "explanation": "TIK mendukung konstruksi pengetahuan dan diperlukan untuk proses lintas lokasi, tetapi siswa tidak merancang produk TIK untuk audiens lain."
+    },
+    {
+      "id": 19,
+      "topic": "Decision Tree Terpadu",
+      "cognitive_level": "Analyze",
+      "difficulty": "hard",
+      "question": "Siswa mengumpulkan data dari responden di luar sekolah melalui Microsoft Forms, menganalisis hasilnya, lalu menyusun rekomendasi. Namun, rekomendasi hanya menjadi laporan kelas untuk guru. Penggunaan Forms memungkinkan pengumpulan data yang tidak praktis dijangkau secara langsung. Jika peserta didik menggunakan TIK secara langsung, kode paling tepat adalah ...",
+      "options": {
+        "A": "Kode 1",
+        "B": "Kode 2",
+        "C": "Kode 3",
+        "D": "Kode 4"
+      },
+      "answer": "D",
+      "explanation": "TIK digunakan untuk konstruksi pengetahuan dan diperlukan untuk menjangkau responden di luar sekolah. Tidak ada produk TIK yang dirancang untuk digunakan audiens lain, sehingga Kode 4."
+    },
+    {
+      "id": 20,
+      "topic": "Pemilihan Microsoft Tools",
+      "cognitive_level": "Apply",
+      "difficulty": "hard",
+      "question": "Peserta didik mengumpulkan banyak sumber web, mengelompokkannya untuk dianalisis, dan ingin membuat anotasi serta menyimpan konsep kunci. Kombinasi alat yang paling sesuai dengan Modul 7 adalah ...",
+      "options": {
+        "A": "Edge Collections dan OneNote Class Notebook",
+        "B": "Voice Recorder dan MakeCode Arcade",
+        "C": "Minecraft dan Video Editor",
+        "D": "PowerPoint Live dan Flip saja"
+      },
+      "answer": "A",
+      "explanation": "Edge Collections membantu mengatur penelitian; OneNote Class Notebook menyimpan konsep kunci dan mendukung anotasi digital."
+    },
+    {
+      "id": 21,
+      "topic": "Pemilihan Microsoft Tools",
+      "cognitive_level": "Apply",
+      "difficulty": "hard",
+      "question": "Siswa perlu memperoleh perspektif dari pakar di luar sekolah, menerjemahkan materi dari negara lain, dan mengumpulkan data dari individu di luar sekolah. Kombinasi alat yang paling sesuai adalah ...",
+      "options": {
+        "A": "Teams, Edge Translator, dan Microsoft Forms",
+        "B": "WordArt, Paint, dan Calculator",
+        "C": "Voice Recorder, Sway, dan MakeCode Arcade",
+        "D": "Minecraft, Flip, dan Video Editor"
+      },
+      "answer": "A",
+      "explanation": "Modul menyebut Teams untuk terhubung dengan pakar/rekan di lokasi lain, Edge Translator untuk menerjemahkan konten, dan Forms untuk mengumpulkan data dari luar sekolah."
+    },
+    {
+      "id": 22,
+      "topic": "Pemilihan Microsoft Tools",
+      "cognitive_level": "Evaluate",
+      "difficulty": "hard",
+      "question": "Guru ingin siswa membuat tutorial yang memperlihatkan langkah penggunaan perangkat lunak, bukan hanya rekaman suara. Alat yang paling sesuai dengan daftar pada Modul 7 adalah ...",
+      "options": {
+        "A": "Microsoft Voice Recorder karena semua tutorial adalah podcast",
+        "B": "Flip dengan fitur screencast",
+        "C": "Microsoft Forms untuk merekam layar",
+        "D": "Edge Collections untuk membuat video"
+      },
+      "answer": "B",
+      "explanation": "Modul secara khusus menyebut Flip untuk membuat tutorial dengan fitur screencast, sedangkan Voice Recorder untuk podcast."
+    },
+    {
+      "id": 23,
+      "topic": "Pemilihan Microsoft Tools",
+      "cognitive_level": "Apply",
+      "difficulty": "hard",
+      "question": "Siswa diminta membuat prototipe ruang publik yang ramah anak dan dapat dieksplorasi sebagai model tiga dimensi. Alat yang disebut dalam Modul 7 untuk membuat prototipe desain adalah ...",
+      "options": {
+        "A": "Minecraft: Education Edition",
+        "B": "Microsoft To Do",
+        "C": "Edge Translator",
+        "D": "Microsoft Forms"
+      },
+      "answer": "A",
+      "explanation": "Modul menyebut Minecraft: Education Edition untuk membuat prototipe desain."
+    },
+    {
+      "id": 24,
+      "topic": "Merancang Produk untuk Audiens",
+      "cognitive_level": "Create",
+      "difficulty": "hard",
+      "question": "Museum sejarah alam ingin membantu anak-anak pengunjung memahami dinosaurus. Rancangan tugas yang paling kuat untuk mendorong siswa menjadi desainer produk TIK adalah ...",
+      "options": {
+        "A": "Membuat daftar fakta dinosaurus untuk dikumpulkan kepada guru",
+        "B": "Membuat lagu atau permainan digital yang dirancang sesuai usia dan kebutuhan anak-anak pengunjung museum",
+        "C": "Menyalin artikel dinosaurus ke Word",
+        "D": "Menonton video dokumenter yang dipilih guru"
+      },
+      "answer": "B",
+      "explanation": "Produk dirancang untuk audiens autentik tertentu dan bertujuan mendidik mereka. Modul memberi contoh lagu untuk anak-anak pengunjung museum dan MakeCode Arcade untuk game edukatif."
+    },
+    {
+      "id": 25,
+      "topic": "Evaluasi Desain Pembelajaran",
+      "cognitive_level": "Evaluate",
+      "difficulty": "hard",
+      "question": "Sebuah proyek sudah memakai aplikasi digital, menganalisis data, dan membuat produk menarik. Namun, siswa tidak pernah mempertimbangkan siapa pengguna produk atau kebutuhan mereka. Apa perbaikan desain paling penting agar memenuhi unsur desainer produk TIK?",
+      "options": {
+        "A": "Menambahkan animasi dan efek visual",
+        "B": "Menentukan audiens autentik, meneliti kebutuhan dan preferensinya, lalu menyesuaikan fungsi serta isi produk",
+        "C": "Meminta siswa menggunakan lebih banyak aplikasi",
+        "D": "Memperpanjang presentasi hasil proyek"
+      },
+      "answer": "B",
+      "explanation": "Produk TIK harus dirancang dengan mempertimbangkan audiens tertentu, kebutuhan, dan preferensinya. Kecanggihan visual tidak menggantikan hal tersebut."
+    }
+  ]
+}

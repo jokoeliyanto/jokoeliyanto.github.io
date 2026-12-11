@@ -1,0 +1,387 @@
+{
+  "meta": {
+    "title": "Bank Soal HOTS Simulasi Microsoft Certified Educator - Dimensi Komunikasi Terampil 21CLD (Modul 5)",
+    "language": "id",
+    "total_questions": 25,
+    "level": "HOTS (Apply, Analyze, Evaluate, Create)",
+    "source": "Modul 5: Meningkatkan Keterampilan Komunikasi dengan Dimensi Komunikasi Terampil 21CLD (Microsoft Elevate x Mereka)",
+    "format_note": "Setiap soal memiliki 4 opsi (A-D). Field 'answer' berisi huruf opsi yang benar. Jika opsi diacak oleh aplikasi, cocokkan jawaban memakai teks opsi (options[answer]), bukan huruf. Field 'cognitive_level' menunjukkan level kognitif soal."
+  },
+  "questions": [
+    {
+      "id": 1,
+      "topic": "Decision Tree",
+      "cognitive_level": "Analyze",
+      "difficulty": "hard",
+      "question": "Siswa diminta membuat satu komentar singkat pada artikel berita pilihan. Guru menilai apakah komentar tersebut menyatakan pendapat, tetapi tidak meminta penjelasan lanjutan, bukti, atau penyesuaian untuk audiens tertentu. Kode komunikasi terampil yang paling tepat adalah ...",
+      "options": {
+        "A": "Kode 1, karena komentar satu kalimat bukan komunikasi yang diperluas atau multimodal",
+        "B": "Kode 2, karena semua komentar digital termasuk komunikasi multimodal",
+        "C": "Kode 3, karena pendapat pribadi selalu memerlukan bukti",
+        "D": "Kode 4, karena artikel berita memiliki audiens umum"
+      },
+      "answer": "A",
+      "explanation": "Komentar satu kalimat bukan komunikasi yang diperluas. Tanpa syarat komunikasi diperluas atau multimodal, kegiatan berada pada Kode 1."
+    },
+    {
+      "id": 2,
+      "topic": "Komunikasi Diperluas",
+      "cognitive_level": "Analyze",
+      "difficulty": "hard",
+      "question": "Siswa mengikuti video call dengan siswa dari sekolah lain untuk membicarakan novel yang sama. Mereka aktif bertanya dan berdiskusi selama satu jam, tetapi tidak membuat ringkasan atau produk lanjutan. Penilaian yang paling sesuai dengan modul adalah ...",
+      "options": {
+        "A": "Kode 4 karena diskusi berlangsung lama",
+        "B": "Belum memenuhi komunikasi diperluas karena durasi percakapan tidak menggantikan hasil komunikasi yang menghubungkan gagasan",
+        "C": "Kode 3 karena melibatkan sekolah lain",
+        "D": "Komunikasi multimodal karena menggunakan kamera dan mikrofon"
+      },
+      "answer": "B",
+      "explanation": "Modul menegaskan bahwa durasi obrolan elektronik tidak relevan. Harus ada hasil yang menghubungkan ide, seperti ringkasan atau produk akhir."
+    },
+    {
+      "id": 3,
+      "topic": "Komunikasi Diperluas",
+      "cognitive_level": "Apply",
+      "difficulty": "medium",
+      "question": "Guru ingin siswa menunjukkan solusi soal geometri beserta penalaran yang menghubungkan beberapa langkah. Produk yang paling jelas menunjukkan komunikasi diperluas adalah ...",
+      "options": {
+        "A": "Mengirim angka jawaban akhir melalui chat",
+        "B": "Mengunggah foto jawaban tanpa keterangan",
+        "C": "Menulis bukti lengkap yang menjelaskan urutan logika hingga solusi diperoleh",
+        "D": "Memberi tanda centang pada pilihan jawaban"
+      },
+      "answer": "C",
+      "explanation": "Bukti tertulis yang menjelaskan rangkaian logika merupakan komunikasi yang diperluas, bukan hanya satu jawaban sederhana."
+    },
+    {
+      "id": 4,
+      "topic": "Multimodal",
+      "cognitive_level": "Evaluate",
+      "difficulty": "hard",
+      "question": "Siswa membuat podcast tentang badai dengan menulis naskah, kemudian membaca naskah yang sama persis saat merekam audio. Guru menyebutnya multimodal karena ada tulisan dan suara. Evaluasi terbaik adalah ...",
+      "options": {
+        "A": "Benar, dua format selalu berarti multimodal",
+        "B": "Belum tentu; kedua mode menyampaikan isi yang sama tanpa saling menambah kedalaman pesan",
+        "C": "Benar jika podcast berdurasi lebih dari sepuluh menit",
+        "D": "Salah karena audio tidak pernah menjadi mode komunikasi"
+      },
+      "answer": "B",
+      "explanation": "Elemen multimodal harus bekerja sama membentuk pesan yang lebih kuat; naskah dan audio yang sama persis belum tentu memenuhi syarat."
+    },
+    {
+      "id": 5,
+      "topic": "Multimodal",
+      "cognitive_level": "Analyze",
+      "difficulty": "hard",
+      "question": "Dua kelompok membuat laporan praktikum kepadatan materi. Kelompok A menulis narasi saja. Kelompok B menyertakan narasi, foto hasil eksperimen, dan tangkapan layar data waktu nyata yang membantu pembaca memahami pengamatan. Mengapa produk kelompok B lebih kuat sebagai komunikasi multimodal?",
+      "options": {
+        "A": "Karena jumlah halaman laporan lebih banyak",
+        "B": "Karena foto dan data visual menambah bukti serta kedalaman pada narasi",
+        "C": "Karena semua laporan sains wajib berupa video",
+        "D": "Karena penggunaan tangkapan layar otomatis menjamin audiens memahami"
+      },
+      "answer": "B",
+      "explanation": "Teks dan bukti visual pada laporan B saling melengkapi untuk menghasilkan deskripsi eksperimen yang lebih lengkap."
+    },
+    {
+      "id": 6,
+      "topic": "Pilihan Media",
+      "cognitive_level": "Evaluate",
+      "difficulty": "hard",
+      "question": "Guru meminta semua siswa membuat iklan radio untuk penemuan mereka. Siswa tidak diberi pilihan media lain. Berdasarkan modul, mengapa kegiatan ini tidak memenuhi kesempatan komunikasi multimodal sebagaimana contoh rubrik?",
+      "options": {
+        "A": "Iklan radio tidak dapat menyampaikan gagasan kompleks",
+        "B": "Siswa tidak diberi kesempatan memilih mode atau media komunikasi",
+        "C": "Radio termasuk media yang sudah usang",
+        "D": "Iklan tidak dapat memiliki audiens"
+      },
+      "answer": "B",
+      "explanation": "Contoh modul menyebut iklan radio yang diwajibkan tanpa pilihan jenis media bukan kesempatan komunikasi multimodal."
+    },
+    {
+      "id": 7,
+      "topic": "Bukti Pendukung",
+      "cognitive_level": "Analyze",
+      "difficulty": "hard",
+      "question": "Siswa menulis esai tentang pemanasan global dengan mencantumkan banyak fakta, tetapi tidak menyatakan klaim atau kesimpulan yang hendak dipertahankan. Apakah tugas tersebut memenuhi syarat bukti pendukung?",
+      "options": {
+        "A": "Ya, karena banyak fakta selalu berarti argumen",
+        "B": "Ya, karena topik pemanasan global kontroversial",
+        "C": "Belum, karena fakta tidak digunakan untuk mendukung klaim, hipotesis, atau kesimpulan tertentu",
+        "D": "Belum, karena esai tidak dapat memuat bukti"
+      },
+      "answer": "C",
+      "explanation": "Bukti pendukung diperlukan ketika siswa menjelaskan ide atau mendukung tesis. Daftar fakta tanpa klaim yang didukung belum memenuhi unsur tersebut."
+    },
+    {
+      "id": 8,
+      "topic": "Bukti Pendukung",
+      "cognitive_level": "Apply",
+      "difficulty": "medium",
+      "question": "Siswa diminta menyatakan apakah suatu kebijakan sekolah perlu diubah. Rancangan tugas mana yang paling jelas menuntut bukti pendukung?",
+      "options": {
+        "A": "Siswa menyatakan setuju atau tidak setuju dalam satu kalimat",
+        "B": "Siswa menulis posisi, lalu mendukungnya dengan data survei dan contoh yang relevan",
+        "C": "Siswa memilih warna poster kampanye",
+        "D": "Siswa menyalin definisi kebijakan dari buku"
+      },
+      "answer": "B",
+      "explanation": "Pernyataan posisi merupakan klaim. Data survei dan contoh digunakan untuk mempertahankan klaim tersebut."
+    },
+    {
+      "id": 9,
+      "topic": "Bukti dalam Matematika",
+      "cognitive_level": "Evaluate",
+      "difficulty": "hard",
+      "question": "Seorang guru menilai video siswa yang memecahkan persamaan. Siswa memperlihatkan setiap langkah hitung, tetapi tidak menjelaskan mengapa operasi tersebut dilakukan atau bagaimana langkah itu menghasilkan kesimpulan. Perbaikan tugas paling tepat adalah ...",
+      "options": {
+        "A": "Meminta siswa mempercepat video",
+        "B": "Meminta siswa menambahkan alasan logis pada setiap langkah penting dan menjelaskan hubungan langkah dengan kesimpulan",
+        "C": "Mengganti video dengan foto wajah siswa",
+        "D": "Menambah jumlah soal tanpa mengubah tuntutan penjelasan"
+      },
+      "answer": "B",
+      "explanation": "Modul membedakan penyebutan langkah dengan penjelasan logika. Bukti pendukung mencakup alasan yang membawa siswa pada kesimpulan."
+    },
+    {
+      "id": 10,
+      "topic": "Bukti dari Teks",
+      "cognitive_level": "Apply",
+      "difficulty": "medium",
+      "question": "Siswa menulis blog tentang tema utama Alice in Wonderland. Agar komunikasi mereka memenuhi unsur bukti pendukung, guru sebaiknya meminta siswa ...",
+      "options": {
+        "A": "Menyebutkan tema tanpa penjelasan",
+        "B": "Menambahkan sebanyak mungkin gambar dekoratif",
+        "C": "Menjelaskan tema dan menyertakan contoh peristiwa atau kutipan dari cerita yang mendukung interpretasi",
+        "D": "Menulis ulang seluruh cerita dengan kata-kata sendiri"
+      },
+      "answer": "C",
+      "explanation": "Tema utama perlu didukung contoh dari cerita untuk mengilustrasikan poin siswa."
+    },
+    {
+      "id": 11,
+      "topic": "Audiens Tertentu",
+      "cognitive_level": "Analyze",
+      "difficulty": "hard",
+      "question": "Siswa membuat video tentang sekolah dengan gambar dan informasi yang akurat. Video akan diunggah ke internet, tetapi tidak ada kelompok penonton yang ditentukan. Apakah komunikasi sudah dirancang untuk audiens tertentu?",
+      "options": {
+        "A": "Ya, karena semua pengguna internet merupakan audiens tertentu",
+        "B": "Ya, karena video menggunakan gambar",
+        "C": "Belum, karena audiensnya masih umum dan kebutuhan khusus penerima pesan belum dipertimbangkan",
+        "D": "Belum, karena video harus selalu ditonton kepala sekolah"
+      },
+      "answer": "C",
+      "explanation": "Audiens umum seperti internet tidak cukup. Siswa perlu memikirkan kelompok tertentu dan kebutuhannya."
+    },
+    {
+      "id": 12,
+      "topic": "Audiens Tertentu",
+      "cognitive_level": "Evaluate",
+      "difficulty": "hard",
+      "question": "Siswa membuat video pengenalan sekolah untuk calon peserta didik baru. Mereka memilih bahasa sederhana, menampilkan fasilitas yang relevan, dan menjelaskan kegiatan yang mungkin menarik bagi siswa baru. Unsur komunikasi terampil yang paling jelas ditunjukkan adalah ...",
+      "options": {
+        "A": "Hanya komunikasi diperluas",
+        "B": "Perancangan komunikasi untuk audiens tertentu",
+        "C": "Hanya penggunaan teknologi digital",
+        "D": "Pengumpulan data aktual"
+      },
+      "answer": "B",
+      "explanation": "Video disusun dengan mempertimbangkan kelompok penerima tertentu, yaitu calon peserta didik baru, beserta informasi dan bahasa yang relevan."
+    },
+    {
+      "id": 13,
+      "topic": "Audiens Tertentu",
+      "cognitive_level": "Create",
+      "difficulty": "hard",
+      "question": "Sebuah kelompok diminta membuat materi untuk mengajarkan pecahan kepada anak kelas 3 SD. Rancangan yang paling menunjukkan penyesuaian terhadap audiens adalah ...",
+      "options": {
+        "A": "Menggunakan istilah aljabar tingkat lanjut agar materi tampak akademis",
+        "B": "Membuat materi yang sama persis dengan presentasi untuk mahasiswa",
+        "C": "Memilih permainan atau podcast singkat dengan contoh benda sehari-hari dan bahasa yang sesuai usia anak",
+        "D": "Menyajikan seluruh rumus tanpa ilustrasi"
+      },
+      "answer": "C",
+      "explanation": "Siswa perlu mempertimbangkan apa yang dipahami dan menarik bagi audiens. Media, isi, dan bahasa harus disesuaikan."
+    },
+    {
+      "id": 14,
+      "topic": "Kode 2 ke 3",
+      "cognitive_level": "Create",
+      "difficulty": "hard",
+      "question": "Kegiatan saat ini berada pada Kode 2: siswa membuat presentasi panjang tentang tema novel, tetapi tidak diminta mendukung interpretasi dengan bukti dan tidak diarahkan kepada audiens tertentu. Perubahan paling tepat agar kegiatan mencapai Kode 3 adalah ...",
+      "options": {
+        "A": "Meminta siswa menambahkan kutipan atau contoh dari novel untuk mendukung interpretasi",
+        "B": "Menambah transisi animasi pada setiap slide",
+        "C": "Memperpanjang presentasi menjadi dua kali lipat tanpa menambah tuntutan",
+        "D": "Meminta siswa mengganti font presentasi"
+      },
+      "answer": "A",
+      "explanation": "Kode 3 dapat dicapai ketika komunikasi diperluas atau multimodal ditambah dukungan penjelasan logis, contoh, atau bukti; alternatifnya dirancang untuk audiens tertentu."
+    },
+    {
+      "id": 15,
+      "topic": "Kode 3 ke 4",
+      "cognitive_level": "Create",
+      "difficulty": "hard",
+      "question": "Siswa telah membuat laporan multimodal dengan klaim dan bukti tentang kualitas air sekolah. Untuk memperkuatnya menuju Kode 4, rancangan ulang yang paling tepat adalah ...",
+      "options": {
+        "A": "Menambahkan lebih banyak dekorasi pada laporan",
+        "B": "Menyesuaikan isi, bahasa, dan format laporan untuk komite sekolah yang akan menggunakan rekomendasi tersebut",
+        "C": "Meminta siswa mengumpulkan laporan tanpa menyebut pembaca",
+        "D": "Mengganti bukti dengan opini pribadi"
+      },
+      "answer": "B",
+      "explanation": "Kode 4 menggabungkan komunikasi diperluas atau multimodal, bukti pendukung, dan perancangan untuk audiens tertentu."
+    },
+    {
+      "id": 16,
+      "topic": "Tools Microsoft",
+      "cognitive_level": "Apply",
+      "difficulty": "medium",
+      "question": "Siswa perlu menulis argumen panjang dengan bukti, menyusun blog berisi gambar dan video, serta memanfaatkan bantuan untuk menuangkan ide secara lisan. Alat yang paling sesuai dengan uraian modul adalah ...",
+      "options": {
+        "A": "Microsoft Word dengan fitur Dikte dan Editor",
+        "B": "Microsoft Voice Recorder saja",
+        "C": "Microsoft Teams calls saja",
+        "D": "Minecraft: Education Edition"
+      },
+      "answer": "A",
+      "explanation": "Word mendukung tanggapan panjang, blog dengan gambar/video, Dikte, dan Editor."
+    },
+    {
+      "id": 17,
+      "topic": "Tools Microsoft",
+      "cognitive_level": "Apply",
+      "difficulty": "medium",
+      "question": "Seorang siswa sudah menyiapkan presentasi dan ingin berlatih, memperoleh umpan balik, serta menyampaikan materi dengan subtitle langsung kepada audiens. Kombinasi fitur PowerPoint yang paling sesuai adalah ...",
+      "options": {
+        "A": "Designer, Pelatih Riset/Speaker Coach, dan Presentasi Langsung",
+        "B": "Dikte saja",
+        "C": "Excel PivotTable dan Solver",
+        "D": "Forms dan OneNote saja"
+      },
+      "answer": "A",
+      "explanation": "Designer membantu tampilan, Pelatih Riset untuk latihan dan umpan balik, serta Presentasi Langsung untuk subtitle dan interaksi audiens."
+    },
+    {
+      "id": 18,
+      "topic": "Tools Microsoft",
+      "cognitive_level": "Apply",
+      "difficulty": "medium",
+      "question": "Siswa ingin membuat presentasi multimedia berbasis web yang memadukan teks, gambar, video, file Office, dan formulir untuk mengumpulkan tanggapan. Alat yang paling tepat adalah ...",
+      "options": {
+        "A": "Microsoft Sway",
+        "B": "Microsoft Voice Recorder",
+        "C": "Microsoft WordPad",
+        "D": "Microsoft Teams calendar"
+      },
+      "answer": "A",
+      "explanation": "Sway mendukung presentasi web multimedia dan penyematan berbagai jenis konten termasuk Microsoft Forms."
+    },
+    {
+      "id": 19,
+      "topic": "Tools Microsoft",
+      "cognitive_level": "Evaluate",
+      "difficulty": "hard",
+      "question": "Guru memilih Microsoft Voice Recorder untuk proyek siswa yang harus membuat dokumenter layanan masyarakat dengan visual, teks, dan narasi untuk warga. Evaluasi pemilihan alat yang paling tepat adalah ...",
+      "options": {
+        "A": "Tepat sepenuhnya karena Voice Recorder membuat seluruh jenis video",
+        "B": "Kurang tepat sebagai alat utama; modul mengaitkan Video Editor dengan dokumenter/video, sedangkan Voice Recorder untuk podcast",
+        "C": "Tepat karena semua produk komunikasi harus berupa audio",
+        "D": "Tidak ada alat Microsoft yang mendukung video"
+      },
+      "answer": "B",
+      "explanation": "Video Editor disebut untuk dokumenter dan pengumuman layanan masyarakat, sedangkan Voice Recorder membantu membuat podcast."
+    },
+    {
+      "id": 20,
+      "topic": "Teams dan OneNote",
+      "cognitive_level": "Apply",
+      "difficulty": "medium",
+      "question": "Siswa melakukan panggilan dengan ahli lingkungan melalui Teams. Setelah panggilan, guru meminta mereka menyusun ringkasan temuan sebagai bahan laporan. Alat yang secara khusus disebut modul untuk membuat ringkasan dari pembelajaran melalui panggilan adalah ...",
+      "options": {
+        "A": "OneNote Class Notebook",
+        "B": "Microsoft MakeCode Arcade",
+        "C": "Microsoft Paint",
+        "D": "Microsoft Voice Recorder"
+      },
+      "answer": "A",
+      "explanation": "OneNote Class Notebook dapat digunakan untuk menghasilkan ringkasan dari hal-hal yang dipelajari melalui panggilan."
+    },
+    {
+      "id": 21,
+      "topic": "Membedakan Mode dan Bukti",
+      "cognitive_level": "Analyze",
+      "difficulty": "hard",
+      "question": "Siswa membuat infografik dengan banyak ikon, warna, dan foto, tetapi menyatakan bahwa kantin sekolah boros energi tanpa menyajikan data atau alasan. Aspek mana yang masih lemah?",
+      "options": {
+        "A": "Bentuk visualnya, karena infografik tidak dapat menjadi komunikasi multimodal",
+        "B": "Bukti pendukung, karena klaim tentang pemborosan energi belum didukung fakta atau contoh yang relevan",
+        "C": "Audiens, karena semua infografik harus ditujukan ke internet",
+        "D": "Komunikasi diperluas, karena semua visual hanya satu mode"
+      },
+      "answer": "B",
+      "explanation": "Visual yang menarik tidak menggantikan bukti. Klaim harus didukung fakta atau contoh yang cukup."
+    },
+    {
+      "id": 22,
+      "topic": "Membedakan Audiens dan Publikasi",
+      "cognitive_level": "Evaluate",
+      "difficulty": "hard",
+      "question": "Siswa mengunggah presentasi tentang kesehatan remaja ke situs publik. Mereka tidak menentukan kelompok sasaran atau menyesuaikan istilah, contoh, dan informasi. Pernyataan paling tepat adalah ...",
+      "options": {
+        "A": "Sudah dirancang untuk audiens tertentu karena dapat diakses publik",
+        "B": "Belum tentu dirancang untuk audiens tertentu; publikasi terbuka berbeda dari penyesuaian pesan kepada kelompok yang jelas",
+        "C": "Pasti Kode 4 karena semua orang dapat melihatnya",
+        "D": "Tidak termasuk komunikasi karena dipublikasikan secara daring"
+      },
+      "answer": "B",
+      "explanation": "Publikasi di internet tidak otomatis berarti pesan dirancang untuk kelompok tertentu."
+    },
+    {
+      "id": 23,
+      "topic": "Merancang Ulang Tugas",
+      "cognitive_level": "Create",
+      "difficulty": "hard",
+      "question": "Guru ingin mengubah tugas “tulis esai tentang ide memperbaiki produk” menjadi komunikasi tingkat tinggi. Rancangan yang paling lengkap adalah ...",
+      "options": {
+        "A": "Siswa menulis esai lebih panjang tanpa menyatakan klaim",
+        "B": "Siswa menyatakan rekomendasi, mendukungnya dengan contoh dan bukti, lalu menulis surat kepada perusahaan dengan argumen dan gaya yang relevan bagi perusahaan tersebut",
+        "C": "Siswa membuat daftar fitur produk yang disukai",
+        "D": "Siswa menyalin ulasan produk dari internet"
+      },
+      "answer": "B",
+      "explanation": "Rancangan ini memuat komunikasi diperluas, dukungan bukti, dan penyesuaian pesan untuk audiens spesifik yaitu perusahaan."
+    },
+    {
+      "id": 24,
+      "topic": "Analisis Decision Tree",
+      "cognitive_level": "Evaluate",
+      "difficulty": "hard",
+      "question": "Sebuah kegiatan meminta siswa membuat presentasi yang menghubungkan beberapa gagasan dan menyertakan data untuk mendukung kesimpulan. Namun guru tidak menetapkan audiens, dan siswa tidak diminta memilih atau menyesuaikan pesan untuk kelompok tertentu. Kode paling tepat adalah ...",
+      "options": {
+        "A": "Kode 1",
+        "B": "Kode 2",
+        "C": "Kode 3",
+        "D": "Kode 4"
+      },
+      "answer": "C",
+      "explanation": "Komunikasi diperluas dan bukti pendukung terpenuhi, tetapi audiens tertentu belum menjadi persyaratan. Ini sesuai Kode 3."
+    },
+    {
+      "id": 25,
+      "topic": "Analisis Decision Tree",
+      "cognitive_level": "Evaluate",
+      "difficulty": "hard",
+      "question": "Siswa diminta merancang pameran batuan dan mineral untuk perpustakaan kota. Pameran harus menyertakan sampel, media yang menarik pengunjung, dan pamflet untuk dibawa pulang. Namun siswa hanya menampilkan deskripsi sampel tanpa menjelaskan klaim atau kesimpulan yang didukung bukti. Kode paling tepat menurut rubrik adalah ...",
+      "options": {
+        "A": "Kode 1",
+        "B": "Kode 2",
+        "C": "Kode 3",
+        "D": "Kode 4"
+      },
+      "answer": "C",
+      "explanation": "Komunikasi dirancang untuk audiens tertentu dan berbentuk komunikasi diperluas/multimodal. Namun bukti pendukung untuk tesis tidak diwajibkan. Berdasarkan decision tree, kegiatan memenuhi jalur audiens tertentu menuju Kode 3."
+    }
+  ]
+}

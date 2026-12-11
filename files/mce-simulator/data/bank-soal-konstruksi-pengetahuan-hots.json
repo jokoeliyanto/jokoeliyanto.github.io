@@ -1,0 +1,387 @@
+{
+  "meta": {
+    "title": "Bank Soal HOTS Simulasi Microsoft Certified Educator - Dimensi Konstruksi Pengetahuan 21CLD (Modul 2)",
+    "language": "id",
+    "total_questions": 25,
+    "level": "HOTS (Apply, Analyze, Evaluate, Create)",
+    "source": "Modul 2: Mengembangkan Keterampilan Berpikir Kritis dengan Dimensi Konstruksi Pengetahuan 21CLD (Microsoft Elevate x Mereka)",
+    "format_note": "Setiap soal memiliki 4 opsi (A-D). Field 'answer' berisi huruf opsi yang benar. Jika opsi diacak oleh aplikasi, cocokkan jawaban memakai teks opsi (options[answer]), bukan huruf. Field 'cognitive_level' menunjukkan level kognitif soal."
+  },
+  "questions": [
+    {
+      "id": 1,
+      "topic": "Rubrik dan Decision Tree",
+      "cognitive_level": "Apply",
+      "difficulty": "hard",
+      "question": "Siswa menggunakan Bing untuk mencari informasi tentang kegiatan lokal yang membantu lingkungan, lalu mempresentasikan apa yang mereka temukan. Berapa kode konstruksi pengetahuan yang paling tepat untuk kegiatan ini, dan mengapa?",
+      "options": {
+        "A": "Kode 3, karena riset adalah persyaratan utama dan siswa memakai teknologi",
+        "B": "Kode 2, karena ada sedikit analisis tetapi bukan persyaratan utama",
+        "C": "Kode 1, karena siswa hanya mereproduksi informasi tanpa menafsirkan, menganalisis, mensintesis, atau mengevaluasinya",
+        "D": "Kode 4, karena kegiatan melibatkan TIK sebagai mata pelajaran terpisah"
+      },
+      "answer": "C",
+      "explanation": "Tidak semua kegiatan riset melibatkan konstruksi pengetahuan. Mencari informasi lalu menjelaskan temuan hanyalah mereproduksi pengetahuan, sehingga pertanyaan pertama decision tree dijawab 'tidak' dan kegiatan dikode 1."
+    },
+    {
+      "id": 2,
+      "topic": "Rubrik dan Decision Tree",
+      "cognitive_level": "Apply",
+      "difficulty": "hard",
+      "question": "Guru memodifikasi kegiatan riset lingkungan: siswa kini harus menganalisis informasi yang ditemukan untuk menemukan cara tambahan membantu lingkungan. Sekitar 70% waktu dan nilai dialokasikan untuk analisis. Tidak ada tugas lanjutan di konteks baru. Berapa kode yang tepat?",
+      "options": {
+        "A": "3",
+        "B": "2",
+        "C": "4",
+        "D": "5"
+      },
+      "answer": "A",
+      "explanation": "Kegiatan membutuhkan konstruksi pengetahuan (ya) dan menjadi persyaratan utama karena porsi waktu dan nilai terbesar (ya), tetapi tidak menuntut penerapan di konteks baru (tidak). Maka kode 3."
+    },
+    {
+      "id": 3,
+      "topic": "Persyaratan Utama",
+      "cognitive_level": "Analyze",
+      "difficulty": "hard",
+      "question": "Dalam sebuah kegiatan, siswa menghabiskan 35 menit mendaftar detail dari sebuah cerita, lalu 10 menit menyimpulkan mengapa karakter melakukan kejahatan. Bagaimana analisis yang paling tepat dan perbaikan yang disarankan?",
+      "options": {
+        "A": "Kode 3, karena ada kegiatan menyimpulkan sehingga sudah memenuhi syarat utama",
+        "B": "Kode 1, karena mendaftar detail adalah reproduksi sehingga seluruh kegiatan tidak butuh konstruksi pengetahuan",
+        "C": "Kode 4, karena cerita dan kejahatan melibatkan dua disiplin ilmu",
+        "D": "Kode 2, karena konstruksi pengetahuan hadir tetapi bukan persyaratan utama; ubah porsi waktu dan penilaian agar mayoritas untuk menyimpulkan motif"
+      },
+      "answer": "D",
+      "explanation": "Persyaratan utama adalah bagian yang paling banyak menghabiskan waktu dan tenaga serta menjadi fokus penilaian. Dengan 35 menit untuk mendaftar dan 10 menit untuk menyimpulkan, konstruksi pengetahuan hanya pelengkap (kode 2). Perbaikannya: balik proporsinya."
+    },
+    {
+      "id": 4,
+      "topic": "Konteks Baru",
+      "cognitive_level": "Analyze",
+      "difficulty": "hard",
+      "question": "Manakah skenario yang benar-benar menuntut siswa menerapkan pengetahuan dalam konteks baru?",
+      "options": {
+        "A": "Siswa menganalisis statistik demografi kota asal, lalu menganalisis statistik demografi lokasi kedua pilihan mereka",
+        "B": "Siswa menganalisis statistik demografi kota asal, lalu memakai pemahaman tren populasi untuk mengembangkan rencana proyek perumahan",
+        "C": "Siswa memeriksa foto yang diperbesar pada ukuran berbeda, lalu menggambarkan pemahaman mereka tentang kesamaan",
+        "D": "Siswa menganalisis karakter dalam drama, lalu menulis esai tentang apa yang mereka pelajari"
+      },
+      "answer": "B",
+      "explanation": "Konteks baru berarti pengetahuan dari tugas konstruksi pengetahuan pertama digunakan untuk tugas yang berbeda secara mendasar, misalnya merancang proyek perumahan. Opsi A hanya mengulang analisis yang sama pada data lain, sedangkan C dan D hanya menggambarkan atau menulis ulang apa yang dipelajari."
+    },
+    {
+      "id": 5,
+      "topic": "Konteks Baru",
+      "cognitive_level": "Analyze",
+      "difficulty": "hard",
+      "question": "Mengapa dua konteks yang hanya berbeda pada fitur permukaan TIDAK cukup untuk dikategorikan sebagai penerapan pengetahuan dalam konteks baru?",
+      "options": {
+        "A": "Karena konteks baru harus selalu berasal dari mata pelajaran yang berbeda",
+        "B": "Karena konteks baru harus selalu melibatkan penggunaan teknologi",
+        "C": "Karena siswa bisa menyelesaikannya hanya dengan menerapkan rumus atau prosedur yang sama, tanpa interpretasi, analisis, sintesis, atau evaluasi",
+        "D": "Karena konteks baru hanya dihitung jika dikerjakan secara berkelompok"
+      },
+      "answer": "C",
+      "explanation": "Rubrik menegaskan siswa tidak dapat merespons situasi baru hanya dengan menerapkan rumus yang sama. Mereka harus memakai interpretasi, analisis, sintesis, atau evaluasi untuk memutuskan bagaimana menggunakan apa yang dipelajari."
+    },
+    {
+      "id": 6,
+      "topic": "Konteks Baru",
+      "cognitive_level": "Analyze",
+      "difficulty": "medium",
+      "question": "Siswa fisika membangun pengetahuan tentang prinsip panas dari studi inti bumi, lalu memakainya untuk menyelidiki lingkungan Jupiter. Mengapa tugas kedua memperdalam pemahaman menurut kerangka 21CLD?",
+      "options": {
+        "A": "Karena siswa mengabstraksikan apa yang mereka pelajari untuk diterapkan pada situasi lain",
+        "B": "Karena siswa mengulang prosedur yang sama sehingga semakin lancar",
+        "C": "Karena tugas kedua selalu lebih lama dikerjakan",
+        "D": "Karena tugas kedua otomatis menjadikan kegiatan interdisipliner"
+      },
+      "answer": "A",
+      "explanation": "Tugas konstruksi pengetahuan kedua memperdalam pemahaman karena siswa harus mengabstraksikan prinsip yang telah dipelajari agar bisa diterapkan di situasi lain, bukan sekadar mengulang."
+    },
+    {
+      "id": 7,
+      "topic": "Interdisipliner",
+      "cognitive_level": "Analyze",
+      "difficulty": "hard",
+      "question": "Manakah kegiatan yang bersifat interdisipliner menurut rubrik konstruksi pengetahuan 21CLD?",
+      "options": {
+        "A": "Siswa sains menulis surat persuasif kepada organisasi lingkungan tentang hasil percobaan, dan guru menilai hanya kualitas data",
+        "B": "Siswa sains memplot titik pada grafik tanpa tujuan pembelajaran matematika yang ditentukan",
+        "C": "Siswa fisika menggunakan TIK untuk mempresentasikan karyanya di depan kelas",
+        "D": "Siswa sains menulis surat persuasif kepada organisasi lingkungan tentang hasil percobaan, dan guru menilai kualitas data serta keterampilan menulis"
+      },
+      "answer": "D",
+      "explanation": "Interdisipliner ditentukan oleh tujuan pembelajaran dan penilaian yang melibatkan lebih dari satu mata pelajaran. Pada opsi D, sains (kualitas data) dan bahasa (keterampilan menulis) sama-sama dinilai."
+    },
+    {
+      "id": 8,
+      "topic": "Interdisipliner",
+      "cognitive_level": "Analyze",
+      "difficulty": "hard",
+      "question": "Siswa melakukan riset online untuk proyek sejarah sehingga membangun keterampilan TIK. Apakah kegiatan ini dianggap interdisipliner menurut rubrik, dan mengapa?",
+      "options": {
+        "A": "Ya, karena kegiatan menggabungkan sejarah dan TIK",
+        "B": "Tidak, karena TIK tidak dianggap sebagai mata pelajaran akademik yang terpisah dalam rubrik ini",
+        "C": "Ya, asalkan hasil penelitian dipresentasikan di depan kelas",
+        "D": "Tidak, karena kegiatan yang melibatkan riset otomatis tidak dapat bersifat interdisipliner"
+      },
+      "answer": "B",
+      "explanation": "Meskipun siswa sering memakai TIK sebagai alat belajar, rubrik tidak menganggap TIK sebagai mata pelajaran akademik terpisah. Karena itu kegiatan ini tidak dihitung interdisipliner."
+    },
+    {
+      "id": 9,
+      "topic": "Interdisipliner",
+      "cognitive_level": "Analyze",
+      "difficulty": "medium",
+      "question": "Manakah kegiatan yang paling memenuhi definisi interdisipliner menurut rubrik 21CLD?",
+      "options": {
+        "A": "Siswa biologi membuat poster hasil praktikum dengan PowerPoint, dan guru menilai hanya konten biologi",
+        "B": "Siswa seni bahasa membaca novel dan menulis ulasan, dinilai dari isi dan tata bahasa",
+        "C": "Siswa menganalisis pola ritme dalam musik menggunakan pecahan, dengan tujuan pembelajaran matematika dan musik",
+        "D": "Siswa IPS mencari berita di internet untuk bahan diskusi kelas"
+      },
+      "answer": "C",
+      "explanation": "Kegiatan interdisipliner memiliki tujuan pembelajaran yang melibatkan konten, ide, atau metode dari mata pelajaran berbeda, seperti matematika dan musik. Opsi A dan D hanya menambahkan TIK, sedangkan B tetap dalam satu mata pelajaran."
+    },
+    {
+      "id": 10,
+      "topic": "Merancang Ulang Kegiatan",
+      "cognitive_level": "Create",
+      "difficulty": "hard",
+      "question": "Siswa membandingkan tiga sumber tentang penyebab banjir dan menentukan sumber paling kredibel (kode 3). Guru ingin menaikkan kegiatan ke kode 4. Modifikasi mana yang paling tepat?",
+      "options": {
+        "A": "Menambahkan tugas di mana siswa memakai pemahaman tentang penyebab banjir untuk merancang rencana mitigasi bagi wilayah dengan kondisi geografis berbeda",
+        "B": "Menambah jumlah sumber bacaan dari tiga menjadi sepuluh",
+        "C": "Menambah durasi presentasi hasil perbandingan",
+        "D": "Meminta siswa mengetik laporan dengan Microsoft Word"
+      },
+      "answer": "A",
+      "explanation": "Kode 4 menuntut penerapan pengetahuan dalam konteks baru. Merancang mitigasi untuk wilayah dengan kondisi berbeda memaksa siswa menafsirkan dan menganalisis, bukan sekadar mengulang prosedur. Opsi B, C, dan D tidak mengubah tuntutan kognitifnya."
+    },
+    {
+      "id": 11,
+      "topic": "Merancang Ulang Kegiatan",
+      "cognitive_level": "Create",
+      "difficulty": "medium",
+      "question": "Sebuah kegiatan sudah dikode 4 untuk konstruksi pengetahuan: KP menjadi persyaratan utama dan siswa menerapkannya di konteks baru, tetapi hanya melibatkan satu mata pelajaran. Apa penambahan yang paling tepat untuk mencapai kode 5?",
+      "options": {
+        "A": "Memperbanyak anggota kelompok siswa",
+        "B": "Menambahkan tujuan pembelajaran dan penilaian dari minimal dua mata pelajaran akademik yang berbeda",
+        "C": "Menambahkan penggunaan aplikasi teknologi pada setiap tahap",
+        "D": "Memperpanjang waktu pengerjaan menjadi dua kali lipat"
+      },
+      "answer": "B",
+      "explanation": "Satu-satunya yang membedakan kode 4 dan kode 5 adalah sifat interdisipliner. Kegiatan harus memiliki tujuan pembelajaran dari mata pelajaran berbeda. TIK, ukuran kelompok, dan durasi bukan penentu."
+    },
+    {
+      "id": 12,
+      "topic": "Evaluasi Kegiatan",
+      "cognitive_level": "Evaluate",
+      "difficulty": "hard",
+      "question": "Seorang guru mengklaim kegiatan 'siswa mencari tiga sumber lalu menulis makalah yang merangkum isinya' sudah memenuhi kode 3 karena siswa melakukan riset. Bagaimana tanggapan yang paling tepat?",
+      "options": {
+        "A": "Setuju, karena riset otomatis merupakan konstruksi pengetahuan",
+        "B": "Kode 2, karena ada elemen riset tetapi bukan fokus utama",
+        "C": "Kode 4, karena menggunakan tiga sumber berarti lintas konteks",
+        "D": "Tidak setuju: merangkum hanya mereproduksi pengetahuan (kode 1); kodenya naik jika siswa membandingkan dan mengontraskan informasi dari berbagai sumber"
+      },
+      "answer": "D",
+      "explanation": "Siswa yang mencari informasi lalu menulis makalah yang menjelaskan temuan hanya mereproduksi pengetahuan. Jika makalah membandingkan dan mengontraskan berbagai sumber, barulah itu konstruksi pengetahuan."
+    },
+    {
+      "id": 13,
+      "topic": "Merancang Ulang Kegiatan",
+      "cognitive_level": "Create",
+      "difficulty": "medium",
+      "question": "Siswa yang sudah terbiasa dengan barometer diminta mengukurnya untuk menentukan tekanan atmosfer (bukan KP). Perubahan mana yang paling efektif agar kegiatan memenuhi syarat konstruksi pengetahuan?",
+      "options": {
+        "A": "Siswa membandingkan beberapa penjelasan tentang perubahan tekanan atmosfer dan menentukan penjelasan mana yang paling kredibel",
+        "B": "Siswa mengukur tekanan atmosfer dengan barometer di tiga lokasi berbeda",
+        "C": "Guru memberi lembar kerja dengan langkah pengukuran yang lebih rinci",
+        "D": "Siswa memotret barometer dan mengunggah foto ke Microsoft Teams"
+      },
+      "answer": "A",
+      "explanation": "Mengukur dengan alat yang sudah dikenal atau mengikuti langkah-langkah adalah prosedur, bukan KP. Membandingkan penjelasan dan menilai kredibilitasnya adalah evaluasi, sehingga memenuhi syarat."
+    },
+    {
+      "id": 14,
+      "topic": "Konstruksi Pengetahuan",
+      "cognitive_level": "Analyze",
+      "difficulty": "hard",
+      "question": "Kelas A: siswa yang belum belajar garis sejajar memeriksa banyak pasang garis untuk mengembangkan definisi 'sejajar'. Kelas B: siswa yang sudah belajar definisi 'sejajar' memakai definisi itu untuk memutuskan apakah beberapa garis sejajar. Mengapa hanya Kelas A yang memenuhi syarat konstruksi pengetahuan?",
+      "options": {
+        "A": "Karena Kelas A memeriksa lebih banyak garis daripada Kelas B",
+        "B": "Karena Kelas A bekerja berkelompok sedangkan Kelas B bekerja mandiri",
+        "C": "Karena siswa Kelas A menafsirkan dan menganalisis contoh untuk menghasilkan pemahaman yang baru bagi mereka, sedangkan Kelas B menerapkan pengetahuan yang sudah dimiliki",
+        "D": "Karena Kelas B tidak dinilai oleh guru"
+      },
+      "answer": "C",
+      "explanation": "Konstruksi pengetahuan melampaui reproduksi: siswa menghasilkan ide dan pemahaman yang baru bagi mereka. Siswa yang sudah mengetahui definisi hanya memakai prosedur yang telah dikenal."
+    },
+    {
+      "id": 15,
+      "topic": "Persyaratan Utama",
+      "cognitive_level": "Evaluate",
+      "difficulty": "medium",
+      "question": "Seorang guru merancang penilaian: 70% nilai untuk menemukan informasi dan 30% untuk menganalisis apa yang ditemukan. Bagaimana penilaian yang paling tepat terhadap kode konstruksi pengetahuan kegiatan ini?",
+      "options": {
+        "A": "Kode 3, karena analisis sudah ada dalam penilaian",
+        "B": "Kode 2, karena KP dibutuhkan tetapi bukan persyaratan utama",
+        "C": "Kode 1, karena analisis hanya 30% sehingga dianggap tidak ada",
+        "D": "Kode 4, karena ada dua jenis penilaian"
+      },
+      "answer": "B",
+      "explanation": "Analisis dibutuhkan sehingga bukan kode 1, tetapi karena bobot terbesar ada pada menemukan informasi, konstruksi pengetahuan bukan persyaratan utama. Hasilnya kode 2."
+    },
+    {
+      "id": 16,
+      "topic": "Peran Pendidik",
+      "cognitive_level": "Apply",
+      "difficulty": "medium",
+      "question": "Manakah tindakan guru yang paling mencerminkan peran sebagai co-constructor pengetahuan?",
+      "options": {
+        "A": "Menjelaskan materi dengan lengkap, lalu meminta siswa menyalin catatan",
+        "B": "Membagikan ringkasan materi agar siswa menghafalkannya",
+        "C": "Memberikan langkah kerja rinci yang harus diikuti persis oleh siswa",
+        "D": "Menyediakan pertanyaan pemantik dan sumber yang beragam, lalu memfasilitasi diskusi agar siswa menemukan jawaban mereka sendiri"
+      },
+      "answer": "D",
+      "explanation": "Pendidik co-constructor mendorong siswa mengajukan pertanyaan, terlibat dalam wacana sosial, dan menemukan jawaban sendiri, bukan sekadar memberi konten."
+    },
+    {
+      "id": 17,
+      "topic": "Microsoft Tools",
+      "cognitive_level": "Apply",
+      "difficulty": "easy",
+      "question": "Siswa harus mengumpulkan dan mengatur hasil riset dari banyak situs web sebelum menganalisisnya. Fitur Microsoft mana yang paling sesuai?",
+      "options": {
+        "A": "Fitur Koleksi di Microsoft Edge",
+        "B": "Grafik SmartArt di Word",
+        "C": "Immersive Reader di OneNote",
+        "D": "Tab buku teks digital di Microsoft Teams"
+      },
+      "answer": "A",
+      "explanation": "Microsoft Edge mendukung organisasi riset melalui fitur Koleksi, sehingga siswa dapat mengatur hasil penelitian sebelum menganalisis atau menggunakannya untuk membangun pengetahuan baru."
+    },
+    {
+      "id": 18,
+      "topic": "Microsoft Tools",
+      "cognitive_level": "Apply",
+      "difficulty": "medium",
+      "question": "Guru ingin menyediakan satu lokasi digital yang menampung buku teks digital, situs web, dan konten tambahan yang dibutuhkan siswa untuk membangun pengetahuan. Alat apa yang paling tepat?",
+      "options": {
+        "A": "Grafik SmartArt di PowerPoint",
+        "B": "Immersive Reader",
+        "C": "Microsoft Teams dengan menambahkan tab",
+        "D": "Tinta digital di OneNote"
+      },
+      "answer": "C",
+      "explanation": "Microsoft Teams berfungsi sebagai hub kelas digital. Guru dapat menambahkan tab berisi buku teks digital, situs web, dan konten tambahan lainnya."
+    },
+    {
+      "id": 19,
+      "topic": "Microsoft Tools",
+      "cognitive_level": "Apply",
+      "difficulty": "medium",
+      "question": "Seorang siswa kesulitan memahami teks riset dan membutuhkan dukungan membaca serta terjemahan saat bekerja di buku catatan digital. Fitur mana yang paling relevan?",
+      "options": {
+        "A": "Fitur Koleksi di Microsoft Edge",
+        "B": "Immersive Reader di OneNote",
+        "C": "Grafik SmartArt di Word",
+        "D": "Tab di Microsoft Teams"
+      },
+      "answer": "B",
+      "explanation": "Saat siswa bekerja di OneNote, Immersive Reader menawarkan dukungan membaca dan terjemahan."
+    },
+    {
+      "id": 20,
+      "topic": "Microsoft Tools",
+      "cognitive_level": "Apply",
+      "difficulty": "medium",
+      "question": "Guru ingin siswa menyimpan konsep inti dari riset, menganotasi dan menganalisis temuan dengan tinta digital, serta memakai template organizer grafis yang mendorong interpretasi, analisis, sintesis, dan evaluasi. Alat mana yang paling cocok?",
+      "options": {
+        "A": "Fitur Koleksi di Microsoft Edge",
+        "B": "Tab di Microsoft Teams",
+        "C": "Grafik SmartArt di PowerPoint",
+        "D": "Buku Catatan Kelas OneNote"
+      },
+      "answer": "D",
+      "explanation": "OneNote Class Notebook memungkinkan guru menyimpan template organizer grafis, sedangkan siswa menyimpan konsep inti riset dan memakai tinta digital untuk anotasi dan analisis."
+    },
+    {
+      "id": 21,
+      "topic": "Merancang Ulang Kegiatan",
+      "cognitive_level": "Create",
+      "difficulty": "hard",
+      "question": "Guru ingin merancang kegiatan yang mencapai kode 5 pada rubrik konstruksi pengetahuan. Rancangan manakah yang paling tepat?",
+      "options": {
+        "A": "Siswa membaca satu bab buku, menjawab sepuluh soal pilihan ganda, lalu mempresentasikan jawabannya",
+        "B": "Siswa mengumpulkan data kependudukan dari tiga sumber dan menyusunnya dalam tabel",
+        "C": "Siswa mengevaluasi beberapa sumber tentang perubahan penduduk kota dan menarik kesimpulan, lalu menerapkannya untuk merancang usulan tata kota baru, dengan tujuan pembelajaran IPS dan matematika serta penilaian yang berfokus pada analisis dan penerapan",
+        "D": "Siswa menganalisis data penduduk lalu memakai PowerPoint untuk presentasi, dan guru hanya menilai konten IPS"
+      },
+      "answer": "C",
+      "explanation": "Kode 5 menuntut keempat hal: butuh KP, KP persyaratan utama, penerapan di konteks baru (merancang tata kota), dan interdisipliner (IPS dan matematika dalam tujuan serta penilaian). Opsi D gagal karena TIK bukan disiplin terpisah dan hanya satu mata pelajaran dinilai."
+    },
+    {
+      "id": 22,
+      "topic": "Refleksi dan Tindak Lanjut",
+      "cognitive_level": "Evaluate",
+      "difficulty": "hard",
+      "question": "Setelah menjalankan kegiatan yang didesain ulang, guru mendapati banyak siswa hanya menyalin contoh dan kesulitan menerapkan konsep di konteks baru. Langkah tindak lanjut mana yang paling sejalan dengan siklus refleksi dan perbaikan dalam modul?",
+      "options": {
+        "A": "Mengkaji apakah siswa butuh masukan tambahan yang tidak terantisipasi, meminta umpan balik rekan yang memahami 21CLD, lalu merevisi kegiatan agar tuntutan konteks barunya lebih terarah",
+        "B": "Kembali ke kegiatan hafalan agar semua siswa mencapai nilai yang sama",
+        "C": "Menghapus tuntutan penerapan dan menurunkan kodenya demi kemudahan penilaian",
+        "D": "Menyimpulkan bahwa konstruksi pengetahuan tidak cocok untuk kelas tersebut"
+      },
+      "answer": "A",
+      "explanation": "Modul mendorong guru merefleksikan apa yang terjadi, apakah siswa butuh masukan tambahan, apa yang berhasil dan tidak, lalu memperbaiki kegiatan, termasuk dengan umpan balik rekan. Tujuannya mengembangkan keterampilan KP, bukan menurunkannya."
+    },
+    {
+      "id": 23,
+      "topic": "Konstruksi Pengetahuan",
+      "cognitive_level": "Evaluate",
+      "difficulty": "hard",
+      "question": "Seorang guru berpendapat, 'Karena ada mesin pencari, siswa tidak perlu belajar fakta sama sekali.' Tanggapan mana yang paling sesuai dengan gagasan dalam modul?",
+      "options": {
+        "A": "Setuju sepenuhnya, karena fakta bisa dicari kapan saja",
+        "B": "Tidak setuju, karena menghafal fakta tetap menjadi tujuan utama pembelajaran abad ke-21",
+        "C": "Setuju, sehingga guru cukup membagikan tautan sumber tanpa perlu merancang kegiatan",
+        "D": "Sebagian benar: siswa tidak perlu menghafal banyak fakta, tetapi harus tahu cara memakai fakta untuk membangun pemahaman, membuat koneksi, dan menghasilkan ide"
+      },
+      "answer": "D",
+      "explanation": "Modul menyatakan bahwa dengan adanya mesin pencari, pelajar tidak perlu lagi menghafal banyak fakta. Namun mereka perlu menggunakan fakta untuk membangun pemahaman, koneksi, dan ide, sehingga desain kegiatan KP tetap penting."
+    },
+    {
+      "id": 24,
+      "topic": "Merancang Ulang Kegiatan",
+      "cognitive_level": "Apply",
+      "difficulty": "medium",
+      "question": "Seorang guru ingin mendesain ulang kegiatan yang saat ini kode 1 sesuai saran modul. Target minimal dan syarat yang tepat adalah...",
+      "options": {
+        "A": "Kode 2, cukup dengan menambahkan satu pertanyaan analisis",
+        "B": "Kode 3: siswa menafsirkan, menganalisis, mensintesis, atau mengevaluasi, dan upaya utama kegiatan adalah konstruksi pengetahuan",
+        "C": "Kode 5, karena semua kegiatan wajib interdisipliner",
+        "D": "Kode 4, karena penerapan di konteks baru wajib untuk setiap kegiatan"
+      },
+      "answer": "B",
+      "explanation": "Modul menyarankan mendesain ulang kegiatan agar mencapai setidaknya kode 3, yaitu siswa terlibat dalam interpretasi, analisis, sintesis, atau evaluasi dan upaya utama kegiatan adalah konstruksi pengetahuan."
+    },
+    {
+      "id": 25,
+      "topic": "Konstruksi Pengetahuan",
+      "cognitive_level": "Analyze",
+      "difficulty": "hard",
+      "question": "Manakah pasangan antara kegiatan siswa dan keterampilan konstruksi pengetahuan yang BENAR?",
+      "options": {
+        "A": "Menyelidiki faktor lingkungan lokal untuk menentukan yang paling memengaruhi migrasi burung: sintesis",
+        "B": "Membandingkan dan membedakan perspektif dari berbagai sumber: interpretasi",
+        "C": "Membaca deskripsi periode sejarah dan menyimpulkan mengapa orang pada masa itu berperilaku demikian: interpretasi",
+        "D": "Menilai kredibilitas beberapa kisah tentang peristiwa sejarah: analisis"
+      },
+      "answer": "C",
+      "explanation": "Interpretasi adalah menarik kesimpulan di luar makna harfiah. Opsi A adalah analisis, B adalah sintesis, dan D adalah evaluasi."
+    }
+  ]
+}

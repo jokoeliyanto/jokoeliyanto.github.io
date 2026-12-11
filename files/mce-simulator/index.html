@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simulasi Microsoft Certified Educator</title>
+<style>
+:root{--navy:#14213d;--blue:#2563eb;--cyan:#eaf2ff;--bg:#f4f6fa;--ink:#172033;--muted:#64748b;--line:#e2e8f0;--green:#15803d;--red:#b91c1c;--amber:#b45309}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 "Segoe UI",Arial,sans-serif}
+.top{background:var(--navy);color:white;padding:15px max(20px,calc((100% - 1120px)/2));display:flex;align-items:center;justify-content:space-between;gap:15px}
+.brand{font-weight:700;letter-spacing:.2px}.brand small{display:block;font-weight:400;color:#cbd5e1;font-size:12px}
+.wrap{max-width:1120px;margin:28px auto;padding:0 18px}.panel{background:#fff;border:1px solid var(--line);border-radius:15px;padding:26px;box-shadow:0 5px 20px #0f172a08}
+h1,h2,h3{line-height:1.2;margin:0 0 12px}h1{font-size:28px}h2{font-size:21px}p{margin:8px 0 14px}.muted{color:var(--muted)}.small{font-size:12px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:1.4fr .8fr;gap:18px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0}.stat{background:#f8fafc;border:1px solid var(--line);padding:13px;border-radius:11px}.stat b{display:block;font-size:22px}
+input[type=text]{width:100%;padding:12px 13px;border:1px solid #cbd5e1;border-radius:9px;font:inherit;margin:6px 0 14px}
+button{font:inherit;border:0;border-radius:9px;padding:11px 17px;cursor:pointer;font-weight:650}button:disabled{opacity:.45;cursor:not-allowed}.primary{background:var(--blue);color:#fff}.secondary{background:#eaf0f8;color:#1e293b}.danger{background:#fee2e2;color:#991b1b}.ghost{background:transparent;border:1px solid var(--line);color:inherit}
+.note{border-left:4px solid #60a5fa;background:#eff6ff;padding:12px 14px;border-radius:7px;margin:14px 0}.warning{border-left-color:#f59e0b;background:#fffbeb}
+.hidden{display:none!important}.pill{display:inline-block;background:#eaf2ff;color:#1d4ed8;border-radius:30px;padding:4px 9px;font-size:12px;font-weight:650}
+.exam-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:16px}.timer{font-size:23px;font-weight:750;font-variant-numeric:tabular-nums;background:#0f172a;color:white;padding:8px 14px;border-radius:10px;min-width:104px;text-align:center}.timer.warn{background:#b91c1c}
+.progress{height:8px;background:#e2e8f0;border-radius:99px;overflow:hidden;margin:12px 0 20px}.progress>div{height:100%;background:var(--blue);width:0;transition:width .2s}
+.exam-grid{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:18px}.qnum{font-size:13px;color:var(--muted);font-weight:700}.question{font-size:19px;font-weight:650;margin:12px 0 20px;line-height:1.5}
+.option{display:flex;gap:12px;align-items:flex-start;padding:13px 14px;border:1px solid var(--line);border-radius:10px;margin:9px 0;cursor:pointer;background:white}.option:hover{border-color:#93c5fd;background:#f8fbff}.option.selected{border:2px solid var(--blue);background:#eff6ff;padding:12px 13px}.letter{flex:0 0 27px;height:27px;border-radius:7px;background:#edf2f7;display:grid;place-items:center;font-weight:700}.selected .letter{background:var(--blue);color:white}
+.navgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;margin:12px 0}.navbtn{padding:8px 0;background:#f1f5f9;border:1px solid #e2e8f0}.navbtn.answered{background:#dbeafe;border-color:#93c5fd;color:#1d4ed8}.navbtn.current{outline:2px solid var(--blue);outline-offset:1px}.navbtn.flagged:after{content:" ⚑";color:#b45309}
+.sidebox{border:1px solid var(--line);border-radius:11px;padding:14px;margin-bottom:12px}.actions{display:flex;justify-content:space-between;gap:10px;margin-top:22px}.actions-right{display:flex;gap:8px}
+.result-score{font-size:48px;font-weight:800;color:var(--navy);line-height:1.1}.result-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}.result-card{border:1px solid var(--line);border-radius:11px;padding:14px;background:#fafcff}
+.review{border:1px solid var(--line);border-radius:12px;margin:12px 0;overflow:hidden}.review summary{cursor:pointer;padding:14px;font-weight:650;background:#f8fafc}.review-body{padding:14px}.correct{color:var(--green);font-weight:700}.incorrect{color:var(--red);font-weight:700}.key{display:inline-block;border-radius:6px;background:#dcfce7;color:#166534;padding:2px 8px;font-weight:750}
+.footer{max-width:1120px;margin:20px auto 35px;padding:0 18px;color:var(--muted);font-size:12px}
+@media(max-width:800px){.grid,.exam-grid{grid-template-columns:1fr}.exam-head{align-items:flex-start}.stats,.result-cards{grid-template-columns:1fr 1fr}.panel{padding:18px}.top{padding:13px 18px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="brand">MCE PRACTICE CENTER<small>Simulasi ujian • Bahasa Indonesia</small></div><div class="small" style="color:#dbeafe">21CLD · Educator ICT Skills</div></header>
+<main class="wrap">
+<section id="start" class="panel">
+ <span class="pill">MODE SIMULASI</span><h1 style="margin-top:12px">Microsoft Certified Educator</h1>
+ <p class="muted">Latihan ujian berbasis bank soal 21CLD Modul 1–7. Soal diambil secara acak dari seluruh bank yang tersedia.</p>
+ <div class="stats"><div class="stat"><b>50</b><span class="small">Soal per sesi</span></div><div class="stat"><b>60:00</b><span class="small">Waktu simulasi</span></div><div class="stat"><b>7</b><span class="small">Bank soal</span></div></div>
+ <div class="grid">
+  <div>
+   <label for="candidate"><b>Nama peserta (opsional)</b></label><input id="candidate" type="text" placeholder="Masukkan nama peserta">
+   <div class="note"><b>Petunjuk ujian</b><ul><li>50 soal pilihan ganda, satu jawaban terbaik per soal.</li><li>Waktu berjalan setelah tombol Mulai ditekan.</li><li>Gunakan navigasi nomor soal untuk berpindah. Jawaban tersimpan otomatis selama sesi.</li><li>Tombol Tandai digunakan untuk meninjau soal nanti.</li><li>Hasil, kunci jawaban, dan pembahasan ditampilkan setelah ujian dikumpulkan.</li></ul></div>
+   <div class="note warning"><b>Catatan durasi dan pengawasan</b><br>Timer 60 menit adalah pengaturan simulasi latihan, bukan pernyataan bahwa durasi resmi ujian MCE saat ini pasti sama. Aplikasi ini meniru alur ujian berbasis komputer (timer, navigasi, penanda, konfirmasi submit, dan fullscreen), tetapi bukan Pearson VUE dan tidak melakukan verifikasi identitas, perekaman kamera/mikrofon, atau pengawasan proktor.</div>
+   <button class="primary" id="startBtn">Muat bank soal & mulai ujian</button>
+   <p id="loadStatus" class="small" aria-live="polite"></p>
+  </div>
+  <div>
+   <div class="sidebox"><h3>Bank soal terpasang</h3><div id="bankList" class="small">Memeriksa manifest…</div></div>
+   <div class="sidebox"><h3>Pengaturan sesi</h3><p class="small">Jumlah soal: <b>50</b><br>Pengambilan: acak dan tersebar dari semua bank<br>Bahasa: Indonesia<br>Umpan balik: setelah submit</p></div>
+  </div>
+ </div>
+</section>
+<section id="exam" class="hidden">
+ <div class="exam-head"><div><span class="pill">SEDANG BERLANGSUNG</span><div class="small" id="candidateLabel" style="margin-top:6px"></div></div><div><div class="small" style="text-align:center">SISA WAKTU</div><div id="timer" class="timer">60:00</div></div></div>
+ <div class="progress"><div id="progressBar"></div></div>
+ <div class="exam-grid">
+  <div class="panel">
+   <div class="qnum" id="qmeta"></div><div class="question" id="qtext"></div><div id="options"></div>
+   <div class="actions"><div class="actions-right"><button class="secondary" id="prevBtn">← Sebelumnya</button><button class="secondary" id="nextBtn">Berikutnya →</button></div><button class="ghost" id="flagBtn">⚑ Tandai soal</button></div>
+  </div>
+  <aside>
+   <div class="sidebox"><b>Navigasi soal</b><p class="small">Biru = sudah dijawab · ⚑ = ditandai</p><div class="navgrid" id="navgrid"></div><p class="small" id="answeredCount"></p></div>
+   <div class="sidebox"><b>Kontrol ujian</b><p class="small">Pastikan semua jawaban sudah diperiksa sebelum mengumpulkan.</p><button class="primary" style="width:100%" id="submitBtn">Selesaikan ujian</button></div>
+  </aside>
+ </div>
+</section>
+<section id="results" class="panel hidden">
+ <span class="pill">HASIL SIMULASI</span><h1 style="margin-top:12px">Ujian selesai</h1><p class="muted" id="resultCandidate"></p>
+ <div class="result-cards"><div class="result-card"><div class="small">Skor</div><div class="result-score" id="scorePct">0%</div></div><div class="result-card"><div class="small">Jawaban benar</div><h2 id="correctCount">0 / 50</h2></div><div class="result-card"><div class="small">Durasi pengerjaan</div><h2 id="duration">00:00</h2></div></div>
+ <div class="note" id="resultMessage"></div>
+ <h2>Ringkasan per dimensi / bank</h2><div id="categoryResults"></div>
+ <h2 style="margin-top:24px">Kunci jawaban dan pembahasan</h2><p class="small">Kunci ditampilkan setelah ujian selesai. Buka setiap soal untuk melihat jawaban Anda, kunci, dan pembahasan.</p>
+ <div id="reviewList"></div>
+ <div style="margin-top:20px;display:flex;gap:10px;flex-wrap:wrap"><button class="primary" id="retryBtn">Buat sesi acak baru</button><button class="secondary" id="printBtn">Cetak hasil</button></div>
+</section>
+</main>
+<div class="footer">Simulasi belajar mandiri. Materi dan bank soal bersumber dari file JSON yang disediakan pengguna. Bukan produk resmi Microsoft atau Pearson VUE.</div>
+<script>
+const EXAM_COUNT=50, EXAM_SECONDS=60*60;
+let allQuestions=[], examQuestions=[], answers={}, flagged=new Set(), current=0, startedAt=0, deadline=0, timerHandle=null, candidate="";
+const $=id=>document.getElementById(id);
+function shuffle(a){let x=[...a];for(let i=x.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[x[i],x[j]]=[x[j],x[i]]}return x}
+function escapeHtml(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+async function loadBanks(){
+ const manifestRes=await fetch("./manifest.json",{cache:"no-store"}); if(!manifestRes.ok)throw Error("manifest.json tidak ditemukan");
+ const manifest=await manifestRes.json(); if(!Array.isArray(manifest.banks)||!manifest.banks.length)throw Error("Daftar bank kosong");
+ const loaded=[];
+ for(const bank of manifest.banks){
+  const res=await fetch("./data/"+encodeURIComponent(bank.file),{cache:"no-store"});if(!res.ok)throw Error("Gagal membaca "+bank.file);
+  const data=await res.json();const qs=data.questions||[];
+  qs.forEach((q,i)=>{
+   if(!q.question||!q.options||!q.answer||!q.options[q.answer])return;
+   loaded.push({...q,_bank:bank.title||data.meta?.title||bank.file,_source:bank.file,_uid:bank.file+"_"+(q.id??i)});
+  });
+ }
+ if(loaded.length<EXAM_COUNT)throw Error("Bank hanya berisi "+loaded.length+" soal valid; minimal 50 diperlukan.");
+ allQuestions=loaded;
+ $("bankList").innerHTML=manifest.banks.map(b=>`<div style="padding:5px 0;border-bottom:1px solid #edf2f7">✓ ${escapeHtml(b.title)} <span style="float:right">${b.count??"—"}</span></div>`).join("")+`<p><b>${loaded.length} soal tersedia</b></p>`;
+ return loaded;
+}
+function chooseExam(pool){
+ // Sebarkan pemilihan secara merata ke semua bank, lalu acak urutan akhir.
+ const groups=new Map();pool.forEach(q=>{if(!groups.has(q._source))groups.set(q._source,[]);groups.get(q._source).push(q)});
+ const entries=[...groups.entries()].map(([k,v])=>[k,shuffle(v)]);
+ const picked=[];
+ // Round-robin memastikan semua bank ikut, termasuk bank dengan jumlah soal berbeda.
+ while(picked.length<EXAM_COUNT){
+  let moved=false;
+  for(const [,arr] of entries){if(arr.length&&picked.length<EXAM_COUNT){picked.push(arr.pop());moved=true}}
+  if(!moved)break;
+ }
+ return shuffle(picked).map((q,i)=>{
+  const pairs=shuffle(Object.entries(q.options));
+  return {...q,_displayOptions:pairs,_correctText:q.options[q.answer],_correctLetter:pairs.findIndex(([k,v])=>v===q.options[q.answer])};
+ });
+}
+function begin(){
+ candidate=$("candidate").value.trim()||"Peserta";
+ examQuestions=chooseExam(allQuestions);answers={};flagged=new Set();current=0;startedAt=Date.now();deadline=startedAt+EXAM_SECONDS*1000;
+ $("candidateLabel").textContent="Peserta: "+candidate;
+ $("start").classList.add("hidden");$("results").classList.add("hidden");$("exam").classList.remove("hidden");
+ try{document.documentElement.requestFullscreen?.().catch(()=>{})}catch(e){}
+ renderQuestion();tick();timerHandle=setInterval(tick,500);
+}
+function renderQuestion(){
+ const q=examQuestions[current];$("qmeta").textContent=`SOAL ${current+1} DARI ${examQuestions.length} · ${q.topic||"21CLD"} · ${q.cognitive_level||"—"}`;
+ $("qtext").textContent=q.question;
+ $("options").innerHTML=q._displayOptions.map(([key,val],i)=>`<div class="option ${answers[current]===i?"selected":""}" data-index="${i}"><span class="letter">${String.fromCharCode(65+i)}</span><span>${escapeHtml(val)}</span></div>`).join("");
+ [...$("options").querySelectorAll(".option")].forEach(el=>el.addEventListener("click",()=>{answers[current]=Number(el.dataset.index);renderQuestion()}));
+ $("prevBtn").disabled=current===0;$("nextBtn").disabled=current===examQuestions.length-1;
+ $("flagBtn").textContent=flagged.has(current)?"⚑ Hapus tanda":"⚑ Tandai soal";
+ $("progressBar").style.width=(Object.keys(answers).length/examQuestions.length*100)+"%";
+ $("answeredCount").textContent=`Terjawab ${Object.keys(answers).length} dari ${examQuestions.length}`;
+ renderNav();
+}
+function renderNav(){
+ $("navgrid").innerHTML=examQuestions.map((q,i)=>`<button class="navbtn ${answers[i]!==undefined?"answered":""} ${i===current?"current":""} ${flagged.has(i)?"flagged":""}" data-i="${i}">${i+1}</button>`).join("");
+ [...$("navgrid").querySelectorAll("button")].forEach(b=>b.addEventListener("click",()=>{current=Number(b.dataset.i);renderQuestion()}));
+}
+function tick(){
+ const left=Math.max(0,Math.ceil((deadline-Date.now())/1000));const m=Math.floor(left/60),s=left%60;
+ $("timer").textContent=String(m).padStart(2,"0")+":"+String(s).padStart(2,"0");
+ $("timer").classList.toggle("warn",left<=300);
+ if(left===0){clearInterval(timerHandle);finish(true)}
+}
+function finish(auto=false){
+ if(!auto){const unanswered=examQuestions.length-Object.keys(answers).length;const msg=unanswered?`Masih ada ${unanswered} soal belum dijawab. `:"";if(!confirm(msg+"Kumpulkan jawaban sekarang? Setelah dikumpulkan, jawaban tidak dapat diubah."))return}
+ clearInterval(timerHandle);try{if(document.fullscreenElement)document.exitFullscreen?.()}catch(e){}
+ const elapsed=Math.min(EXAM_SECONDS,Math.round((Date.now()-startedAt)/1000));
+ let correct=0;const cats={};
+ examQuestions.forEach((q,i)=>{
+  const ok=answers[i]!==undefined&&q._displayOptions[answers[i]][1]===q._correctText;
+  if(ok)correct++;
+  const c=q._bank;cats[c]??={total:0,correct:0};cats[c].total++;if(ok)cats[c].correct++;
+ });
+ $("exam").classList.add("hidden");$("results").classList.remove("hidden");
+ $("resultCandidate").textContent="Peserta: "+candidate+(auto?" · Waktu habis":"");
+ $("scorePct").textContent=Math.round(correct/examQuestions.length*100)+"%";
+ $("correctCount").textContent=correct+" / "+examQuestions.length;
+ $("duration").textContent=String(Math.floor(elapsed/60)).padStart(2,"0")+":"+String(elapsed%60).padStart(2,"0");
+ $("resultMessage").textContent=auto?"Waktu simulasi telah habis dan jawaban dikumpulkan otomatis.":(correct>=40?"Latihan sangat baik. Tetap tinjau pembahasan untuk memperkuat pemahaman.":correct>=30?"Hasil cukup baik. Pelajari kembali dimensi dengan skor terendah.":"Gunakan pembahasan sebagai peta belajar, lalu coba sesi baru.");
+ $("categoryResults").innerHTML=Object.entries(cats).map(([name,v])=>`<div style="margin:10px 0"><div style="display:flex;justify-content:space-between;gap:10px"><b>${escapeHtml(name.replace("Bank Soal HOTS Simulasi Microsoft Certified Educator - ",""))}</b><span>${v.correct}/${v.total} benar</span></div><div class="progress" style="margin:5px 0"><div style="width:${v.correct/v.total*100}%"></div></div></div>`).join("");
+ $("reviewList").innerHTML=examQuestions.map((q,i)=>{
+  const selected=answers[i]===undefined?null:q._displayOptions[answers[i]];
+  const ok=selected&&selected[1]===q._correctText;
+  const keyIndex=q._displayOptions.findIndex(x=>x[1]===q._correctText);
+  const keyLetter=String.fromCharCode(65+keyIndex);
+  return `<details class="review"><summary>Soal ${i+1} · ${ok?'<span class="correct">Benar</span>': '<span class="incorrect">Salah / kosong</span>'} · Kunci ${keyLetter}</summary><div class="review-body"><p><b>${escapeHtml(q.question)}</b></p><p>Jawaban Anda: ${selected?`<b>${String.fromCharCode(65+answers[i])}. ${escapeHtml(selected[1])}</b>`:"<i>Tidak dijawab</i>"}</p><p>Kunci jawaban: <span class="key">${keyLetter}</span> ${escapeHtml(q._correctText)}</p><p><b>Pembahasan:</b> ${escapeHtml(q.explanation||"Pembahasan belum tersedia pada bank soal.")}</p><p class="small">${escapeHtml(q.topic||"")} · ${escapeHtml(q._bank)}</p></div></details>`;
+ }).join("");
+ window.scrollTo({top:0,behavior:"smooth"});
+}
+$("startBtn").addEventListener("click",async()=>{
+ $("startBtn").disabled=true;$("loadStatus").textContent="Memuat bank soal…";
+ try{await loadBanks();$("loadStatus").textContent=`Berhasil memuat ${allQuestions.length} soal dari ${new Set(allQuestions.map(q=>q._source)).size} bank.`;begin()}
+ catch(e){$("loadStatus").textContent="Tidak dapat memuat bank: "+e.message+" Coba muat ulang halaman.";$("startBtn").disabled=false}
+});
+$("prevBtn").addEventListener("click",()=>{if(current>0){current--;renderQuestion()}});
+$("nextBtn").addEventListener("click",()=>{if(current<examQuestions.length-1){current++;renderQuestion()}});
+$("flagBtn").addEventListener("click",()=>{flagged.has(current)?flagged.delete(current):flagged.add(current);renderQuestion()});
+$("submitBtn").addEventListener("click",()=>finish(false));
+$("retryBtn").addEventListener("click",()=>{ $("results").classList.add("hidden");$("start").classList.remove("hidden");$("startBtn").disabled=false;$("loadStatus").textContent="Bank soal tetap dimuat. Tekan tombol mulai untuk mengacak sesi baru.";});
+$("printBtn").addEventListener("click",()=>window.print());
+window.addEventListener("beforeunload",e=>{if(!$("exam").classList.contains("hidden")){e.preventDefault();e.returnValue=""}});
+</script>
+</body></html>

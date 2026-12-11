@@ -1,0 +1,387 @@
+{
+  "meta": {
+    "title": "Bank Soal HOTS Simulasi Microsoft Certified Educator - Regulasi Diri 21CLD (Modul 6)",
+    "language": "id",
+    "total_questions": 25,
+    "level": "HOTS (Analyze, Evaluate, Create; disertai beberapa Apply untuk penerapan konsep)",
+    "source": "Modul 6: Mengembangkan Fungsi Eksekutif Peserta Didik dengan Dimensi Regulasi Diri 21CLD (Microsoft Elevate x Mereka)",
+    "format_note": "Setiap soal memiliki empat opsi A-D. Field answer berisi huruf jawaban benar. Explanation berisi alasan jawaban. Cognitive_level menunjukkan proses kognitif dominan. Jika opsi diacak, gunakan teks options[answer] sebagai kunci."
+  },
+  "questions": [
+    {
+      "id": 1,
+      "topic": "Rubrik dan Decision Tree",
+      "cognitive_level": "Analyze",
+      "difficulty": "hard",
+      "question": "Sebuah sekolah mengadakan proyek pembuatan taman kelas selama tiga minggu. Guru menetapkan tujuan dan kriteria keberhasilan sejak awal. Namun guru juga menentukan seluruh langkah, jadwal harian, pembagian peran, dan tenggat setiap anggota. Siswa hanya mengikuti instruksi. Kode regulasi diri yang paling tepat adalah ...",
+      "options": {
+        "A": "Kode 1, karena semua proyek yang dipandu guru tidak termasuk regulasi diri",
+        "B": "Kode 2, karena kegiatan jangka panjang dan tujuan serta kriteria tersedia, tetapi siswa tidak merencanakan pekerjaan sendiri",
+        "C": "Kode 3, karena siswa bekerja dalam kelompok",
+        "D": "Kode 4, karena proyek berlangsung lebih dari lima hari"
+      },
+      "answer": "B",
+      "explanation": "Prasyarat durasi serta tujuan/kriteria terpenuhi. Namun kesempatan merencanakan pekerjaan sendiri tidak diberikan, sehingga Kode 2."
+    },
+    {
+      "id": 2,
+      "topic": "Durasi Kegiatan",
+      "cognitive_level": "Evaluate",
+      "difficulty": "hard",
+      "question": "Guru meminta siswa mengamati kebiasaan membaca selama empat hari. Tujuan dan kriteria keberhasilan sudah dibagikan, siswa memilih sendiri kapan mencatat, dan mereka boleh merevisi laporan setelah umpan balik. Berdasarkan ambang waktu pada Modul 6, keputusan yang paling tepat adalah ...",
+      "options": {
+        "A": "Kode 4 karena siswa merencanakan dan merevisi",
+        "B": "Kode 3 karena ada umpan balik",
+        "C": "Kode 1 karena empat hari belum memenuhi definisi kegiatan jangka panjang pada rubrik",
+        "D": "Kode 2 karena tujuan sudah diberikan"
+      },
+      "answer": "C",
+      "explanation": "Modul menetapkan aktivitas lima hari atau lebih sebagai jangka panjang. Empat hari belum memenuhi prasyarat tersebut, sehingga Kode 1."
+    },
+    {
+      "id": 3,
+      "topic": "Tujuan dan Kriteria",
+      "cognitive_level": "Analyze",
+      "difficulty": "hard",
+      "question": "Siswa mengerjakan proyek selama dua minggu dan bebas menentukan jadwal serta langkah kerja. Akan tetapi, guru baru menjelaskan tujuan pembelajaran dan kriteria keberhasilan setelah proyek selesai. Apa implikasi paling tepat terhadap pengodean?",
+      "options": {
+        "A": "Kegiatan otomatis Kode 3 karena siswa bebas merencanakan",
+        "B": "Kegiatan Kode 1 karena tujuan dan kriteria harus diketahui sebelum pekerjaan diselesaikan",
+        "C": "Kegiatan Kode 4 karena proyek berlangsung dua minggu",
+        "D": "Kegiatan Kode 2 karena semua proyek dua minggu minimal Kode 2"
+      },
+      "answer": "B",
+      "explanation": "Tujuan dan kriteria keberhasilan sebelumnya merupakan prasyarat. Karena baru diberikan setelah proyek, kegiatan masuk Kode 1 meskipun durasi panjang."
+    },
+    {
+      "id": 4,
+      "topic": "Menilai Durasi",
+      "cognitive_level": "Analyze",
+      "difficulty": "hard",
+      "question": "Dua rancangan berikut dibandingkan: (1) siswa mencatat makanan pada dua hari berbeda; (2) siswa membuat jurnal nutrisi selama satu minggu. Mengapa rancangan kedua lebih sesuai dengan prasyarat durasi regulasi diri?",
+      "options": {
+        "A": "Karena jurnal selalu lebih menarik daripada catatan",
+        "B": "Karena satu minggu memenuhi batas kegiatan jangka panjang lima hari atau lebih, sehingga ada ruang untuk merencanakan dan memantau pekerjaan",
+        "C": "Karena kegiatan nutrisi tidak membutuhkan tujuan",
+        "D": "Karena pencatatan dua hari tidak dapat dinilai"
+      },
+      "answer": "B",
+      "explanation": "Modul secara eksplisit memberi contoh dua hari sebagai bukan jangka panjang dan jurnal satu minggu sebagai jangka panjang."
+    },
+    {
+      "id": 5,
+      "topic": "Merencanakan Pekerjaan",
+      "cognitive_level": "Evaluate",
+      "difficulty": "hard",
+      "question": "Dalam proyek debat perubahan iklim selama dua minggu, guru membagi siswa ke dalam peran peneliti, penulis, dan pembicara. Guru memberikan urutan langkah dan tenggat rinci. Apakah siswa merencanakan pekerjaan mereka sendiri?",
+      "options": {
+        "A": "Ya, karena mereka bekerja selama dua minggu",
+        "B": "Ya, karena setiap siswa memiliki peran",
+        "C": "Tidak, karena pembagian peran, langkah, dan jadwal ditentukan guru",
+        "D": "Tidak, karena debat tidak dapat menjadi proyek regulasi diri"
+      },
+      "answer": "C",
+      "explanation": "Durasi panjang tidak cukup. Jika peran, langkah, dan timeline ditentukan guru, siswa tidak memiliki kesempatan merencanakan pekerjaan sendiri."
+    },
+    {
+      "id": 6,
+      "topic": "Merencanakan Pekerjaan",
+      "cognitive_level": "Apply",
+      "difficulty": "medium",
+      "question": "Kelompok siswa mendapat proyek penelitian selama sepuluh hari. Desain tugas mana yang paling jelas memberi kesempatan kepada siswa untuk merencanakan pekerjaan sendiri?",
+      "options": {
+        "A": "Guru membagikan daftar langkah harian yang harus diikuti tanpa perubahan",
+        "B": "Siswa memilih warna sampul dan jenis huruf laporan",
+        "C": "Kelompok menentukan pembagian topik, memilih alat, menyusun tenggat riset, penulisan, dan latihan presentasi sendiri",
+        "D": "Guru menetapkan semua tugas dan meminta siswa mengumpulkan hasil pada hari terakhir"
+      },
+      "answer": "C",
+      "explanation": "Perencanaan mencakup memecah tugas, memilih alat, membuat jadwal/tenggat, dan membagi pekerjaan."
+    },
+    {
+      "id": 7,
+      "topic": "Keputusan Kecil vs Rencana",
+      "cognitive_level": "Evaluate",
+      "difficulty": "hard",
+      "question": "Guru mengklaim siswa telah merencanakan proyek karena mereka boleh memilih warna poster dan jenis huruf. Kritik paling kuat terhadap klaim tersebut adalah ...",
+      "options": {
+        "A": "Pilihan warna hanya keputusan kecil dan tidak menunjukkan perencanaan langkah, jadwal, alat, atau pembagian pekerjaan",
+        "B": "Semua pilihan visual dilarang dalam regulasi diri",
+        "C": "Perencanaan hanya dapat dilakukan secara individu",
+        "D": "Siswa harus memilih tujuan pembelajaran sendiri agar dianggap merencanakan"
+      },
+      "answer": "A",
+      "explanation": "Modul menyatakan keputusan pada aspek kecil tugas tidak memenuhi syarat perencanaan pekerjaan sendiri."
+    },
+    {
+      "id": 8,
+      "topic": "Kriteria Keberhasilan",
+      "cognitive_level": "Apply",
+      "difficulty": "medium",
+      "question": "Seorang guru ingin membantu siswa memantau kualitas proyek selama pengerjaan, bukan hanya mengetahui nilai akhir. Praktik yang paling sesuai dengan modul adalah ...",
+      "options": {
+        "A": "Membagikan rubrik setelah nilai akhir keluar",
+        "B": "Membagikan tujuan pembelajaran dan kriteria keberhasilan sebelum proyek dimulai agar siswa dapat memeriksa kemajuan selama proses",
+        "C": "Menyampaikan tujuan hanya kepada ketua kelompok",
+        "D": "Memberikan komentar umum pada akhir semester"
+      },
+      "answer": "B",
+      "explanation": "Tujuan dan kriteria sejak awal memungkinkan siswa memeriksa kemajuan serta kualitas pekerjaan mereka sendiri."
+    },
+    {
+      "id": 9,
+      "topic": "Umpan Balik Efektif",
+      "cognitive_level": "Analyze",
+      "difficulty": "hard",
+      "question": "Seorang guru menulis komentar “Bagus sekali!” pada draf laporan siswa. Mengapa komentar tersebut belum cukup sebagai umpan balik efektif menurut Modul 6?",
+      "options": {
+        "A": "Karena umpan balik hanya boleh diberikan secara lisan",
+        "B": "Karena pujian umum tidak menjelaskan secara spesifik hal yang sudah baik atau langkah perbaikan yang diperlukan",
+        "C": "Karena umpan balik harus selalu berupa angka",
+        "D": "Karena siswa tidak boleh menerima pujian"
+      },
+      "answer": "B",
+      "explanation": "Modul membedakan pujian umum dari umpan balik yang spesifik, terkait tujuan dan kriteria, serta memberi panduan untuk kemajuan."
+    },
+    {
+      "id": 10,
+      "topic": "Umpan Balik Efektif",
+      "cognitive_level": "Create",
+      "difficulty": "hard",
+      "question": "Siswa menyusun laporan eksperimen. Guru ingin memberi umpan balik yang membantu siswa memperbaiki kualitas analisis. Komentar yang paling efektif adalah ...",
+      "options": {
+        "A": "“Bagus, lanjutkan.”",
+        "B": "“Laporanmu menarik.”",
+        "C": "“Grafik sudah memiliki judul dan label sumbu. Namun, kesimpulan belum merujuk pada pola data; tambahkan dua bukti dari hasil pengamatan untuk mendukung klaimmu.”",
+        "D": "“Nilaimu 75.”"
+      },
+      "answer": "C",
+      "explanation": "Komentar C menyebutkan kekuatan, kesenjangan spesifik, dan tindakan perbaikan yang berkaitan dengan kualitas hasil."
+    },
+    {
+      "id": 11,
+      "topic": "Revisi Berdasarkan Umpan Balik",
+      "cognitive_level": "Analyze",
+      "difficulty": "hard",
+      "question": "Siswa membuat game MakeCode Arcade dan langsung mengunggah versi pertama untuk dimainkan teman. Tidak ada sesi uji coba, komentar, atau kesempatan memperbaiki game. Unsur apa yang belum terpenuhi?",
+      "options": {
+        "A": "Kegiatan jangka panjang",
+        "B": "Tujuan pembelajaran",
+        "C": "Kesempatan merevisi pekerjaan berdasarkan umpan balik",
+        "D": "Penggunaan teknologi"
+      },
+      "answer": "C",
+      "explanation": "Modul menyebut skenario ini sebagai contoh tidak adanya revisi berdasarkan umpan balik."
+    },
+    {
+      "id": 12,
+      "topic": "Revisi Berdasarkan Umpan Balik",
+      "cognitive_level": "Evaluate",
+      "difficulty": "hard",
+      "question": "Siswa menulis esai persuasif. Rubrik dibagikan sejak awal, tetapi siswa baru melihat rubrik setelah esai dinilai untuk memahami nilai yang diperoleh. Apakah ini merupakan revisi berdasarkan umpan balik?",
+      "options": {
+        "A": "Ya, karena rubrik tersedia sejak awal",
+        "B": "Ya, karena siswa membaca komentar setelah penilaian",
+        "C": "Tidak, karena rubrik tidak digunakan untuk merefleksikan draf dan memperbaiki esai sebelum dikumpulkan",
+        "D": "Tidak, karena esai bukan produk pembelajaran"
+      },
+      "answer": "C",
+      "explanation": "Modul secara eksplisit membedakan penggunaan rubrik setelah penilaian dengan penggunaan rubrik untuk refleksi draf dan revisi."
+    },
+    {
+      "id": 13,
+      "topic": "Sumber Umpan Balik",
+      "cognitive_level": "Analyze",
+      "difficulty": "hard",
+      "question": "Peserta didik menerima komentar dari teman sebaya dan menggunakan refleksi diri untuk memperbaiki hasil proyek. Berdasarkan Modul 6, pernyataan yang tepat adalah ...",
+      "options": {
+        "A": "Umpan balik hanya sah jika berasal dari guru",
+        "B": "Umpan balik dapat berasal dari pendidik, teman sebaya, atau proses refleksi diri yang disengaja",
+        "C": "Refleksi diri tidak dapat menjadi dasar revisi",
+        "D": "Teman sebaya hanya boleh memberi pujian"
+      },
+      "answer": "B",
+      "explanation": "Modul menyatakan umpan balik dapat berasal dari pendidik atau teman sebaya, dan revisi juga dapat didasarkan pada refleksi diri yang disengaja."
+    },
+    {
+      "id": 14,
+      "topic": "Kode 2 ke 3",
+      "cognitive_level": "Create",
+      "difficulty": "hard",
+      "question": "Sebuah proyek berlangsung dua minggu, tujuan dan kriteria dibagikan sejak awal, tetapi guru menentukan semua jadwal dan langkah. Agar proyek meningkat dari Kode 2 ke Kode 3, perubahan yang paling tepat adalah ...",
+      "options": {
+        "A": "Menambah durasi proyek menjadi tiga minggu tanpa mengubah desain",
+        "B": "Memberi siswa kesempatan menentukan subtugas, alat, pembagian peran, jadwal, dan tenggat mereka sendiri",
+        "C": "Menambah jumlah soal latihan",
+        "D": "Membagikan rubrik setelah tugas dinilai"
+      },
+      "answer": "B",
+      "explanation": "Untuk mencapai Kode 3, setelah prasyarat durasi dan tujuan/kriteria terpenuhi, siswa perlu memiliki kesempatan merencanakan pekerjaan sendiri."
+    },
+    {
+      "id": 15,
+      "topic": "Kode 3 ke 4",
+      "cognitive_level": "Create",
+      "difficulty": "hard",
+      "question": "Siswa menjalankan proyek selama dua minggu, mengetahui tujuan dan kriteria sejak awal, serta menyusun jadwal dan pembagian kerja sendiri. Namun, mereka menyerahkan produk final tanpa menerima atau menerapkan umpan balik. Perubahan yang diperlukan untuk mencapai Kode 4 adalah ...",
+      "options": {
+        "A": "Meminta siswa mengumpulkan produk lebih cepat",
+        "B": "Menyediakan siklus umpan balik yang spesifik dan waktu untuk merevisi produk sebelum penyerahan akhir",
+        "C": "Menetapkan seluruh jadwal oleh guru",
+        "D": "Menghapus kriteria keberhasilan"
+      },
+      "answer": "B",
+      "explanation": "Kode 4 menambahkan kesempatan merevisi pekerjaan berdasarkan umpan balik setelah tiga kondisi sebelumnya terpenuhi."
+    },
+    {
+      "id": 16,
+      "topic": "Membedakan Penilaian dan Revisi",
+      "cognitive_level": "Evaluate",
+      "difficulty": "hard",
+      "question": "Siswa mempresentasikan proyek, guru memberi komentar setelah presentasi selesai, lalu nilai dimasukkan ke rapor. Tidak ada kesempatan untuk memperbaiki produk. Kesimpulan paling tepat adalah ...",
+      "options": {
+        "A": "Sudah memenuhi revisi karena guru memberi komentar",
+        "B": "Belum memenuhi revisi berdasarkan umpan balik karena siswa tidak memiliki kesempatan menerapkan masukan untuk meningkatkan pekerjaan",
+        "C": "Pasti Kode 4 karena presentasi dinilai",
+        "D": "Umpan balik tidak boleh diberikan setelah presentasi"
+      },
+      "answer": "B",
+      "explanation": "Adanya komentar saja belum cukup; peserta didik harus memiliki kesempatan merevisi pekerjaan berdasarkan umpan balik."
+    },
+    {
+      "id": 17,
+      "topic": "Tools Microsoft",
+      "cognitive_level": "Apply",
+      "difficulty": "medium",
+      "question": "Guru ingin memastikan siswa selalu dapat merujuk pada tujuan pembelajaran dan kriteria keberhasilan selama proyek. Alat yang secara khusus disebut modul untuk membagikan dan menyimpan rujukan tersebut adalah ...",
+      "options": {
+        "A": "OneNote Class Notebook",
+        "B": "Microsoft Paint",
+        "C": "Microsoft Voice Recorder",
+        "D": "Microsoft Sway"
+      },
+      "answer": "A",
+      "explanation": "Modul menjelaskan OneNote Class Notebook untuk membagikan tujuan dan kriteria di awal serta menjadi rujukan selama kegiatan."
+    },
+    {
+      "id": 18,
+      "topic": "Tools Microsoft",
+      "cognitive_level": "Apply",
+      "difficulty": "medium",
+      "question": "Guru mengumpulkan tugas melalui Microsoft Teams dan ingin memberi komentar pada pekerjaan, mengembalikannya kepada siswa, lalu meminta mereka meningkatkan hasilnya. Fungsi ini mendukung bagian regulasi diri yang mana?",
+      "options": {
+        "A": "Menentukan topik tanpa tujuan",
+        "B": "Siklus umpan balik dan revisi",
+        "C": "Mengganti tujuan pembelajaran setelah tugas selesai",
+        "D": "Menghapus kebutuhan refleksi"
+      },
+      "answer": "B",
+      "explanation": "Teams mendukung pemberian umpan balik pada pekerjaan yang dikirim dan pengembalian tugas agar siswa dapat meningkatkannya."
+    },
+    {
+      "id": 19,
+      "topic": "Tools Microsoft",
+      "cognitive_level": "Apply",
+      "difficulty": "medium",
+      "question": "Seorang siswa ingin memecah proyek besar menjadi tugas-tugas kecil, membuat agenda harian, dan membagikan beberapa tugas dengan rekan kelompok. Alat yang paling sesuai dengan modul adalah ...",
+      "options": {
+        "A": "Microsoft To Do",
+        "B": "Microsoft WordArt",
+        "C": "Microsoft Photos",
+        "D": "Microsoft Edge Collections"
+      },
+      "answer": "A",
+      "explanation": "Modul menyebut Microsoft To Do untuk agenda harian, memecah proyek menjadi tugas, dan berbagi tugas dengan rekan."
+    },
+    {
+      "id": 20,
+      "topic": "Tools Microsoft",
+      "cognitive_level": "Analyze",
+      "difficulty": "hard",
+      "question": "Sebuah tim kelas perlu menetapkan bagian proyek kepada tiap anggota dan melacak kemajuan setiap orang. Pilihan yang paling sesuai dengan uraian Modul 6 adalah ...",
+      "options": {
+        "A": "Tasks by Planner dan To Do di Microsoft Teams",
+        "B": "Voice Recorder",
+        "C": "PowerPoint Designer",
+        "D": "Microsoft Clipchamp saja"
+      },
+      "answer": "A",
+      "explanation": "Tasks by Planner dan To Do di Teams membantu memecah proyek, menetapkan bagian kepada anggota, dan melacak kemajuan."
+    },
+    {
+      "id": 21,
+      "topic": "Tools Microsoft",
+      "cognitive_level": "Apply",
+      "difficulty": "medium",
+      "question": "Siswa ingin mengatur catatan penelitian, curah gagasan, dan draf agar mudah ditemukan serta memecah proyek menjadi langkah-langkah. Fitur yang disebut modul adalah ...",
+      "options": {
+        "A": "Tag di OneNote",
+        "B": "Slide Master di PowerPoint",
+        "C": "Mail Merge di Word",
+        "D": "Immersive Reader di Teams"
+      },
+      "answer": "A",
+      "explanation": "Modul menjelaskan Tag di OneNote untuk mengatur penelitian, brainstorming, draf, dan merinci langkah proyek."
+    },
+    {
+      "id": 22,
+      "topic": "Mengode Kegiatan",
+      "cognitive_level": "Evaluate",
+      "difficulty": "hard",
+      "question": "Sebuah kegiatan berlangsung enam hari. Tujuan dan kriteria keberhasilan dibagikan sebelum mulai. Siswa memilih alat dan menyusun jadwal sendiri, tetapi guru tidak menyediakan kesempatan menerima atau menggunakan umpan balik untuk revisi. Kode yang paling tepat adalah ...",
+      "options": {
+        "A": "Kode 1",
+        "B": "Kode 2",
+        "C": "Kode 3",
+        "D": "Kode 4"
+      },
+      "answer": "C",
+      "explanation": "Durasi, tujuan/kriteria, dan perencanaan mandiri terpenuhi. Kesempatan revisi berdasarkan umpan balik tidak tersedia, sehingga Kode 3."
+    },
+    {
+      "id": 23,
+      "topic": "Mengode Kegiatan",
+      "cognitive_level": "Evaluate",
+      "difficulty": "hard",
+      "question": "Siswa mengerjakan proyek selama sepuluh hari, tujuan dan kriteria tersedia sejak awal, siswa menentukan jadwal dan pembagian tugas, lalu bertukar draf untuk memberi komentar dan memperbaiki hasil sebelum dikumpulkan. Kode yang paling tepat adalah ...",
+      "options": {
+        "A": "Kode 1",
+        "B": "Kode 2",
+        "C": "Kode 3",
+        "D": "Kode 4"
+      },
+      "answer": "D",
+      "explanation": "Keempat unsur terpenuhi: jangka panjang, tujuan/kriteria sejak awal, perencanaan mandiri, dan revisi berdasarkan umpan balik."
+    },
+    {
+      "id": 24,
+      "topic": "Menganalisis Desain Proyek",
+      "cognitive_level": "Analyze",
+      "difficulty": "hard",
+      "question": "Guru menyusun proyek tiga minggu dengan tujuan dan kriteria keberhasilan. Siswa boleh memilih aplikasi presentasi sendiri, tetapi semua subtugas, urutan kerja, pembagian peran, dan tenggat sudah ditentukan guru. Penilaian yang paling akurat adalah ...",
+      "options": {
+        "A": "Siswa sudah merencanakan pekerjaan karena memilih aplikasi",
+        "B": "Pilihan aplikasi saja merupakan keputusan kecil dan belum cukup untuk menunjukkan perencanaan pekerjaan sendiri; jika prasyarat awal terpenuhi, desain paling sesuai Kode 2",
+        "C": "Kegiatan Kode 4 karena ada pilihan teknologi",
+        "D": "Kegiatan Kode 3 karena guru menentukan tenggat"
+      },
+      "answer": "B",
+      "explanation": "Memilih alat dapat menjadi bagian perencanaan, tetapi satu keputusan kecil saja tidak cukup jika jadwal, subtugas, dan pembagian kerja seluruhnya ditetapkan guru."
+    },
+    {
+      "id": 25,
+      "topic": "Merancang Kegiatan Terpadu",
+      "cognitive_level": "Create",
+      "difficulty": "hard",
+      "question": "Guru ingin merancang proyek kampanye hemat energi selama dua minggu. Rancangan mana yang paling kuat untuk mencapai Kode 4?",
+      "options": {
+        "A": "Guru menentukan tujuan, semua langkah, jadwal, dan produk final; siswa mengumpulkan sekali tanpa revisi",
+        "B": "Siswa mengetahui tujuan dan kriteria sejak awal, menentukan pembagian tugas serta jadwal, membuat draf kampanye, menerima umpan balik spesifik dari teman/guru, lalu merevisi sebelum publikasi",
+        "C": "Siswa bebas memilih warna poster dalam satu pertemuan",
+        "D": "Siswa membuat kampanye selama dua minggu, tetapi tujuan dan kriteria baru dijelaskan setelah nilai diberikan"
+      },
+      "answer": "B",
+      "explanation": "Rancangan B memenuhi durasi panjang, tujuan/kriteria sebelumnya, perencanaan oleh siswa, serta revisi berdasarkan umpan balik."
+    }
+  ]
+}

@@ -1,0 +1,387 @@
+{
+  "meta": {
+    "title": "Bank Soal HOTS Simulasi Microsoft Certified Educator - Dimensi Kolaborasi 21CLD (Modul 3)",
+    "language": "id",
+    "total_questions": 25,
+    "level": "HOTS (Apply, Analyze, Evaluate, Create)",
+    "source": "Modul 3: Melatih Keterampilan Kolaboratif dengan Dimensi Kolaborasi 21CLD (Microsoft Elevate x Mereka)",
+    "format_note": "Setiap soal memiliki 4 opsi (A-D). Field 'answer' berisi huruf opsi yang benar. Jika opsi diacak oleh aplikasi, cocokkan jawaban memakai teks opsi (options[answer]), bukan huruf. Field 'cognitive_level' menunjukkan level kognitif soal."
+  },
+  "questions": [
+    {
+      "id": 1,
+      "topic": "Rubrik dan Decision Tree",
+      "cognitive_level": "Apply",
+      "difficulty": "medium",
+      "question": "Guru membagi kelas menjadi kelompok beranggota empat orang. Tiap kelompok mendiskusikan dampak banjir, tetapi setiap siswa kemudian menulis dan mengumpulkan laporannya sendiri kepada guru. Berapa kode kolaborasi yang paling tepat?",
+      "options": {
+        "A": "Kode 1, karena siswa tidak diharuskan bekerja sama",
+        "B": "Kode 2, karena siswa bekerja sama berdiskusi tetapi tidak memiliki tanggung jawab bersama atas hasil",
+        "C": "Kode 3, karena diskusi kelompok otomatis menciptakan tanggung jawab bersama",
+        "D": "Kode 4, karena diskusi kelompok berarti ada keputusan substantif bersama"
+      },
+      "answer": "B",
+      "explanation": "Siswa bekerja sama dalam kelompok (ya), tetapi karena tiap siswa membuat produk sendiri, tidak ada tanggung jawab bersama (tidak). Maka kegiatan dikode 2."
+    },
+    {
+      "id": 2,
+      "topic": "Bekerja Sama",
+      "cognitive_level": "Apply",
+      "difficulty": "medium",
+      "question": "Seorang guru memimpin diskusi seluruh kelas tentang satu masalah dan semua siswa ikut berpendapat. Berapa kode kolaborasi untuk kegiatan ini, dan mengapa?",
+      "options": {
+        "A": "Kode 2, karena ada interaksi antarsiswa",
+        "B": "Kode 3, karena semua siswa bertanggung jawab atas diskusi",
+        "C": "Kode 4, karena siswa mengambil keputusan bersama dalam diskusi",
+        "D": "Kode 1, karena diskusi seluruh kelas tidak dihitung sebagai bekerja berpasangan atau berkelompok"
+      },
+      "answer": "D",
+      "explanation": "Rubrik menyatakan skenario 'seluruh kelas mendiskusikan suatu masalah' tidak memenuhi persyaratan bekerja sama, sehingga pertanyaan pertama decision tree dijawab 'tidak' dan kegiatan dikode 1."
+    },
+    {
+      "id": 3,
+      "topic": "Bekerja Sama",
+      "cognitive_level": "Analyze",
+      "difficulty": "hard",
+      "question": "Seorang siswa mewawancarai rekan di negara lain lewat Microsoft Teams tentang cuaca lokal. Berapa kode kolaborasi yang paling tepat?",
+      "options": {
+        "A": "Kode 2, karena siswa bekerja sama dengan orang di luar kelas tetapi tidak memiliki tanggung jawab bersama atas hasil",
+        "B": "Kode 1, karena bekerja dengan orang di luar kelas tidak dihitung sebagai kolaborasi",
+        "C": "Kode 3, karena wawancara lintas negara otomatis menciptakan tanggung jawab bersama",
+        "D": "Kode 5, karena memakai teknologi untuk berkolaborasi lintas lokasi"
+      },
+      "answer": "A",
+      "explanation": "Kolaborasi bisa melibatkan orang dari luar kelas dan memakai teknologi, sehingga syarat bekerja sama terpenuhi. Namun mewawancarai rekan tentang cuaca bukan tugas dengan tanggung jawab bersama atas hasil, sehingga kode 2."
+    },
+    {
+      "id": 4,
+      "topic": "Tanggung Jawab Bersama",
+      "cognitive_level": "Analyze",
+      "difficulty": "medium",
+      "question": "Pasangan siswa saling memberi umpan balik atas cerita yang ditulis masing-masing. Mengapa kegiatan ini tidak memenuhi syarat tanggung jawab bersama?",
+      "options": {
+        "A": "Karena umpan balik seharusnya hanya diberikan oleh guru",
+        "B": "Karena pasangan tidak termasuk bentuk kerja kelompok",
+        "C": "Karena strukturnya menyiratkan satu siswa 'memiliki' pekerjaan dan yang lain hanya membantu",
+        "D": "Karena kegiatan dilakukan lewat OneNote"
+      },
+      "answer": "C",
+      "explanation": "Tanggung jawab bersama lebih dari sekadar saling membantu. Siswa harus secara kolektif memiliki pekerjaan dan saling bertanggung jawab atas hasilnya, bukan satu pemilik dengan satu pembantu."
+    },
+    {
+      "id": 5,
+      "topic": "Rubrik dan Decision Tree",
+      "cognitive_level": "Apply",
+      "difficulty": "hard",
+      "question": "Kelompok siswa melakukan percobaan laboratorium bersama untuk menghasilkan satu data. Guru sudah menetapkan hipotesis, prosedur, dan daftar peran tiap anggota. Berapa kode kolaborasi yang tepat?",
+      "options": {
+        "A": "Kode 2, karena siswa hanya mengikuti instruksi",
+        "B": "Kode 3, karena ada tanggung jawab bersama tetapi tidak ada keputusan substantif oleh siswa",
+        "C": "Kode 4, karena percobaan dilakukan bersama-sama",
+        "D": "Kode 5, karena semua anggota terlibat dalam percobaan"
+      },
+      "answer": "B",
+      "explanation": "Siswa bekerja sama (ya) dan berbagi tanggung jawab atas percobaan (ya). Namun konten, proses, dan peran sudah ditentukan guru sehingga tidak ada keputusan substantif bersama (tidak). Maka kode 3."
+    },
+    {
+      "id": 6,
+      "topic": "Rubrik dan Decision Tree",
+      "cognitive_level": "Analyze",
+      "difficulty": "hard",
+      "question": "Tim penelitian bersama-sama menghasilkan satu laporan, memutuskan sendiri hipotesis, rencana kerja, dan peran masing-masing. Namun satu siswa dapat mengerjakan seluruh laporan dan anggota lain bisa melepaskan diri tanpa menghalangi laporan selesai. Berapa kode kolaborasi yang tepat?",
+      "options": {
+        "A": "Kode 4",
+        "B": "Kode 3",
+        "C": "Kode 5",
+        "D": "Kode 2"
+      },
+      "answer": "A",
+      "explanation": "Tiga pertanyaan pertama dijawab 'ya' (bekerja sama, tanggung jawab bersama, keputusan substantif), tetapi pekerjaan tidak saling bergantung karena anggota lain dapat melepaskan diri. Maka kode 4."
+    },
+    {
+      "id": 7,
+      "topic": "Saling Bergantung",
+      "cognitive_level": "Create",
+      "difficulty": "hard",
+      "question": "Agar kegiatan pada soal sebelumnya (kode 4) naik menjadi kode 5, rancangan ulang mana yang paling tepat?",
+      "options": {
+        "A": "Menambah jumlah anggota tiap kelompok",
+        "B": "Menunjuk satu ketua yang menyusun seluruh laporan",
+        "C": "Memberi nilai individu terpisah untuk laporan masing-masing anggota",
+        "D": "Membagi tugas penelitian sehingga tiap anggota meneliti aspek berbeda yang dibutuhkan agar laporan bersama lengkap, dengan akuntabilitas individu dan kelompok"
+      },
+      "answer": "D",
+      "explanation": "Pekerjaan saling bergantung ketika kontribusi semua anggota dibutuhkan agar produk berhasil, dengan akuntabilitas individu (tugas masing-masing krusial) dan akuntabilitas kelompok (negosiasi proses dan kesimpulan)."
+    },
+    {
+      "id": 8,
+      "topic": "Saling Bergantung",
+      "cognitive_level": "Analyze",
+      "difficulty": "hard",
+      "question": "Tiap siswa membuat halaman web tentang daerahnya sendiri yang ditautkan ke beranda kelas, tanpa perlu menyusun strategi bersama. Mengapa ini tidak saling bergantung, dan perbaikan apa yang paling tepat?",
+      "options": {
+        "A": "Karena produk digital tidak pernah dapat saling bergantung; perbaikannya mengganti dengan produk cetak",
+        "B": "Karena tiap bagian dikerjakan siswa berbeda; perbaikannya satu siswa mengerjakan semua halaman",
+        "C": "Karena siswa tidak perlu menyusun strategi bersama; perbaikannya siswa bersama-sama menentukan cara mengorganisasi informasi agar situs wisata utuh dan kohesif",
+        "D": "Karena tidak memakai Microsoft Teams; perbaikannya mengunggah halaman ke Teams"
+      },
+      "answer": "C",
+      "explanation": "Pembagian bagian yang berbeda tidak masalah selama siswa harus bekerja sama menentukan bagaimana mengatur informasi agar keseluruhan situs sebaik mungkin. Tanpa strategi bersama, pekerjaan mereka tidak saling bergantung."
+    },
+    {
+      "id": 9,
+      "topic": "Keputusan Substantif",
+      "cognitive_level": "Analyze",
+      "difficulty": "medium",
+      "question": "Manakah skenario yang memenuhi persyaratan keputusan substantif bersama?",
+      "options": {
+        "A": "Tim debat memutuskan sisi mana dari suatu isu yang akan mereka bela dan menegosiasikan ide-idenya",
+        "B": "Pasangan siswa memilih skema warna untuk presentasi mereka",
+        "C": "Pasangan siswa memilih hewan yang akan dipelajari berdasarkan preferensi pribadi",
+        "D": "Tim menugaskan peran dari daftar peran yang sudah ditentukan guru"
+      },
+      "answer": "A",
+      "explanation": "Memutuskan sisi debat adalah keputusan konten yang membentuk pekerjaan bersama dan menuntut negosiasi ide. Opsi B hanya fitur permukaan, C hanya preferensi pribadi, dan D proses yang direncanakan guru."
+    },
+    {
+      "id": 10,
+      "topic": "Keputusan Substantif",
+      "cognitive_level": "Analyze",
+      "difficulty": "medium",
+      "question": "Pasangan siswa memilih skema warna untuk presentasi mereka. Mengapa keputusan ini TIDAK dianggap substantif?",
+      "options": {
+        "A": "Karena warna tidak mungkin disepakati dua orang",
+        "B": "Karena menyangkut fitur permukaan yang tidak secara fundamental memengaruhi desain produk",
+        "C": "Karena keputusan visual selalu menjadi hak guru",
+        "D": "Karena keputusan substantif hanya berkaitan dengan konten akademik"
+      },
+      "answer": "B",
+      "explanation": "Keputusan tentang fitur permukaan tidak mengubah sifat dan kegunaan produk. Keputusan substantif tentang produk menyangkut desain mendasar, misalnya menyesuaikan presentasi untuk audiens tertentu. Opsi D keliru karena keputusan substantif mencakup konten, proses, atau produk."
+    },
+    {
+      "id": 11,
+      "topic": "Rubrik dan Decision Tree",
+      "cognitive_level": "Evaluate",
+      "difficulty": "hard",
+      "question": "Dalam sebuah proyek kelompok, siswa menghasilkan satu produk bersama. Guru menyediakan daftar peran (ketua, pencatat, penyaji) dan siswa hanya memilih peran dari daftar itu. Penilaian yang paling tepat adalah...",
+      "options": {
+        "A": "Kode 4, karena siswa memilih sendiri perannya",
+        "B": "Kode 2, karena siswa tidak memiliki tanggung jawab bersama",
+        "C": "Kode 5, karena setiap anggota punya peran berbeda",
+        "D": "Kode 3, karena guru yang merencanakan proses kerja sehingga siswa belum membuat keputusan substantif"
+      },
+      "answer": "D",
+      "explanation": "Menugaskan peran dari daftar yang ditentukan guru berarti pendidik yang merencanakan proses, bukan siswa. Tanggung jawab bersama ada, tetapi keputusan substantif belum, sehingga kode 3."
+    },
+    {
+      "id": 12,
+      "topic": "Keputusan Substantif",
+      "cognitive_level": "Analyze",
+      "difficulty": "hard",
+      "question": "Manakah pasangan antara contoh keputusan dan jenis keputusan substantif yang BENAR?",
+      "options": {
+        "A": "Memutuskan hipotesis yang akan diuji dalam percobaan: keputusan proses",
+        "B": "Memutuskan sikap pada topik yang akan ditulis: keputusan produk",
+        "C": "Memutuskan apa yang dilakukan, kapan, alat apa, dan siapa mengerjakan tiap tugas: keputusan proses",
+        "D": "Memutuskan bagaimana membentuk presentasi untuk audiens tertentu: keputusan konten"
+      },
+      "answer": "C",
+      "explanation": "Rencana tentang apa, kapan, alat, dan siapa adalah keputusan proses. Hipotesis dan sikap pada topik adalah keputusan konten, sedangkan bentuk presentasi untuk audiens tertentu adalah keputusan produk."
+    },
+    {
+      "id": 13,
+      "topic": "Merancang Ulang Kegiatan",
+      "cognitive_level": "Create",
+      "difficulty": "hard",
+      "question": "Kegiatan saat ini kode 3: kelompok menulis satu laporan bersama dengan instruksi guru yang sangat rinci (topik, langkah, dan pembagian tugas). Guru ingin menaikkannya ke kode 4 tanpa mengubah jenis produk. Perubahan mana yang paling tepat?",
+      "options": {
+        "A": "Mengurangi instruksi rinci dan meminta kelompok memutuskan sendiri fokus topik, rencana kerja, dan pembagian tugas",
+        "B": "Menambah jumlah halaman laporan",
+        "C": "Menambah jumlah anggota kelompok",
+        "D": "Meminta tiap siswa mencari satu sumber tambahan secara mandiri"
+      },
+      "answer": "A",
+      "explanation": "Kenaikan dari kode 3 ke 4 membutuhkan keputusan substantif bersama tentang konten, proses, atau produk. Opsi lain tidak memberi siswa kewenangan membuat keputusan yang membentuk pekerjaan mereka."
+    },
+    {
+      "id": 14,
+      "topic": "Konsep Kolaborasi",
+      "cognitive_level": "Evaluate",
+      "difficulty": "medium",
+      "question": "Seorang guru berkata, 'Saya sudah menerapkan kolaborasi tingkat tertinggi karena siswa duduk berkelompok dan diberi satu tugas.' Tanggapan yang paling sesuai dengan modul adalah...",
+      "options": {
+        "A": "Setuju, karena pembagian kelompok sudah cukup untuk kolaborasi",
+        "B": "Setuju, asalkan kelompok terdiri dari lebih dari lima siswa",
+        "C": "Tidak setuju, karena kegiatan tersebut pasti kode 2",
+        "D": "Tidak setuju: menempatkan siswa dalam kelompok tidak menjamin kolaborasi, perlu ada tanggung jawab bersama, keputusan substantif bersama, dan pekerjaan yang saling bergantung"
+      },
+      "answer": "D",
+      "explanation": "Modul menegaskan bahwa menempatkan siswa dalam kelompok kecil dan memberi tugas tidak menjamin kolaborasi. Tingkat kolaborasi bergantung pada struktur tugasnya, bukan sekadar susunan tempat duduk."
+    },
+    {
+      "id": 15,
+      "topic": "Kolaborasi dalam Aksi",
+      "cognitive_level": "Evaluate",
+      "difficulty": "hard",
+      "question": "Siswa di kelas Anda belum pernah berlatih bekerja sama, berbagi tanggung jawab, atau membuat keputusan substantif bersama. Seorang rekan menyarankan langsung membuat proyek yang saling bergantung. Saran yang paling sesuai dengan modul adalah...",
+      "options": {
+        "A": "Langsung menjalankan proyek saling bergantung agar siswa cepat belajar",
+        "B": "Membangun bertahap: latih bekerja sama, berbagi tanggung jawab, dan keputusan substantif lebih dulu sebagai prasyarat pekerjaan yang saling bergantung",
+        "C": "Menghindari kerja kelompok sampai semua siswa menguasai materi secara individual",
+        "D": "Memberikan hanya tugas individual agar tidak ada siswa yang mengandalkan temannya"
+      },
+      "answer": "B",
+      "explanation": "Pengalaman berkolaborasi memengaruhi kegiatan yang bisa dirancang. Siswa tidak dapat terlibat dalam pekerjaan saling bergantung tanpa pengalaman bekerja sama, berbagi tanggung jawab, dan membuat keputusan substantif, yang merupakan prasyaratnya."
+    },
+    {
+      "id": 16,
+      "topic": "Tanggung Jawab Bersama",
+      "cognitive_level": "Analyze",
+      "difficulty": "hard",
+      "question": "Siswa bekerja dengan seorang pakar dari luar sekolah melalui Teams. Agar kerja sama dengan peserta luar ini dihitung memenuhi syarat tanggung jawab bersama, apa syaratnya?",
+      "options": {
+        "A": "Pakar cukup hadir dalam panggilan Teams",
+        "B": "Pakar harus berasal dari sekolah yang sama",
+        "C": "Peserta luar juga harus saling bertanggung jawab atas hasil pekerjaan",
+        "D": "Pakar harus memberi nilai akhir untuk hasil kerja siswa"
+      },
+      "answer": "C",
+      "explanation": "Kerja kelompok dengan peserta didik atau orang dewasa dari luar kelas memenuhi syarat tanggung jawab bersama hanya jika peserta luar juga saling bertanggung jawab atas hasil pekerjaan."
+    },
+    {
+      "id": 17,
+      "topic": "Microsoft Tools",
+      "cognitive_level": "Apply",
+      "difficulty": "medium",
+      "question": "Guru ingin setiap kelompok memiliki wadah sendiri untuk berbagi sumber daya dan file, dan guru dapat menentukan apakah wadah itu terlihat oleh semua siswa atau hanya anggota kelompok tertentu. Fitur mana yang paling sesuai?",
+      "options": {
+        "A": "Channels di Microsoft Teams",
+        "B": "Posts di Microsoft Teams",
+        "C": "Microsoft Whiteboard",
+        "D": "Forms di Microsoft Teams"
+      },
+      "answer": "A",
+      "explanation": "Di Teams, pendidik membuat Channel untuk tiap kelompok sebagai wadah berbagi sumber daya dan file, dan memutuskan apakah channel dapat dilihat semua siswa atau anggota kelompok tertentu."
+    },
+    {
+      "id": 18,
+      "topic": "Microsoft Tools",
+      "cognitive_level": "Apply",
+      "difficulty": "medium",
+      "question": "Sebuah kelompok ingin menyusun survei bersama, membagikannya kepada responden, lalu menganalisis hasilnya langsung di Teams. Fitur mana yang paling tepat?",
+      "options": {
+        "A": "Tab Files untuk mengunggah dokumen",
+        "B": "Tab Posts untuk berdiskusi",
+        "C": "Teams calls untuk panggilan kelompok",
+        "D": "Tab Forms yang ditambahkan ke Channel"
+      },
+      "answer": "D",
+      "explanation": "Siswa dapat menambahkan tab Forms ke Channel mereka, berkolaborasi menyusun survei, lalu menganalisis hasilnya langsung di Teams setelah dibagikan kepada responden."
+    },
+    {
+      "id": 19,
+      "topic": "Microsoft Tools",
+      "cognitive_level": "Apply",
+      "difficulty": "medium",
+      "question": "Anggota kelompok ingin menuangkan ide secara visual dengan gambar, tulisan, dan sticky notes, serta saling mengedit dan berkomentar langsung dari perangkat Windows, Apple, maupun Android. Alat mana yang paling cocok?",
+      "options": {
+        "A": "Immersive Reader di OneNote",
+        "B": "Microsoft Whiteboard",
+        "C": "Teams calls",
+        "D": "Tab Files di Teams"
+      },
+      "answer": "B",
+      "explanation": "Microsoft Whiteboard menyediakan kanvas cerdas untuk kolaborasi visual, bisa digambar, ditulis, atau diketik, dengan sticky notes, tersedia lintas platform dan juga di Teams."
+    },
+    {
+      "id": 20,
+      "topic": "Microsoft Tools",
+      "cognitive_level": "Apply",
+      "difficulty": "medium",
+      "question": "Tiap kelompok membutuhkan bagian khusus untuk menyimpan catatan penelitian, opini, dan draf presentasi, serta membuat sketsa desain dengan tinta yang dapat diakses semua anggota. Alat mana yang paling sesuai?",
+      "options": {
+        "A": "Teams calls",
+        "B": "Forms",
+        "C": "Ruang kolaborasi di OneNote Class Notebook",
+        "D": "Immersive Reader"
+      },
+      "answer": "C",
+      "explanation": "Buku Catatan Kelas OneNote memiliki ruang kolaborasi. Tiap kelompok memakai bagian yang ditunjuk, dan dengan fitur tinta dapat membuat sketsa, diagram, dan keterangan yang bisa diakses seluruh anggota."
+    },
+    {
+      "id": 21,
+      "topic": "Microsoft Tools",
+      "cognitive_level": "Apply",
+      "difficulty": "medium",
+      "question": "Dalam proyek bersama siswa dari sekolah lain, sebagian siswa kesulitan membaca materi dalam bahasa asing. Fitur mana di Teams dan OneNote yang paling membantu?",
+      "options": {
+        "A": "Immersive Reader",
+        "B": "Microsoft Whiteboard",
+        "C": "Forms",
+        "D": "Channels"
+      },
+      "answer": "A",
+      "explanation": "Immersive Reader tersedia di Microsoft Teams dan OneNote untuk membantu siswa membaca dan menerjemahkan bahasa."
+    },
+    {
+      "id": 22,
+      "topic": "Merancang Ulang Kegiatan",
+      "cognitive_level": "Create",
+      "difficulty": "hard",
+      "question": "Rancangan kegiatan manakah yang paling berpeluang mencapai kode 5 pada rubrik kolaborasi?",
+      "options": {
+        "A": "Tiap siswa dalam kelompok menulis esai sendiri tentang topik yang sama lalu esai-esai itu digabung dalam satu file",
+        "B": "Kelompok memilih hewan favorit, guru menentukan prosedur dan peran, lalu tiap siswa mempresentasikan bagiannya sendiri",
+        "C": "Pasangan siswa saling memberi umpan balik atas cerita masing-masing di OneNote",
+        "D": "Kelompok memutuskan sendiri fokus masalah lokal, rencana kerja, dan peran; tiap anggota meneliti aspek berbeda yang dibutuhkan agar solusi tim lengkap, lalu bersama menyusun satu produk lewat Teams"
+      },
+      "answer": "D",
+      "explanation": "Opsi D memuat keempat unsur: bekerja sama, tanggung jawab bersama atas satu produk, keputusan substantif (fokus, rencana, peran), dan ketergantungan karena kontribusi tiap anggota dibutuhkan. Opsi A, B, dan C gagal pada unsur tertentu."
+    },
+    {
+      "id": 23,
+      "topic": "Tanggung Jawab Bersama",
+      "cognitive_level": "Evaluate",
+      "difficulty": "hard",
+      "question": "Guru A: siswa mengembangkan situs web bersama rekan di negara lain memakai Microsoft Office 365 dan berbagi tanggung jawab. Guru B: siswa mewawancarai rekan di negara lain tentang cuaca lokal. Pernyataan mana yang paling tepat?",
+      "options": {
+        "A": "Keduanya memenuhi syarat tanggung jawab bersama",
+        "B": "Kegiatan guru A memenuhi syarat tanggung jawab bersama, sedangkan kegiatan guru B tidak karena siswa tidak memiliki tanggung jawab bersama atas hasil",
+        "C": "Keduanya tidak memenuhi syarat karena melibatkan orang di luar kelas",
+        "D": "Hanya kegiatan guru B yang memenuhi syarat karena melibatkan wawancara"
+      },
+      "answer": "B",
+      "explanation": "Mengembangkan situs web bersama berarti siswa berbagi tanggung jawab atas satu produk. Wawancara adalah tugas yang dilakukan bersama, tetapi mereka tidak memiliki tanggung jawab bersama atas hasilnya."
+    },
+    {
+      "id": 24,
+      "topic": "Saling Bergantung",
+      "cognitive_level": "Create",
+      "difficulty": "hard",
+      "question": "Kelompok siswa meneliti katak bersama, tetapi tiap siswa membedah dan menulis laporan labnya sendiri. Perubahan mana yang paling tepat agar pekerjaan mereka menjadi saling bergantung?",
+      "options": {
+        "A": "Tiap siswa membedah lebih banyak katak",
+        "B": "Guru menambah pertanyaan pada laporan lab",
+        "C": "Tiap anggota meneliti sistem internal berbeda, lalu bersama membedah satu katak dan menulis satu laporan, dengan mengandalkan pekerjaan satu sama lain untuk mengidentifikasi yang terlihat",
+        "D": "Siswa saling mengoreksi laporan lab masing-masing"
+      },
+      "answer": "C",
+      "explanation": "Saling bergantung terjadi ketika produk akhir hanya berhasil jika setiap anggota berkontribusi dengan bagiannya. Pembagian sistem internal yang kemudian disatukan dalam satu pembedahan dan satu laporan menciptakan ketergantungan itu."
+    },
+    {
+      "id": 25,
+      "topic": "Refleksi dan Tindak Lanjut",
+      "cognitive_level": "Evaluate",
+      "difficulty": "hard",
+      "question": "Setelah kegiatan kelompok, guru mendapati satu atau dua siswa mengerjakan hampir seluruh pekerjaan kelompok. Langkah tindak lanjut yang paling sesuai dengan modul adalah...",
+      "options": {
+        "A": "Merancang ulang kegiatan agar partisipasi semua anggota dibutuhkan, dengan akuntabilitas individu (tugas tiap anggota krusial) dan akuntabilitas kelompok (negosiasi proses dan kesimpulan)",
+        "B": "Memberi nilai lebih tinggi kepada siswa yang paling aktif",
+        "C": "Kembali ke tugas individual sepenuhnya",
+        "D": "Memperpanjang waktu pengerjaan agar anggota lain sempat ikut"
+      },
+      "answer": "A",
+      "explanation": "Masalah umum dalam kerja kelompok adalah pekerjaan tidak dibagi adil. Modul menyarankan merancang kegiatan yang membutuhkan kontribusi semua anggota melalui dua tingkat akuntabilitas, lalu merefleksikan dan memperbaiki kegiatan."
+    }
+  ]
+}

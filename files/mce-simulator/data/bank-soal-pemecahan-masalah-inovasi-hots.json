@@ -1,0 +1,387 @@
+{
+  "meta": {
+    "title": "Bank Soal HOTS Simulasi Microsoft Certified Educator - Dimensi Pemecahan Masalah dan Inovasi Dunia Nyata 21CLD (Modul 4)",
+    "language": "id",
+    "total_questions": 25,
+    "level": "HOTS (Apply, Analyze, Evaluate, Create)",
+    "source": "Modul 4: Melakukan Inovasi Pembelajaran dengan Dimensi Pemecahan Masalah dan Inovasi Dunia Nyata 21CLD (Microsoft Elevate x Mereka)",
+    "format_note": "Setiap soal memiliki 4 opsi (A-D). Field 'answer' berisi huruf opsi yang benar. Jika opsi diacak oleh aplikasi, cocokkan jawaban memakai teks opsi (options[answer]), bukan huruf. Field 'cognitive_level' menunjukkan level kognitif soal."
+  },
+  "questions": [
+    {
+      "id": 1,
+      "topic": "Decision Tree",
+      "cognitive_level": "Analyze",
+      "difficulty": "hard",
+      "question": "Guru meminta siswa menghitung rata-rata konsumsi air dari tabel contoh yang telah disediakan. Rumus dan langkah kerja diberikan secara lengkap, lalu hasil dikumpulkan sebagai latihan. Kode yang paling tepat adalah ...",
+      "options": {
+        "A": "Kode 1, karena pemecahan masalah bukan syarat utama kegiatan",
+        "B": "Kode 2, karena semua kegiatan analisis data adalah pemecahan masalah",
+        "C": "Kode 3, karena air merupakan isu dunia nyata",
+        "D": "Kode 4, karena siswa menghasilkan angka yang dapat digunakan masyarakat"
+      },
+      "answer": "A",
+      "explanation": "Kegiatan berfokus pada penerapan prosedur yang telah ditentukan, bukan mengembangkan solusi untuk tantangan yang belum diketahui. Isu air yang nyata tidak otomatis menjadikan tugas ini pemecahan masalah dunia nyata."
+    },
+    {
+      "id": 2,
+      "topic": "Syarat Utama Pemecahan Masalah",
+      "cognitive_level": "Evaluate",
+      "difficulty": "hard",
+      "question": "Dua rancangan pembelajaran berikut diajukan. (1) Siswa membaca artikel banjir dan menjawab 15 pertanyaan. (2) Siswa menyelidiki penyebab genangan di sekitar sekolah, menentukan data yang perlu dikumpulkan, lalu membandingkan beberapa solusi. Penilaian paling tepat adalah ...",
+      "options": {
+        "A": "Keduanya memenuhi karena sama-sama membahas banjir",
+        "B": "Hanya rancangan 2 memenuhi karena siswa harus menyelidiki dan menentukan pendekatan solusi",
+        "C": "Hanya rancangan 1 memenuhi karena memiliki pertanyaan terstruktur",
+        "D": "Keduanya otomatis Kode 4 karena banjir merupakan masalah nyata"
+      },
+      "answer": "B",
+      "explanation": "Rancangan 2 menjadikan pemecahan masalah sebagai tuntutan utama. Rancangan 1 terutama menguji pemahaman bacaan."
+    },
+    {
+      "id": 3,
+      "topic": "Pemecahan Masalah vs Prosedur",
+      "cognitive_level": "Analyze",
+      "difficulty": "hard",
+      "question": "Siswa diminta membuat alat penyaring air sederhana. Guru memberikan daftar bahan, urutan perakitan, ukuran setiap komponen, dan cara pengujian yang harus diikuti tanpa perubahan. Apa kelemahan utama kegiatan ini jika diklaim sebagai pemecahan masalah?",
+      "options": {
+        "A": "Produk fisik tidak dapat menjadi bagian pemecahan masalah",
+        "B": "Siswa tidak menggunakan aplikasi Microsoft",
+        "C": "Prosedur dan solusi sudah ditentukan sehingga ruang penyelidikan dan perancangan pendekatan siswa sangat terbatas",
+        "D": "Pengujian selalu menghilangkan unsur pemecahan masalah"
+      },
+      "answer": "C",
+      "explanation": "Modul menekankan bahwa kegiatan pemecahan masalah tidak memberikan seluruh informasi dan prosedur. Siswa perlu menyelidiki parameter, menghasilkan alternatif, merancang, menguji, dan memperbaiki solusi."
+    },
+    {
+      "id": 4,
+      "topic": "Masalah Dunia Nyata",
+      "cognitive_level": "Analyze",
+      "difficulty": "hard",
+      "question": "Siswa menganalisis data kualitas udara yang dibuat guru untuk sebuah kota fiksi. Mereka merancang rekomendasi kebijakan, tetapi tidak ada komunitas nyata yang menjadi konteks atau audiens. Jika pemecahan masalah merupakan syarat utama, kode paling tepat adalah ...",
+      "options": {
+        "A": "Kode 1",
+        "B": "Kode 2",
+        "C": "Kode 3",
+        "D": "Kode 4"
+      },
+      "answer": "B",
+      "explanation": "Siswa melakukan pemecahan masalah, tetapi konteksnya bukan masalah dunia nyata karena menggunakan kota fiksi dan tidak ada kebutuhan autentik di luar konteks akademis."
+    },
+    {
+      "id": 5,
+      "topic": "Data Aktual",
+      "cognitive_level": "Evaluate",
+      "difficulty": "hard",
+      "question": "Sebuah kelas ingin meneliti pencemaran sungai di wilayahnya. Pilihan sumber data mana yang paling kuat mendukung karakteristik masalah dunia nyata menurut modul?",
+      "options": {
+        "A": "Tabel pencemaran rekaan yang disusun guru agar semua kelompok memperoleh angka sama",
+        "B": "Data aktual pemantauan sungai, pengamatan lapangan siswa, dan keterangan warga yang terdampak",
+        "C": "Angka acak dari internet tanpa mengetahui lokasi dan waktu pengukuran",
+        "D": "Data contoh dari buku teks tentang sungai di negara lain"
+      },
+      "answer": "B",
+      "explanation": "Jika data digunakan untuk memecahkan masalah dunia nyata, modul menekankan penggunaan data aktual, seperti catatan nyata, eksperimen sendiri, atau laporan langsung."
+    },
+    {
+      "id": 6,
+      "topic": "Audiens Autentik",
+      "cognitive_level": "Analyze",
+      "difficulty": "hard",
+      "question": "Siswa merancang taman komunitas untuk lahan kosong di wilayahnya. Mereka mengumpulkan kebutuhan warga dan membuat desain, tetapi hanya mempresentasikan hasil kepada teman sekelas. Apa kode paling tepat jika pemecahan masalah dan konteks nyata telah terpenuhi?",
+      "options": {
+        "A": "Kode 1",
+        "B": "Kode 2",
+        "C": "Kode 3",
+        "D": "Kode 4"
+      },
+      "answer": "C",
+      "explanation": "Masalahnya autentik dan siswa mengembangkan solusi, tetapi belum ada penerapan atau komunikasi kepada audiens di luar kelas yang mungkin mengimplementasikan ide."
+    },
+    {
+      "id": 7,
+      "topic": "Inovasi",
+      "cognitive_level": "Evaluate",
+      "difficulty": "hard",
+      "question": "Kelompok siswa menulis surat berisi usulan penambahan zebra cross di dekat sekolah. Surat itu hanya dikumpulkan kepada guru untuk dinilai. Mengapa kegiatan ini belum memenuhi unsur inovasi?",
+      "options": {
+        "A": "Surat bukan media yang dapat digunakan untuk inovasi",
+        "B": "Siswa tidak mengumpulkan data numerik",
+        "C": "Usulan belum disampaikan kepada pihak di luar kelas yang mungkin menindaklanjutinya dan belum diterapkan",
+        "D": "Masalah keselamatan jalan tidak termasuk masalah dunia nyata"
+      },
+      "answer": "C",
+      "explanation": "Modul memberi contoh surat kepada dewan kota: jika hanya diserahkan kepada pendidik, belum menjadi inovasi. Surat perlu disampaikan kepada pihak yang dapat menerapkan usulan."
+    },
+    {
+      "id": 8,
+      "topic": "Membedakan Kode 3 dan 4",
+      "cognitive_level": "Apply",
+      "difficulty": "hard",
+      "question": "Siswa menggunakan data kecelakaan aktual di sekitar sekolah untuk menentukan lokasi penyeberangan yang paling dibutuhkan. Mereka menyusun rekomendasi dan mengirimkannya kepada dinas perhubungan setempat. Dengan asumsi pemecahan masalah merupakan syarat utama, kode yang paling tepat adalah ...",
+      "options": {
+        "A": "Kode 1",
+        "B": "Kode 2",
+        "C": "Kode 3",
+        "D": "Kode 4"
+      },
+      "answer": "D",
+      "explanation": "Siswa memecahkan masalah nyata berbasis data aktual dan menyampaikan rekomendasi kepada audiens eksternal yang berpotensi menindaklanjuti. Ini memenuhi unsur inovasi."
+    },
+    {
+      "id": 9,
+      "topic": "Merancang Ulang Kegiatan",
+      "cognitive_level": "Create",
+      "difficulty": "hard",
+      "question": "Kegiatan siswa saat ini berada pada Kode 2: mereka merancang solusi untuk masalah penggunaan energi pada sebuah kota fiksi. Perubahan paling tepat agar kegiatan mencapai Kode 3 adalah ...",
+      "options": {
+        "A": "Menambahkan animasi pada presentasi solusi",
+        "B": "Mengganti konteks menjadi konsumsi energi nyata di gedung sekolah dan menggunakan data aktual, tetapi hasil tetap hanya dinilai guru",
+        "C": "Meminta siswa menghafalkan jenis energi terbarukan",
+        "D": "Mengirim presentasi kota fiksi ke grup kelas lain"
+      },
+      "answer": "B",
+      "explanation": "Perubahan tersebut mempertahankan pemecahan masalah tetapi memindahkannya ke konteks autentik dengan data aktual. Karena belum ada penerapan atau audiens eksternal, kegiatan berada pada Kode 3."
+    },
+    {
+      "id": 10,
+      "topic": "Merancang Ulang Kegiatan",
+      "cognitive_level": "Create",
+      "difficulty": "hard",
+      "question": "Sebuah proyek sudah berada pada Kode 3: siswa mengidentifikasi masalah sampah di pasar setempat, menganalisis data, dan merancang sistem pemilahan. Mereka tidak memiliki wewenang menerapkan sistem. Rancangan tindak lanjut terbaik untuk mencapai Kode 4 adalah ...",
+      "options": {
+        "A": "Menambahkan halaman refleksi individu untuk dikumpulkan kepada guru",
+        "B": "Membuat poster yang hanya dipajang di kelas",
+        "C": "Mempresentasikan rancangan dan bukti pendukung kepada pengelola pasar serta meminta tanggapan untuk kemungkinan penerapan",
+        "D": "Memperpanjang waktu pengerjaan tanpa mengubah audiens"
+      },
+      "answer": "C",
+      "explanation": "Jika siswa tidak memiliki wewenang menerapkan solusi, mereka dapat memenuhi inovasi dengan menyampaikan ide kepada pihak di luar kelas yang mungkin menerapkannya."
+    },
+    {
+      "id": 11,
+      "topic": "Keputusan dan Alternatif",
+      "cognitive_level": "Analyze",
+      "difficulty": "hard",
+      "question": "Dalam proyek mengurangi penggunaan plastik, kelompok siswa mengusulkan tiga alternatif: stasiun isi ulang, sistem wadah pakai ulang, dan kampanye pengurangan kemasan. Guru langsung memilih stasiun isi ulang sebelum siswa menguji kelayakannya. Apa revisi pembelajaran yang paling sesuai?",
+      "options": {
+        "A": "Meminta siswa menyelidiki kendala, membandingkan alternatif, menetapkan kriteria, lalu menguji solusi yang dipilih",
+        "B": "Meminta siswa membuat poster untuk pilihan guru",
+        "C": "Menghapus kegiatan pengumpulan data agar proyek lebih cepat",
+        "D": "Meminta siswa mengikuti langkah pemasangan yang sudah disiapkan"
+      },
+      "answer": "A",
+      "explanation": "Siswa perlu menyelidiki parameter masalah, menghasilkan alternatif, merancang pendekatan, serta menguji dan memperbaiki solusi. Keputusan yang sudah diambil guru mengurangi proses tersebut."
+    },
+    {
+      "id": 12,
+      "topic": "Masalah Nyata atau Topik Akademis",
+      "cognitive_level": "Evaluate",
+      "difficulty": "hard",
+      "question": "Manakah rancangan yang paling jelas memenuhi ciri masalah dunia nyata sebagaimana dijelaskan modul?",
+      "options": {
+        "A": "Mempelajari tanaman yang cocok untuk berbagai iklim melalui simulasi buku teks",
+        "B": "Membandingkan karakteristik taman di beberapa negara tanpa audiens tertentu",
+        "C": "Menyusun rencana taman komunitas untuk taman umum di kota sendiri berdasarkan kebutuhan warga dan kondisi lahan",
+        "D": "Menggambar taman impian untuk tugas seni tanpa batasan atau pengguna"
+      },
+      "answer": "C",
+      "explanation": "Rencana taman komunitas memiliki konteks spesifik, kebutuhan nyata, dan penerima manfaat yang masuk akal di luar kelas."
+    },
+    {
+      "id": 13,
+      "topic": "Inovasi Bukan Sekadar Produk",
+      "cognitive_level": "Evaluate",
+      "difficulty": "hard",
+      "question": "Siswa membuat video edukasi keamanan internet yang sangat baik menggunakan Microsoft Video Editor. Video hanya diunggah ke folder tugas dan tidak dibagikan kepada audiens sasaran. Pernyataan yang paling akurat adalah ...",
+      "options": {
+        "A": "Pasti Kode 4 karena video merupakan produk digital",
+        "B": "Belum memenuhi inovasi hanya karena menghasilkan video; perlu diterapkan atau disampaikan kepada audiens luar kelas yang dapat memperoleh manfaat",
+        "C": "Pasti Kode 1 karena menggunakan teknologi",
+        "D": "Kode 4 jika durasi video lebih dari lima menit"
+      },
+      "answer": "B",
+      "explanation": "Bentuk produk dan penggunaan aplikasi tidak menentukan inovasi. Modul mensyaratkan penerapan ide atau komunikasi kepada audiens nyata di luar kelas."
+    },
+    {
+      "id": 14,
+      "topic": "Pemilihan Tools",
+      "cognitive_level": "Apply",
+      "difficulty": "medium",
+      "question": "Siswa ingin mengumpulkan pendapat warga tentang titik genangan yang paling mengganggu, lalu menggunakan hasilnya sebagai salah satu dasar analisis. Kombinasi alat yang paling sesuai menurut fungsi pada modul adalah ...",
+      "options": {
+        "A": "Forms untuk mengumpulkan tanggapan dan Excel untuk menganalisis data",
+        "B": "PowerPoint untuk mengumpulkan tanggapan dan Voice Recorder untuk menghitung rata-rata",
+        "C": "Sway untuk mengukur kedalaman genangan dan Word untuk membuat simulasi",
+        "D": "Minecraft untuk mengirim survei dan Flip untuk mengolah data numerik"
+      },
+      "answer": "A",
+      "explanation": "Modul menyebut Microsoft Forms untuk mengumpulkan data dan Microsoft Excel untuk menganalisis data."
+    },
+    {
+      "id": 15,
+      "topic": "Pemilihan Tools",
+      "cognitive_level": "Apply",
+      "difficulty": "medium",
+      "question": "Tim siswa perlu berdiskusi langsung dengan ahli pengelolaan sampah yang berada di luar sekolah untuk memahami kendala penerapan solusi. Alat yang paling relevan dengan kebutuhan tersebut adalah ...",
+      "options": {
+        "A": "Microsoft Excel",
+        "B": "Microsoft Teams calls",
+        "C": "Microsoft Word",
+        "D": "Microsoft MakeCode Arcade"
+      },
+      "answer": "B",
+      "explanation": "Panggilan Microsoft Teams dapat digunakan untuk menghubungkan siswa dengan para ahli."
+    },
+    {
+      "id": 16,
+      "topic": "Pemilihan Tools",
+      "cognitive_level": "Evaluate",
+      "difficulty": "hard",
+      "question": "Siswa sudah menguji prototipe taman hemat air di Minecraft: Education Edition. Mereka perlu menyampaikan rancangan multimedia yang dapat diakses melalui web, berisi teks, gambar, video, dan formulir tanggapan. Alat paling sesuai adalah ...",
+      "options": {
+        "A": "Microsoft Sway",
+        "B": "Microsoft Voice Recorder",
+        "C": "Microsoft Excel",
+        "D": "Flip"
+      },
+      "answer": "A",
+      "explanation": "Modul menjelaskan Sway sebagai alat untuk membuat presentasi multimedia interaktif di web yang dapat memuat teks, gambar, video, file Office, dan Microsoft Forms."
+    },
+    {
+      "id": 17,
+      "topic": "Mengevaluasi Inovasi",
+      "cognitive_level": "Evaluate",
+      "difficulty": "hard",
+      "question": "Siswa merancang model matematika berdasarkan statistik performa tim basket dan mengirimkannya kepada pelatih untuk membantu menentukan target peningkatan pemain dan tim. Mengapa skenario ini dapat memenuhi inovasi?",
+      "options": {
+        "A": "Karena semua tugas matematika otomatis merupakan inovasi",
+        "B": "Karena Excel selalu menghasilkan solusi dunia nyata",
+        "C": "Karena hasil analisis ditujukan kepada audiens nyata yang dapat memanfaatkannya untuk mengambil tindakan",
+        "D": "Karena pelatih merupakan bagian dari sekolah"
+      },
+      "answer": "C",
+      "explanation": "Model matematika yang disampaikan kepada pelatih dapat memberi manfaat di luar latihan kelas dan dapat digunakan untuk menargetkan peningkatan."
+    },
+    {
+      "id": 18,
+      "topic": "Menggunakan Data",
+      "cognitive_level": "Analyze",
+      "difficulty": "hard",
+      "question": "Siswa menyimpulkan bahwa tanaman di kelas meningkatkan kualitas udara hanya berdasarkan satu pengukuran setelah tanaman diletakkan. Apa langkah perbaikan paling kuat agar solusi lebih dapat dipertanggungjawabkan?",
+      "options": {
+        "A": "Mengganti grafik dengan desain yang lebih menarik",
+        "B": "Mengumpulkan pengukuran yang relevan secara berulang, membandingkan kondisi sebelum dan sesudah dengan mempertimbangkan faktor lain, lalu mengevaluasi hasil",
+        "C": "Menggunakan data kota lain tanpa memeriksa kesesuaiannya",
+        "D": "Menghapus bagian metode agar kesimpulan lebih singkat"
+      },
+      "answer": "B",
+      "explanation": "Modul mendorong penyelidikan masalah dan pengujian serta pengulangan perbaikan solusi. Pengukuran yang lebih terencana memperkuat dasar kesimpulan."
+    },
+    {
+      "id": 19,
+      "topic": "Kriteria Produk Kompleks",
+      "cognitive_level": "Analyze",
+      "difficulty": "hard",
+      "question": "Siswa diminta merancang tempat sampah pintar yang harus memisahkan tiga jenis material, aman digunakan anak, tahan hujan, dan sesuai anggaran. Mengapa tugas ini dapat menjadi pemecahan masalah meskipun siswa belum menghadapi masalah yang sama sebelumnya?",
+      "options": {
+        "A": "Karena tugas mengharuskan mereka merancang produk kompleks yang memenuhi serangkaian persyaratan",
+        "B": "Karena semua kegiatan membuat kerajinan adalah pemecahan masalah",
+        "C": "Karena guru dapat menentukan seluruh desain dan prosedur",
+        "D": "Karena produk harus menggunakan perangkat lunak"
+      },
+      "answer": "A",
+      "explanation": "Modul menyebut perancangan produk kompleks yang memenuhi serangkaian persyaratan sebagai salah satu bentuk pemecahan masalah."
+    },
+    {
+      "id": 20,
+      "topic": "Membangun Tahapan Pembelajaran",
+      "cognitive_level": "Create",
+      "difficulty": "hard",
+      "question": "Siswa belum terbiasa menyelidiki masalah terbuka. Guru ingin merancang proyek penghematan air yang kelak mencapai Kode 4. Strategi awal yang paling tepat adalah ...",
+      "options": {
+        "A": "Langsung meminta siswa membuat kebijakan final tanpa pendampingan",
+        "B": "Memberikan seluruh solusi dan meminta siswa menyalinnya",
+        "C": "Memulai dengan masalah yang terjangkau, melatih siswa mengumpulkan informasi dan menghasilkan alternatif, lalu bertahap memberi ruang untuk menguji solusi dan berinteraksi dengan audiens nyata",
+        "D": "Menilai hanya kualitas desain poster"
+      },
+      "answer": "C",
+      "explanation": "Modul menekankan pengalaman dan kesiapan siswa. Kegiatan perlu direncanakan bertahap dan tidak harus langsung mencapai tingkat terdalam."
+    },
+    {
+      "id": 21,
+      "topic": "Refleksi Pembelajaran",
+      "cognitive_level": "Evaluate",
+      "difficulty": "hard",
+      "question": "Setelah proyek selesai, guru menemukan siswa antusias tetapi solusi yang diusulkan tidak mempertimbangkan biaya dan kewenangan pihak pelaksana. Tindak lanjut paling sesuai dengan modul adalah ...",
+      "options": {
+        "A": "Menganggap proyek berhasil karena siswa antusias",
+        "B": "Merefleksikan apa yang terjadi, masukan yang kurang, hal yang berhasil/tidak, meminta umpan balik rekan, lalu memperbaiki rancangan kegiatan",
+        "C": "Menghapus semua proyek berbasis masalah",
+        "D": "Mengganti penilaian dengan jumlah slide presentasi"
+      },
+      "answer": "B",
+      "explanation": "Modul meminta refleksi atas keterlibatan, keterampilan, masukan tak terduga, hal yang berhasil dan tidak, serta perbaikan kegiatan berdasarkan pengamatan dan umpan balik."
+    },
+    {
+      "id": 22,
+      "topic": "Membedakan Kode 1 dan 2",
+      "cognitive_level": "Analyze",
+      "difficulty": "hard",
+      "question": "Siswa diminta menulis ulang drama Shakespeare untuk penonton remaja dengan mengubah bahasa dan alur agar relevan. Mereka mengerjakan tantangan kreatif tersebut, tetapi tidak ada konteks kebutuhan nyata di luar tugas akademis. Kode yang paling tepat adalah ...",
+      "options": {
+        "A": "Kode 1",
+        "B": "Kode 2",
+        "C": "Kode 3",
+        "D": "Kode 4"
+      },
+      "answer": "B",
+      "explanation": "Modul memberi contoh menulis ulang drama untuk penonton remaja sebagai pemecahan masalah, tetapi bukan masalah dunia nyata jika tidak terkait kebutuhan autentik di luar konteks akademis."
+    },
+    {
+      "id": 23,
+      "topic": "Audiens dan Penerapan",
+      "cognitive_level": "Evaluate",
+      "difficulty": "hard",
+      "question": "Dua kelas menyelesaikan proyek yang sama tentang aksesibilitas taman. Kelas A mengirim desain kepada guru. Kelas B mempresentasikan desain kepada pengelola taman kota yang sedang mempertimbangkan renovasi. Dengan asumsi masalah dan proses pemecahan masalah keduanya autentik, perbedaan kode yang paling mungkin adalah ...",
+      "options": {
+        "A": "Kelas A Kode 4 dan Kelas B Kode 3",
+        "B": "Keduanya Kode 2 karena membuat desain",
+        "C": "Kelas A Kode 3 dan Kelas B Kode 4",
+        "D": "Keduanya Kode 4 karena menghasilkan desain"
+      },
+      "answer": "C",
+      "explanation": "Kelas A belum membawa solusi ke audiens luar kelas, sehingga Kode 3. Kelas B menyampaikan solusi kepada pihak yang mungkin menerapkannya, sehingga memenuhi inovasi dan Kode 4."
+    },
+    {
+      "id": 24,
+      "topic": "Rancangan Terpadu",
+      "cognitive_level": "Create",
+      "difficulty": "hard",
+      "question": "Sekolah ingin mengurangi risiko siswa terpeleset di koridor saat hujan. Rancangan manakah yang paling kuat berpotensi mencapai Kode 4?",
+      "options": {
+        "A": "Siswa membaca artikel keselamatan dan menjawab kuis",
+        "B": "Siswa membuat poster umum tentang musim hujan berdasarkan informasi buku",
+        "C": "Siswa mengidentifikasi titik licin di sekolah, mengumpulkan data kejadian dan kondisi lantai, membandingkan alternatif perbaikan, menguji prototipe penanda atau pelapis, lalu menyampaikan rekomendasi dan hasil uji kepada pengelola sekolah untuk ditindaklanjuti",
+        "D": "Siswa menggambar koridor ideal dan memajangnya di kelas"
+      },
+      "answer": "C",
+      "explanation": "Rancangan C menjadikan pemecahan masalah sebagai inti, menggunakan konteks dan data aktual sekolah, memberi ruang untuk alternatif dan pengujian, serta menyampaikan solusi kepada pihak yang dapat menerapkannya."
+    },
+    {
+      "id": 25,
+      "topic": "Menilai Klaim Inovasi",
+      "cognitive_level": "Evaluate",
+      "difficulty": "hard",
+      "question": "Seorang guru menyatakan proyeknya sudah Kode 4 karena setiap kelompok membuat prototipe aplikasi yang menyelesaikan masalah transportasi. Namun prototipe hanya dinilai guru dan tidak pernah diuji atau dipresentasikan kepada calon pengguna maupun pihak terkait. Evaluasi paling tepat adalah ...",
+      "options": {
+        "A": "Klaim benar karena prototipe selalu berarti inovasi",
+        "B": "Klaim belum didukung; produk perlu diterapkan atau ide disampaikan kepada audiens luar kelas yang mungkin mengimplementasikannya",
+        "C": "Klaim benar jika aplikasi dibuat dengan kode program sendiri",
+        "D": "Klaim salah karena solusi digital tidak termasuk inovasi"
+      },
+      "answer": "B",
+      "explanation": "Pembuatan prototipe saja tidak cukup untuk unsur inovasi. Modul mensyaratkan penerapan di dunia nyata atau komunikasi kepada pihak di luar kelas yang mungkin menerapkan ide tersebut."
+    }
+  ]
+}
