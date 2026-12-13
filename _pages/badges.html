@@ -61,8 +61,9 @@ author_profile: true
 </style>
 
 <script>
-// A row only scrolls when its badges do not fit on screen. The track is then
-// doubled so the -50% translate loops seamlessly from right to left.
+/* A row only scrolls when its badges do not fit on screen. The track is then
+   doubled so the -50% translate loops seamlessly from right to left.
+   Use block comments only: the compress layout puts this script on one line. */
 (function () {
   var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var rows = [];
@@ -81,7 +82,7 @@ author_profile: true
     if (reduceMotion || track.scrollWidth <= marquee.clientWidth) return;
     row.original.forEach(function (li) { track.appendChild(cloneOf(li)); });
     marquee.classList.add("is-moving");
-    // Constant speed (~50px per second) regardless of row length
+    /* Constant speed (~50px per second) regardless of row length */
     track.style.setProperty("--duration", track.scrollWidth / 2 / 50 + "s");
   }
 
