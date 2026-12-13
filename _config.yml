@@ -9,7 +9,7 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # Currently available options are "default", "air"
-default_mode             : "dark"    # "dark" or "light"; visitors can still switch with the toggle in the header
+default_mode             : "light"   # "dark" or "light"; visitors can still switch with the toggle in the header
 title                    : "Joko Eliyanto"
 title_separator          : "-"
 name                     : &name "Joko Eliyanto, S.Si., M.Pd."

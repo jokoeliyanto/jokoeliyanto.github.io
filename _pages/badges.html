@@ -12,7 +12,7 @@ author_profile: true
 
 {% assign badges = site.data.badges %}
 
-<p>Sertifikasi dan learning badge yang saya peroleh, dikelompokkan per penerbit. Klik nama badge untuk membuka halaman verifikasinya. Profil lengkap ada di <a href="{{ badges.profile }}" target="_blank" rel="noopener">Credly</a>.</p>
+<p>Certifications and learning badges I have earned, grouped by issuer. Click a badge name to open its verification page. See my full profile on <a href="{{ badges.profile }}" target="_blank" rel="noopener">Credly</a>.</p>
 
 {% assign sections = "certifications|learning" | split: "|" %}
 {% for key in sections %}
@@ -28,7 +28,7 @@ author_profile: true
         <li class="badge-item">
           <a href="{{ b.url }}" target="_blank" rel="noopener" class="badge-img" tabindex="-1" aria-hidden="true"><img src="{{ b.image }}" alt="" loading="lazy" width="110" height="110"></a>
           <a href="{{ b.url }}" target="_blank" rel="noopener" class="badge-name">{{ b.name }}</a>
-          <span class="badge-date">{{ b.issued | date: "%b %Y" }}{% if b.expires %} · s.d. {{ b.expires | date: "%b %Y" }}{% endif %}</span>
+          <span class="badge-date">{{ b.issued | date: "%b %Y" }}{% if b.expires %} · expires {{ b.expires | date: "%b %Y" }}{% endif %}</span>
         </li>
         {% endfor %}
       </ul>
