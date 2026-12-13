@@ -1,0 +1,69 @@
+[
+  {
+    "url": "https://www.credly.com/badges/6363bf1d-9d2d-416d-bf6e-0b1b8f9214b4",
+    "category": "certification"
+  },
+  {
+    "url": "https://www.datacamp.com/certificate/DEA0015228999554",
+    "category": "certification",
+    "name": "Data Engineer Associate",
+    "issuer": "DataCamp",
+    "image": "https://media.datacamp.com/legacy/Certification/Badges%202024/outline/DE_Associate_-_badge_with_outline.png",
+    "issued": "2026-11-05",
+    "expires": "2028-11-04"
+  },
+  {
+    "url": "https://www.datacamp.com/certificate/DAA0012886906901",
+    "category": "certification",
+    "name": "Data Analyst Associate",
+    "issuer": "DataCamp",
+    "image": "https://media.datacamp.com/legacy/Certification/Badges%202024/outline/DA_Associate_-_badge_with_outline.png",
+    "issued": "2026-11-04",
+    "expires": "2028-11-03"
+  },
+  {
+    "url": "https://www.datacamp.com/certificate/DSA0010998407266",
+    "category": "certification",
+    "name": "Data Scientist Associate",
+    "issuer": "DataCamp",
+    "image": "https://media.datacamp.com/legacy/Certification/Badges%202024/outline/DS_Associate_-_badge_with_outline.png",
+    "issued": "2026-11-05",
+    "expires": "2028-11-04"
+  },
+  {
+    "url": "https://www.datacamp.com/certificate/DS0026305242463",
+    "category": "certification",
+    "name": "Data Scientist",
+    "issuer": "DataCamp",
+    "image": "https://media.datacamp.com/legacy/Certification/Badges%202024/outline/DS_-_Badge_with_outline.png",
+    "issued": "2026-11-10",
+    "expires": "2028-11-09"
+  },
+  {
+    "url": "https://www.datacamp.com/certificate/AEDS0014769782623",
+    "category": "certification",
+    "name": "AI Engineer for Data Scientists Associate",
+    "issuer": "DataCamp",
+    "image": "https://media.datacamp.com/cms/certification-ai-engineer-for-data-scientist-associate-badge.png",
+    "issued": "2026-11-04",
+    "expires": "2028-11-03"
+  },
+  {
+    "url": "https://www.datacamp.com/certificate/AIEDA0017775943229",
+    "category": "certification",
+    "name": "AI Engineer for Developers Associate",
+    "issuer": "DataCamp",
+    "image": "https://media.datacamp.com/cms/certification-ai-engineer-for-developers-associate-badge.png",
+    "issued": "2026-11-05",
+    "expires": "2028-11-04"
+  },
+  {
+    "url": "https://www.datacamp.com/certificate/PDEVA0016674464174",
+    "category": "certification",
+    "name": "Python Developer Associate",
+    "issuer": "DataCamp",
+    "image": "https://media.datacamp.com/cms/python-developer-associate-badge.svg",
+    "issued": "2026-11-05",
+    "expires": "2028-11-04"
+  }
+]

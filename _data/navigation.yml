@@ -20,6 +20,9 @@ main:
   - title: "Portfolio"
     url: /portfolio/
 
+  - title: "Badges"
+    url: /badges/
+
   - title: "Free Courses"
     url: /free-courses/
         

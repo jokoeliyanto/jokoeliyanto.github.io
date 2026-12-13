@@ -1,0 +1,386 @@
+{
+  "profile": "https://www.credly.com/users/joko-eliyanto.ff97304e/badges",
+  "certifications": [
+    {
+      "issuer": "Amazon Web Services Training and Certification",
+      "badges": [
+        {
+          "name": "AWS Certified AI Practitioner",
+          "issuer": "Amazon Web Services Training and Certification",
+          "image": "https://images.credly.com/size/340x340/images/4d4693bb-530e-4bca-9327-de07f3aa2348/image.png",
+          "url": "https://www.credly.com/badges/92e0576a-cbad-46ce-ac65-2d19ad0065ce",
+          "issued": "2026-11-28",
+          "expires": "2029-11-28"
+        }
+      ]
+    },
+    {
+      "issuer": "Microsoft",
+      "badges": [
+        {
+          "name": "MCE: Microsoft Certified Educator",
+          "issuer": "Microsoft",
+          "image": "https://images.credly.com/size/340x340/images/54f7ea40-48bc-4217-b398-b81bae6de175/MCE.png",
+          "url": "https://www.credly.com/badges/6363bf1d-9d2d-416d-bf6e-0b1b8f9214b4",
+          "issued": "2026-12-12",
+          "expires": "2031-12-13"
+        }
+      ]
+    },
+    {
+      "issuer": "DataCamp",
+      "badges": [
+        {
+          "name": "Data Engineer Associate",
+          "issuer": "DataCamp",
+          "image": "https://media.datacamp.com/legacy/Certification/Badges%202024/outline/DE_Associate_-_badge_with_outline.png",
+          "url": "https://www.datacamp.com/certificate/DEA0015228999554",
+          "issued": "2026-11-05",
+          "expires": "2028-11-04"
+        },
+        {
+          "name": "Data Analyst Associate",
+          "issuer": "DataCamp",
+          "image": "https://media.datacamp.com/legacy/Certification/Badges%202024/outline/DA_Associate_-_badge_with_outline.png",
+          "url": "https://www.datacamp.com/certificate/DAA0012886906901",
+          "issued": "2026-11-04",
+          "expires": "2028-11-03"
+        },
+        {
+          "name": "Data Scientist Associate",
+          "issuer": "DataCamp",
+          "image": "https://media.datacamp.com/legacy/Certification/Badges%202024/outline/DS_Associate_-_badge_with_outline.png",
+          "url": "https://www.datacamp.com/certificate/DSA0010998407266",
+          "issued": "2026-11-05",
+          "expires": "2028-11-04"
+        },
+        {
+          "name": "Data Scientist",
+          "issuer": "DataCamp",
+          "image": "https://media.datacamp.com/legacy/Certification/Badges%202024/outline/DS_-_Badge_with_outline.png",
+          "url": "https://www.datacamp.com/certificate/DS0026305242463",
+          "issued": "2026-11-10",
+          "expires": "2028-11-09"
+        },
+        {
+          "name": "AI Engineer for Data Scientists Associate",
+          "issuer": "DataCamp",
+          "image": "https://media.datacamp.com/cms/certification-ai-engineer-for-data-scientist-associate-badge.png",
+          "url": "https://www.datacamp.com/certificate/AEDS0014769782623",
+          "issued": "2026-11-04",
+          "expires": "2028-11-03"
+        },
+        {
+          "name": "AI Engineer for Developers Associate",
+          "issuer": "DataCamp",
+          "image": "https://media.datacamp.com/cms/certification-ai-engineer-for-developers-associate-badge.png",
+          "url": "https://www.datacamp.com/certificate/AIEDA0017775943229",
+          "issued": "2026-11-05",
+          "expires": "2028-11-04"
+        },
+        {
+          "name": "Python Developer Associate",
+          "issuer": "DataCamp",
+          "image": "https://media.datacamp.com/cms/python-developer-associate-badge.svg",
+          "url": "https://www.datacamp.com/certificate/PDEVA0016674464174",
+          "issued": "2026-11-05",
+          "expires": "2028-11-04"
+        }
+      ]
+    }
+  ],
+  "learning": [
+    {
+      "issuer": "Google Cloud",
+      "badges": [
+        {
+          "name": "Analyze Images with the Cloud Vision API Skill Badge",
+          "issuer": "Google Cloud",
+          "image": "https://images.credly.com/size/340x340/images/bb8edfd1-9d69-48a3-bf81-3ab830caf393/image.png",
+          "url": "https://www.credly.com/badges/5a563ecf-8acb-4c3d-a943-599af031ab57",
+          "issued": "2026-07-07",
+          "expires": null
+        },
+        {
+          "name": "Analyze Sentiment with Natural Language API Skill Badge",
+          "issuer": "Google Cloud",
+          "image": "https://images.credly.com/size/340x340/images/bd687b0c-3959-4e06-b511-6623e32b8fdb/image.png",
+          "url": "https://www.credly.com/badges/dc7214c2-8368-4b25-bbf8-6546826eaaaf",
+          "issued": "2026-07-07",
+          "expires": null
+        },
+        {
+          "name": "Analyze Speech and Language with Google APIs Skill Badge",
+          "issuer": "Google Cloud",
+          "image": "https://images.credly.com/size/340x340/images/b82729b9-8f1f-4362-8b71-fb08f2cea6c2/image.png",
+          "url": "https://www.credly.com/badges/20982771-96ce-411c-ac2e-6f90ccb189ef",
+          "issued": "2026-07-07",
+          "expires": null
+        },
+        {
+          "name": "Automate Data Capture at Scale with Document AI Skill Badge",
+          "issuer": "Google Cloud",
+          "image": "https://images.credly.com/size/340x340/images/ca5eab27-0890-4eb6-9885-97650b485212/image.png",
+          "url": "https://www.credly.com/badges/5174d1eb-81aa-46ca-b581-b86ab4bd5ca4",
+          "issued": "2026-07-07",
+          "expires": null
+        },
+        {
+          "name": "Build LookML Objects in Looker Skill Badge",
+          "issuer": "Google Cloud",
+          "image": "https://images.credly.com/size/340x340/images/2607a61b-7f94-43d7-bb97-3e811312c53e/image.png",
+          "url": "https://www.credly.com/badges/11ce0ca2-2239-408d-abcb-b492e70351d4",
+          "issued": "2026-07-07",
+          "expires": null
+        },
+        {
+          "name": "Build Real World AI Applications with Gemini and Imagen Skill Badge",
+          "issuer": "Google Cloud",
+          "image": "https://images.credly.com/size/340x340/images/b7898c75-72ce-4304-b227-0aa7563aaca9/blob",
+          "url": "https://www.credly.com/badges/d70f575c-26e5-4424-ade7-3a2209acf9a1",
+          "issued": "2026-07-07",
+          "expires": null
+        },
+        {
+          "name": "Classify Images with TensorFlow on Google Cloud",
+          "issuer": "Google Cloud",
+          "image": "https://images.credly.com/size/340x340/images/ba7d317c-0441-493d-9297-840162892581/image.png",
+          "url": "https://www.credly.com/badges/180cba08-bcbc-44c2-b5c1-77bb020c50c6",
+          "issued": "2026-07-07",
+          "expires": null
+        },
+        {
+          "name": "Create ML Models with BigQuery ML Skill Badge",
+          "issuer": "Google Cloud",
+          "image": "https://images.credly.com/size/340x340/images/073a27aa-c3d6-44b5-875f-906191666d70/image.png",
+          "url": "https://www.credly.com/badges/d497213d-4848-4495-a37a-e9ba9f537c36",
+          "issued": "2026-07-07",
+          "expires": null
+        },
+        {
+          "name": "Implement Speech and Language Solutions with Pre-trained APIs",
+          "issuer": "Google Cloud",
+          "image": "https://images.credly.com/size/340x340/images/1e28665a-38ab-4569-bdcb-706cbcbd9b63/blob",
+          "url": "https://www.credly.com/badges/31f64adc-0c07-4aa5-91d3-dde84f5b455e",
+          "issued": "2026-07-07",
+          "expires": null
+        },
+        {
+          "name": "Perform Predictive Data Analysis in BigQuery Skill Badge",
+          "issuer": "Google Cloud",
+          "image": "https://images.credly.com/size/340x340/images/d41246ef-1f8e-4b3a-b93d-034e7c66e309/image.png",
+          "url": "https://www.credly.com/badges/b27c8388-0969-490a-a146-ecfed83900ae",
+          "issued": "2026-07-07",
+          "expires": null
+        },
+        {
+          "name": "Prepare Data for ML APIs on Google Cloud Skill Badge",
+          "issuer": "Google Cloud",
+          "image": "https://images.credly.com/size/340x340/images/68756311-9319-4eeb-a2b7-76defc8dd8a2/image.png",
+          "url": "https://www.credly.com/badges/813a3327-ff7f-4af6-b867-ecbf782886ed",
+          "issued": "2026-07-07",
+          "expires": null
+        },
+        {
+          "name": "Prompt Design in Vertex AI Skill Badge",
+          "issuer": "Google Cloud",
+          "image": "https://images.credly.com/size/340x340/images/cef82b2e-970a-4318-8e59-c3e26b7f5c19/image.png",
+          "url": "https://www.credly.com/badges/1283557c-7ff9-4c3e-95b8-ce77ba494095",
+          "issued": "2026-07-07",
+          "expires": null
+        },
+        {
+          "name": "Protect Sensitive Data with Data Loss Prevention Skill Badge",
+          "issuer": "Google Cloud",
+          "image": "https://images.credly.com/size/340x340/images/81b8d708-19b5-4381-8ee1-576dcb20f536/image.png",
+          "url": "https://www.credly.com/badges/56576590-4dd2-4c37-939d-6a3678e50eed",
+          "issued": "2026-07-07",
+          "expires": null
+        },
+        {
+          "name": "Secure BigLake Data Skill Badge",
+          "issuer": "Google Cloud",
+          "image": "https://images.credly.com/size/340x340/images/f4037855-1b1d-4338-985f-fec235b152a6/image.png",
+          "url": "https://www.credly.com/badges/664f25bc-2e0e-4de0-aebb-81b90dd1c475",
+          "issued": "2026-07-07",
+          "expires": null
+        },
+        {
+          "name": "Secure Software Delivery Skill Badge",
+          "issuer": "Google Cloud",
+          "image": "https://images.credly.com/size/340x340/images/dd932e71-6255-4c38-b873-7c2f6a44c1f6/blob",
+          "url": "https://www.credly.com/badges/bf16fcca-d457-4311-87f0-c5aaecf3d94e",
+          "issued": "2026-07-07",
+          "expires": null
+        },
+        {
+          "name": "The Basics of Google Cloud Compute Skill Badge",
+          "issuer": "Google Cloud",
+          "image": "https://images.credly.com/size/340x340/images/7623fefd-ebbd-4d8f-a053-f41dca852d9e/image.png",
+          "url": "https://www.credly.com/badges/272be0f9-588f-4858-8415-81a838f09339",
+          "issued": "2026-07-07",
+          "expires": null
+        },
+        {
+          "name": "Use Machine Learning APIs on Google Cloud Skill Badge",
+          "issuer": "Google Cloud",
+          "image": "https://images.credly.com/size/340x340/images/1d95accd-3e3d-466f-a432-5dceb4998fd1/image.png",
+          "url": "https://www.credly.com/badges/63b04526-4f5e-4ea2-b6ed-8af40500e8da",
+          "issued": "2026-07-07",
+          "expires": null
+        }
+      ]
+    },
+    {
+      "issuer": "IBM",
+      "badges": [
+        {
+          "name": "Data Science Foundations - Level 2 (V2)",
+          "issuer": "IBM",
+          "image": "https://images.credly.com/size/340x340/images/2fde0bfe-ca31-4e31-860b-a109eeb86c05/blob",
+          "url": "https://www.credly.com/badges/73ac7ace-c903-4be5-a006-055883a4f945",
+          "issued": "2023-05-29",
+          "expires": null
+        },
+        {
+          "name": "Data Science Methodologies",
+          "issuer": "IBM",
+          "image": "https://images.credly.com/size/340x340/images/3e42e90a-da56-4680-9f9b-140e8a1dd6d4/blob",
+          "url": "https://www.credly.com/badges/227819fa-8487-40d3-8fec-07346c5bdb2f",
+          "issued": "2023-05-29",
+          "expires": null
+        },
+        {
+          "name": "Data Science Tools",
+          "issuer": "IBM",
+          "image": "https://images.credly.com/size/340x340/images/aa8b8df6-98d7-4bf5-9546-dd4c1103d718/blob",
+          "url": "https://www.credly.com/badges/9242374d-97fd-47d6-b671-010a2dc68b83",
+          "issued": "2023-05-29",
+          "expires": null
+        },
+        {
+          "name": "Deep Learning Essentials",
+          "issuer": "IBM",
+          "image": "https://images.credly.com/size/340x340/images/ef4b79d9-5b12-4d26-b4f2-a8fc22b0351b/blob",
+          "url": "https://www.credly.com/badges/53cf6469-f439-4090-928b-f9774960c9bc",
+          "issued": "2023-05-29",
+          "expires": null
+        },
+        {
+          "name": "Applied Data Science with Python - Level 2",
+          "issuer": "IBM",
+          "image": "https://images.credly.com/size/340x340/images/90b92982-adc0-4826-afeb-455be8609899/blob",
+          "url": "https://www.credly.com/badges/ebbe2348-5f4e-49a7-b568-a0994190373b",
+          "issued": "2023-05-28",
+          "expires": null
+        },
+        {
+          "name": "Data Science Foundations - Level 1",
+          "issuer": "IBM",
+          "image": "https://images.credly.com/size/340x340/images/5950e6bd-1d0b-40f0-9313-4b2fa36622ce/blob",
+          "url": "https://www.credly.com/badges/305e2a83-2499-4583-8d41-295fa6915849",
+          "issued": "2023-05-28",
+          "expires": null
+        },
+        {
+          "name": "Data Visualization Using Python",
+          "issuer": "IBM",
+          "image": "https://images.credly.com/size/340x340/images/90baa00c-2d2b-4544-8c11-77c99068728a/blob",
+          "url": "https://www.credly.com/badges/ccc59710-63d1-4296-a7da-4457387376e9",
+          "issued": "2023-05-28",
+          "expires": null
+        },
+        {
+          "name": "Data Analysis Using Python",
+          "issuer": "IBM",
+          "image": "https://images.credly.com/size/340x340/images/f5bb6420-710c-4508-bd1f-df3a9d3fafb0/blob",
+          "url": "https://www.credly.com/badges/5df81061-b328-4fdf-93f0-53d6c440dd3b",
+          "issued": "2023-05-27",
+          "expires": null
+        },
+        {
+          "name": "Machine Learning with Python - Level 1",
+          "issuer": "IBM",
+          "image": "https://images.credly.com/size/340x340/images/ede27d34-ab6b-4eef-8808-f266564df2a2/blob",
+          "url": "https://www.credly.com/badges/d2a5e17f-7b76-44a6-ab01-d85c892d112d",
+          "issued": "2023-05-23",
+          "expires": null
+        },
+        {
+          "name": "Python for Data Science",
+          "issuer": "IBM",
+          "image": "https://images.credly.com/size/340x340/images/b40db465-587f-45eb-a854-af8630a630e7/blob",
+          "url": "https://www.credly.com/badges/7627ab6e-ce87-49b0-b3a4-5ff68ca31ea0",
+          "issued": "2023-05-23",
+          "expires": null
+        }
+      ]
+    },
+    {
+      "issuer": "Snowflake",
+      "badges": [
+        {
+          "name": "Hands On Essentials - Data Engineering",
+          "issuer": "Snowflake",
+          "image": "https://images.credly.com/size/340x340/images/50dd7645-1e56-4e53-a1e0-b17dc7cca3c1/image.png",
+          "url": "https://www.credly.com/badges/f8bbf483-aa9b-4dfc-aafa-7d3f301cb962",
+          "issued": "2023-05-16",
+          "expires": null
+        },
+        {
+          "name": "Hands On Essentials - Data Lake",
+          "issuer": "Snowflake",
+          "image": "https://images.credly.com/size/340x340/images/9904ec90-122c-43cd-8b66-5a7e6c920862/image.png",
+          "url": "https://www.credly.com/badges/52414064-0385-49d1-81cb-f5cfa1227324",
+          "issued": "2023-05-16",
+          "expires": null
+        },
+        {
+          "name": "Hands On Essentials - Data Sharing",
+          "issuer": "Snowflake",
+          "image": "https://images.credly.com/size/340x340/images/1392296a-cadf-4037-b7ac-f01fef0fe31c/Essentials-Data-Sharing_2x.png",
+          "url": "https://www.credly.com/badges/7ed56a06-097e-4a24-9b06-8d591632a0bc",
+          "issued": "2023-05-16",
+          "expires": null
+        },
+        {
+          "name": "Hands On Essentials - Data Applications",
+          "issuer": "Snowflake",
+          "image": "https://images.credly.com/size/340x340/images/932e3102-58f6-474a-952d-a144b74c98d2/Essentials-Data-Applications_2x.png",
+          "url": "https://www.credly.com/badges/27596b15-bc6a-496f-9cde-828fc8da7d96",
+          "issued": "2023-05-14",
+          "expires": null
+        },
+        {
+          "name": "Hands On Essentials - Data Warehouse",
+          "issuer": "Snowflake",
+          "image": "https://images.credly.com/size/340x340/images/97fcc871-a820-4143-adf2-62517026cb58/Essentials-Data-Warehouse_2x.png",
+          "url": "https://www.credly.com/badges/d6fe53a7-f6ea-4591-8382-c946c1147d41",
+          "issued": "2023-05-14",
+          "expires": null
+        }
+      ]
+    },
+    {
+      "issuer": "IBM SkillsBuild",
+      "badges": [
+        {
+          "name": "Getting Started with Data",
+          "issuer": "IBM SkillsBuild",
+          "image": "https://images.credly.com/size/340x340/images/9a6e098a-618a-4e5a-8e8e-364a66b2f3de/Getting_20Started_20With_20Data_20Badge.png",
+          "url": "https://www.credly.com/badges/fa353347-52eb-4b77-b5e2-b144d4fcccba",
+          "issued": "2026-09-08",
+          "expires": null
+        },
+        {
+          "name": "Code Generation and Optimization Using IBM Granite",
+          "issuer": "IBM SkillsBuild",
+          "image": "https://images.credly.com/size/340x340/images/e42ec4cf-c794-4f16-b6f1-c86db7e905cf/BadgeEmblem_CodeGenerationAndOptimizationUsingIBMGranite.png",
+          "url": "https://www.credly.com/badges/9fd24ae2-800c-41c9-87ca-b46b27c521af",
+          "issued": "2025-06-16",
+          "expires": null
+        }
+      ]
+    }
+  ]
+}
