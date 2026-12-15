@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>AWS Practice Center</title>
+<style>
+:root{--navy:#232f3e;--orange:#ff9900;--blue:#0972d3;--bg:#f2f3f3;--ink:#16191f;--muted:#5f6b7a;--line:#d5dbdb;--green:#037f0c;--red:#d91515;--panel:#fff;--soft:#f8f8f8}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 "Segoe UI",Arial,sans-serif}
+button{font:inherit;border:0;border-radius:8px;padding:9px 15px;cursor:pointer;font-weight:650}button:disabled{opacity:.45;cursor:not-allowed}
+.primary{background:var(--orange);color:#16191f}.primary:hover{background:#ec7211}.secondary{background:#e9ebed;color:var(--ink)}.secondary:hover{background:#dfe2e5}.ghost{background:transparent;border:1px solid var(--line);color:inherit}.danger{background:#fde8e8;color:#9b1c1c}
+.top{background:var(--navy);color:#fff;padding:12px max(18px,calc((100% - 1180px)/2));display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{font-weight:750;letter-spacing:.3px}.brand b{color:var(--orange)}.brand small{display:block;font-weight:400;color:#c6ccd3;font-size:12px}
+.wrap{max-width:1180px;margin:22px auto;padding:0 16px}.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:22px}
+h1,h2,h3{line-height:1.25;margin:0 0 10px}h1{font-size:26px}h2{font-size:20px}h3{font-size:16px}p{margin:6px 0 12px}.muted{color:var(--muted)}.small{font-size:12.5px;color:var(--muted)}
+.hidden{display:none!important}.pill{display:inline-block;background:#fff4e5;color:#8d4c00;border-radius:30px;padding:3px 10px;font-size:12px;font-weight:700}
+label.field{display:block;font-weight:650;margin:14px 0 6px}input[type=text],select{width:100%;padding:10px 12px;border:1px solid #aab7b8;border-radius:8px;font:inherit;background:#fff;color:inherit}
+.certs{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.cert{border:2px solid var(--line);border-radius:12px;padding:14px;cursor:pointer;background:#fff;text-align:left;font-weight:400}.cert:hover{border-color:#8aa4c2}.cert.active{border-color:var(--orange);background:#fffaf2}
+.cert .code{font-weight:800;font-size:18px}.cert .lvl{font-size:12px;color:var(--muted)}
+.modes{display:grid;grid-template-columns:1fr 1fr;gap:12px}.mode{border:2px solid var(--line);border-radius:12px;padding:14px;cursor:pointer;background:#fff;text-align:left;font-weight:400}.mode.active{border-color:var(--blue);background:#f0f7ff}.mode b{display:block;font-size:16px}
+.grid2{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:18px}.box{border:1px solid var(--line);border-radius:10px;padding:14px;margin-bottom:12px;background:#fff}
+.note{border-left:4px solid var(--blue);background:#f0f7ff;padding:10px 13px;border-radius:6px;margin:12px 0}.note.warn{border-left-color:var(--orange);background:#fff8ec}
+.hist-row{display:flex;justify-content:space-between;gap:8px;padding:6px 0;border-bottom:1px solid #eef0f1;font-size:13px}
+details.hist summary{cursor:pointer;list-style:none}details.hist summary::-webkit-details-marker{display:none}details.hist summary span:first-child:before{content:"▸ ";color:var(--muted)}details.hist[open] summary span:first-child:before{content:"▾ "}.hist-detail{padding:6px 0 10px 14px;font-size:12.5px;border-bottom:1px solid #eef0f1}
+/* exam */
+.examhead{display:flex;align-items:center;justify-content:space-between;gap:10px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin-bottom:10px;flex-wrap:wrap}
+.timer{font:750 22px/1 "Segoe UI",Arial;font-variant-numeric:tabular-nums;background:var(--navy);color:#fff;padding:8px 12px;border-radius:8px;min-width:112px;text-align:center}.timer.warn{background:var(--red)}
+.tools{display:flex;align-items:center;gap:8px;flex-wrap:wrap;background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin-bottom:10px;font-size:13px}
+.sw{width:26px;height:26px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px #9aa5b1;padding:0}.sw.active{box-shadow:0 0 0 3px var(--ink)}
+.tools input[type=color]{width:30px;height:28px;border:1px solid var(--line);border-radius:6px;padding:1px;background:#fff;cursor:pointer}
+.exam-grid{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:14px}
+.qmeta{font-size:12.5px;color:var(--muted);font-weight:700;letter-spacing:.2px}.qtext{font-size:17px;margin:10px 0 6px;white-space:pre-line}.choose{font-weight:700;color:#8d4c00;font-size:13.5px;margin-bottom:10px}
+.opt{display:flex;gap:10px;align-items:flex-start;padding:11px 12px;border:1px solid var(--line);border-radius:9px;margin:8px 0;cursor:pointer;background:#fff;user-select:text}
+.opt:hover{border-color:#8aa4c2}.opt.selected{border:2px solid var(--blue);background:#f0f7ff;padding:10px 11px}
+.opt .box-in{flex:0 0 20px;height:20px;margin-top:2px;border:2px solid #7d8998;background:#fff;display:grid;place-items:center;color:#fff;font-size:13px}.opt .box-in.radio{border-radius:50%}.opt .box-in.check{border-radius:4px}
+.opt.selected .box-in{background:var(--blue);border-color:var(--blue)}.opt .letter{font-weight:750;flex:0 0 auto}.opt .otext{flex:1;white-space:pre-line}
+.opt.struck .otext,.opt.struck .letter{text-decoration:line-through;color:#8c959f}.opt.struck{background:#fafafa}
+.strike{flex:0 0 auto;background:transparent;border:1px solid var(--line);color:var(--muted);padding:2px 7px;font-size:12px;border-radius:6px;text-decoration:line-through}.strike:hover{border-color:#7d8998;color:var(--ink)}.opt.struck .strike{background:#e9ebed;color:var(--ink)}
+.opt.right{border:2px solid var(--green);background:#effbef;padding:10px 11px}.opt.wrong{border:2px solid var(--red);background:#fff1f1;padding:10px 11px}
+mark.hl{color:inherit;border-radius:2px;padding:0 1px}
+.actions{display:flex;justify-content:space-between;gap:8px;margin-top:16px;flex-wrap:wrap}.actions>div{display:flex;gap:8px;flex-wrap:wrap}
+.navgrid{display:grid;grid-template-columns:repeat(6,1fr);gap:5px;margin:10px 0}.nb{padding:6px 0;background:#f2f3f3;border:1px solid var(--line);font-size:12.5px;border-radius:6px;font-weight:600}
+.nb.answered{background:#dbeafe;border-color:#8fb8ef;color:#033160}.nb.current{outline:2px solid var(--orange);outline-offset:1px}.nb.flagged{position:relative}.nb.flagged:after{content:"⚑";position:absolute;top:-6px;right:-2px;font-size:11px;color:#c45500}
+.nb.ok{background:#dff5df;border-color:#7cc47f}.nb.bad{background:#fde3e3;border-color:#ee9a9a}
+.legend{font-size:12px;color:var(--muted)}
+.explain{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-top:14px;background:var(--soft)}.explain .verdict{font-weight:800;font-size:15px}.explain .ok{color:var(--green)}.explain .bad{color:var(--red)}
+.pre{white-space:pre-line}.refs a{word-break:break-all;font-size:13px}
+.pause-overlay{position:fixed;inset:0;background:rgba(35,47,62,.96);color:#fff;display:grid;place-items:center;z-index:50;text-align:center;padding:20px}.pause-overlay h2{font-size:28px}
+.review-filter{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}.review-filter button.active{background:var(--navy);color:#fff}
+.rv-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}.rv{border:1px solid var(--line);border-radius:8px;padding:8px 10px;cursor:pointer;background:#fff;text-align:left;font-weight:400;font-size:13px}.rv b{display:block}
+/* results */
+.score{font-size:46px;font-weight:800;line-height:1.05}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0}.card{border:1px solid var(--line);border-radius:10px;padding:12px;background:#fff}
+.pass{color:var(--green)}.fail{color:var(--red)}
+.bar{height:8px;background:#e9ebed;border-radius:99px;overflow:hidden;margin:4px 0 10px}.bar>div{height:100%;background:var(--blue)}
+details.rq{border:1px solid var(--line);border-radius:10px;margin:8px 0;background:#fff}details.rq summary{cursor:pointer;padding:11px 13px;font-weight:650}details.rq .body{padding:4px 14px 14px}
+.tag{display:inline-block;border-radius:5px;padding:1px 7px;font-size:12px;font-weight:750}.tag.ok{background:#dff5df;color:#035a07}.tag.bad{background:#fde3e3;color:#9b1c1c}.tag.skip{background:#eef0f1;color:#5f6b7a}
+.footer{max-width:1180px;margin:10px auto 30px;padding:0 16px;color:var(--muted);font-size:12px}
+@media(max-width:860px){.grid2,.exam-grid,.certs{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.modes{grid-template-columns:1fr}.top{padding:10px 14px}.panel{padding:16px}}
+@media print{.top,.tools,.examhead,.footer,button{display:none!important}body{background:#fff}}
+</style>
+</head>
+<body>
+<header class="top"><div class="brand"><b>AWS</b> PRACTICE CENTER<small>Simulasi ujian sertifikasi • mode belajar &amp; mode ujian</small></div><div style="display:flex;gap:12px;align-items:center"><div class="small" id="topInfo" style="color:#c6ccd3"></div><button class="ghost hidden" id="logoutBtn" style="color:#fff;border-color:#5a6b7d;padding:5px 11px;font-size:13px">Keluar</button></div></header>
+
+<main class="wrap">
+<!-- LOGIN (protected mode) -->
+<section id="login" class="panel hidden" style="max-width:440px;margin:40px auto">
+  <span class="pill">AKSES TERBATAS</span><h1 style="margin-top:12px">Masuk</h1>
+  <p class="muted">Bank soal terenkripsi. Masukkan password untuk membukanya.</p>
+  <form id="loginForm">
+    <label class="field" for="password">Password</label><input id="password" type="password" autocomplete="current-password" style="width:100%;padding:10px 12px;border:1px solid #aab7b8;border-radius:8px;font:inherit">
+    <label style="display:flex;gap:8px;align-items:center;margin:12px 0"><input type="checkbox" id="remember"> Ingat di perangkat ini</label>
+    <button class="primary" type="submit" id="loginBtn" style="width:100%">Buka</button>
+  </form>
+  <p class="small" id="loginStatus" aria-live="polite"></p>
+</section>
+
+<!-- START -->
+<section id="start" class="panel hidden">
+  <span class="pill">PILIH SERTIFIKASI</span>
+  <div class="certs" id="certList" style="margin-top:12px"><p class="small">Memuat daftar sertifikasi…</p></div>
+
+  <div class="grid2" style="margin-top:18px">
+    <div>
+      <label class="field" for="candidate">Nama peserta (opsional)</label>
+      <input id="candidate" type="text" maxlength="100" placeholder="Masukkan nama">
+
+      <label class="field">Mode</label>
+      <div class="modes">
+        <button class="mode active" data-mode="study"><b>📘 Mode Belajar</b><span class="small">Pilih jawaban, kunci dan pembahasan langsung muncul. Bisa semua domain atau per domain.</span></button>
+        <button class="mode" data-mode="exam"><b>⏱️ Mode Ujian</b><span class="small">Seperti ujian sungguhan: timer (bisa dijeda), tandai soal, coret jawaban, highlight. Hasil di akhir.</span></button>
+      </div>
+
+      <div id="studyOpts">
+        <label class="field" for="studyPkg">Sumber soal</label><select id="studyPkg"></select>
+        <label class="field" for="studyDomain">Domain</label><select id="studyDomain"></select>
+        <label style="display:flex;gap:8px;align-items:center;margin-top:12px"><input type="checkbox" id="studyShuffle" checked> Acak urutan soal</label>
+      </div>
+      <div id="examOpts" class="hidden">
+        <label class="field" for="examPkg">Paket ujian</label><select id="examPkg"></select>
+        <p class="small" id="examInfo"></p>
+      </div>
+
+      <div style="margin-top:16px;display:flex;gap:10px;flex-wrap:wrap">
+        <button class="primary" id="startBtn" disabled>Mulai</button>
+        <button class="secondary hidden" id="resumeBtn"></button>
+      </div>
+      <p class="small" id="startStatus" aria-live="polite"></p>
+    </div>
+    <div>
+      <div class="box" id="certInfo"><span class="small">Pilih sertifikasi untuk melihat detail domain.</span></div>
+      <div class="box"><h3>Riwayat di perangkat ini</h3><div id="history" class="small">Belum ada.</div></div>
+    </div>
+  </div>
+  <div class="note warn small">Simulasi latihan mandiri, bukan produk resmi AWS atau Pearson VUE. Durasi, jumlah soal, dan skor kelulusan mengikuti info ujian publik dan dapat diubah di <code>manifest.json</code>. Skor skala (100–1000) di sini adalah perkiraan dari persentase benar.</div>
+</section>
+
+<!-- QUIZ -->
+<section id="quiz" class="hidden">
+  <div class="examhead">
+    <div><span class="pill" id="modeLabel"></span> <span class="small" id="quizTitle"></span><div class="small" id="candLabel"></div></div>
+    <div style="display:flex;gap:8px;align-items:center">
+      <span class="small" id="progressText"></span>
+      <button class="secondary" id="pauseBtn">⏸ Jeda</button>
+      <div class="timer" id="timer">00:00</div>
+    </div>
+  </div>
+  <div class="tools">
+    <b>Highlight:</b>
+    <span id="swatches"></span>
+    <input type="color" id="customColor" value="#ffd54f" title="Pilih warna sendiri">
+    <button class="ghost" id="hlBtn" title="Blok teks lalu klik">🖍 Highlight</button>
+    <label style="display:flex;gap:5px;align-items:center"><input type="checkbox" id="autoHl"> Mode stabilo</label>
+    <button class="ghost" id="hlClear">Hapus highlight</button>
+    <span class="small">· Coret opsi: klik kanan opsi atau tombol <s>abc</s></span>
+  </div>
+  <div class="exam-grid">
+    <div class="panel">
+      <div class="qmeta" id="qmeta"></div>
+      <div class="qtext hl-zone" id="qtext" data-zone="q"></div>
+      <div class="choose" id="choose"></div>
+      <div id="options"></div>
+      <div id="explain"></div>
+      <div class="actions">
+        <div><button class="secondary" id="prevBtn">← Sebelumnya</button><button class="secondary" id="nextBtn">Berikutnya →</button></div>
+        <div><button class="ghost" id="flagBtn">⚑ Tandai untuk ditinjau</button></div>
+      </div>
+    </div>
+    <aside>
+      <div class="box"><b>Navigasi soal</b><div class="legend" id="legend"></div><div class="navgrid" id="navgrid"></div><div class="small" id="answeredCount"></div></div>
+      <div class="box"><button class="secondary" style="width:100%;margin-bottom:8px" id="reviewBtn">Tinjau semua soal</button><button class="primary" style="width:100%" id="finishBtn">Akhiri ujian</button></div>
+    </aside>
+  </div>
+</section>
+
+<!-- REVIEW SCREEN (exam) -->
+<section id="reviewScreen" class="panel hidden">
+  <h2>Tinjau jawaban</h2>
+  <p class="small">Klik nomor soal untuk kembali ke soal tersebut. Ujian belum dikumpulkan.</p>
+  <div class="review-filter"><button class="secondary active" data-f="all">Semua</button><button class="secondary" data-f="unanswered">Belum dijawab</button><button class="secondary" data-f="flagged">Ditandai</button></div>
+  <div class="rv-list" id="rvList"></div>
+  <div class="actions"><div><button class="secondary" id="backToQuiz">← Kembali ke soal</button></div><div><button class="primary" id="finishBtn2">Akhiri ujian</button></div></div>
+</section>
+
+<!-- RESULTS -->
+<section id="results" class="panel hidden">
+  <span class="pill" id="resPill">HASIL</span><h1 style="margin-top:10px" id="resTitle"></h1><p class="muted" id="resSub"></p>
+  <div class="cards">
+    <div class="card"><div class="small">Skor (perkiraan)</div><div class="score" id="resScaled">0</div><div class="small" id="resPassLine"></div></div>
+    <div class="card"><div class="small">Benar</div><h2 id="resCorrect">0</h2><div class="small" id="resPct"></div></div>
+    <div class="card"><div class="small">Durasi</div><h2 id="resDuration">00:00</h2><div class="small" id="resPaused"></div></div>
+    <div class="card"><div class="small">Status</div><h2 id="resStatus">—</h2><div class="small" id="resSave">Menyimpan…</div></div>
+  </div>
+  <h2>Hasil per domain</h2><div id="resDomains"></div>
+  <h2 style="margin-top:20px">Pembahasan</h2>
+  <div class="review-filter" id="resFilter"><button class="secondary active" data-f="all">Semua</button><button class="secondary" data-f="wrong">Salah / kosong</button><button class="secondary" data-f="flagged">Ditandai</button></div>
+  <div id="resList"></div>
+  <div style="margin-top:18px;display:flex;gap:10px;flex-wrap:wrap"><button class="primary" id="againBtn">Kembali ke menu</button><button class="secondary" id="downloadBtn">Unduh JSON</button><button class="secondary" id="printBtn">Cetak hasil</button></div>
+</section>
+</main>
+
+<div class="pause-overlay hidden" id="pauseOverlay"><div><h2>⏸ Ujian dijeda</h2><p>Timer berhenti dan soal disembunyikan.<br>Progres tersimpan di browser, jadi halaman boleh ditutup dan dilanjutkan nanti.</p><p id="pauseInfo" style="color:#c6ccd3"></p><button class="primary" id="resumeExamBtn">▶ Lanjutkan ujian</button></div></div>
+
+<div class="footer">Bank soal: folder <code>data/</code> + <code>manifest.json</code> · Hasil tes: folder <code>results/</code>. Bukan produk resmi Amazon Web Services atau Pearson VUE.</div>
+
+<script>
+/* AWS Practice Center: study mode and exam mode over the banks in manifest.json. */
+var COLORS = ["#fff176", "#a5d6a7", "#90caf9", "#f48fb1", "#ffcc80"];
+var PROGRESS_KEY = "awsSim.progress.v1", RESULTS_KEY = "awsSim.results.v1", KEY_STORE = "awsSim.key.v1";
+var BUNDLE = null, ENC = null, lastResult = null; /* BUNDLE = decrypted banks in protected mode */
+var manifest = null, cert = null, mode = "study", bankCache = {};
+var S = null; /* active session */
+var hlColor = COLORS[0], ticker = null, lastTick = 0;
+function $(id) { return document.getElementById(id); }
+function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
+function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+function fmt(sec) { sec = Math.max(0, Math.round(sec)); var h = Math.floor(sec / 3600), m = Math.floor(sec % 3600 / 60), s = sec % 60; return (h ? h + ":" + String(m).padStart(2, "0") : String(m).padStart(2, "0")) + ":" + String(s).padStart(2, "0"); }
+function store(key, val) { try { if (val === null) localStorage.removeItem(key); else localStorage.setItem(key, JSON.stringify(val)); } catch (e) {} }
+function load(key) { try { return JSON.parse(localStorage.getItem(key) || "null"); } catch (e) { return null; } }
+function show(id) { ["login", "start", "quiz", "reviewScreen", "results"].forEach(function (s) { $(s).classList.toggle("hidden", s !== id); }); window.scrollTo(0, 0); }
+function sameSet(a, b) { a = (a || []).slice().sort(); b = (b || []).slice().sort(); return a.length === b.length && a.every(function (x, i) { return x === b[i]; }); }
+
+/* ---------- loading ---------- */
+function loadManifest() {
+  if (BUNDLE) return Promise.resolve(BUNDLE.manifest);
+  return fetch("manifest.json", { cache: "no-store" }).then(function (r) { if (!r.ok) throw Error("manifest.json tidak ditemukan"); return r.json(); });
+}
+function rawBank(pkg) {
+  if (BUNDLE) return BUNDLE.banks[pkg.file] ? Promise.resolve(BUNDLE.banks[pkg.file]) : Promise.reject(Error("Bank " + pkg.file + " tidak ada"));
+  return fetch(pkg.file, { cache: "no-store" }).then(function (r) { if (!r.ok) throw Error("Gagal memuat " + pkg.file); return r.json(); });
+}
+function loadBank(pkg) {
+  if (bankCache[pkg.file]) return Promise.resolve(bankCache[pkg.file]);
+  return rawBank(pkg).then(function (d) {
+    var qs = (d.questions || []).filter(function (q) { return q.question && q.options && q.correctAnswers && q.correctAnswers.length; }).map(function (q) {
+      return { uid: pkg.label + "#" + q.id, pkg: pkg.label, id: q.id, domain: q.domain || "Umum", type: q.type, selectCount: q.selectCount || q.correctAnswers.length,
+        question: q.question, options: q.options, correct: q.correctAnswers, explanation: q.explanation || {}, references: q.references || [] };
+    });
+    bankCache[pkg.file] = qs; return qs;
+  });
+}
+function loadCertBanks(c) { return Promise.all(c.packages.map(loadBank)).then(function (all) { return all; }); }
+function uniqueByText(qs) { var seen = {}; return qs.filter(function (q) { var k = q.question.trim(); if (seen[k]) return false; seen[k] = 1; return true; }); }
+
+/* ---------- start screen ---------- */
+function renderCerts() {
+  $("certList").innerHTML = manifest.certs.map(function (c, i) {
+    return '<button class="cert" data-i="' + i + '"><div class="code">' + esc(c.code) + '</div><div>' + esc(c.title) + '</div><div class="lvl">' + esc(c.level) + " · " + c.packages.length + " paket · " + c.examQuestions + " soal / " + c.examMinutes + " menit</div></button>";
+  }).join("");
+  Array.prototype.forEach.call($("certList").querySelectorAll(".cert"), function (b) {
+    b.addEventListener("click", function () { selectCert(manifest.certs[+b.dataset.i]); });
+  });
+}
+function selectCert(c) {
+  cert = c;
+  Array.prototype.forEach.call($("certList").querySelectorAll(".cert"), function (b) { b.classList.toggle("active", manifest.certs[+b.dataset.i] === c); });
+  $("startBtn").disabled = true; $("startStatus").textContent = "Memuat bank soal " + c.code + "…";
+  loadCertBanks(c).then(function (banks) {
+    var all = uniqueByText([].concat.apply([], banks));
+    var domains = {};
+    all.forEach(function (q) { domains[q.domain] = (domains[q.domain] || 0) + 1; });
+    $("studyPkg").innerHTML = '<option value="all">Semua paket (' + all.length + " soal unik)</option>" + c.packages.map(function (p, i) { return '<option value="' + i + '">' + esc(p.label) + " (" + banks[i].length + " soal)</option>"; }).join("");
+    $("examPkg").innerHTML = c.packages.map(function (p, i) { return '<option value="' + i + '">' + esc(p.label) + " (" + banks[i].length + " soal)</option>"; }).join("") + '<option value="random">Acak dari semua paket (' + c.examQuestions + " soal)</option>";
+    updateDomains();
+    $("certInfo").innerHTML = "<h3>" + esc(c.code) + " · " + esc(c.title) + '</h3><p class="small">Ujian: ' + c.examQuestions + " soal · " + c.examMinutes + " menit · lulus " + c.passingScore + "/1000</p><b>Domain</b>" +
+      Object.keys(domains).sort(function (a, b) { return domains[b] - domains[a]; }).map(function (d) { return '<div class="hist-row"><span>' + esc(d) + "</span><span>" + domains[d] + "</span></div>"; }).join("");
+    updateExamInfo();
+    $("startBtn").disabled = false; $("startStatus").textContent = all.length + " soal unik dari " + c.packages.length + " paket siap.";
+  }).catch(function (e) {
+    $("startStatus").textContent = /fetch/i.test(e.message)
+      ? "Server tidak berjalan. Jalankan start_server.bat (biarkan jendelanya terbuka), lalu klik sertifikasi lagi."
+      : "Gagal memuat: " + e.message;
+  });
+}
+function studyPool() {
+  var v = $("studyPkg").value;
+  var banks = cert.packages.map(function (p) { return bankCache[p.file] || []; });
+  return v === "all" ? uniqueByText([].concat.apply([], banks)) : banks[+v];
+}
+function updateDomains() {
+  var counts = {}, pool = studyPool();
+  pool.forEach(function (q) { counts[q.domain] = (counts[q.domain] || 0) + 1; });
+  $("studyDomain").innerHTML = '<option value="all">Semua domain (' + pool.length + " soal)</option>" + Object.keys(counts).sort().map(function (d) { return '<option value="' + esc(d) + '">' + esc(d) + " (" + counts[d] + ")</option>"; }).join("");
+}
+function updateExamInfo() {
+  if (!cert) return;
+  var v = $("examPkg").value, n = v === "random" ? cert.examQuestions : (bankCache[cert.packages[+v].file] || []).length;
+  var minutes = Math.round(cert.examMinutes * n / cert.examQuestions);
+  $("examInfo").textContent = n + " soal · " + minutes + " menit · skor lulus " + cert.passingScore + "/1000 (perkiraan).";
+}
+function setMode(m) {
+  mode = m;
+  Array.prototype.forEach.call(document.querySelectorAll(".mode"), function (b) { b.classList.toggle("active", b.dataset.mode === m); });
+  $("studyOpts").classList.toggle("hidden", m !== "study"); $("examOpts").classList.toggle("hidden", m !== "exam");
+}
+/* Protected (static hosting) mode keeps results in this browser; local mode uses server.py. */
+function listResults() {
+  if (BUNDLE) return Promise.resolve((load(RESULTS_KEY) || []).map(function (r, i) { return Object.assign({ file: "hasil-" + (i + 1) }, r); }));
+  return fetch("api/results", { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (d) { return d.results || []; });
+}
+function downloadJson(name, data) {
+  var a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], { type: "application/json" }));
+  a.download = name; document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(function () { URL.revokeObjectURL(a.href); }, 1000);
+}
+function renderHistory() {
+  listResults().then(function (h) {
+    $("history").innerHTML = h.length ? h.slice(0, 15).map(function (r) {
+      var date = new Date(r.saved_at).toLocaleString("id-ID", { dateStyle: "short", timeStyle: "short" });
+      var doms = r.domain_breakdown || {};
+      var detail = Object.keys(doms).sort(function (a, b) { return doms[a].correct / doms[a].total - doms[b].correct / doms[b].total; }).map(function (d) {
+        var v = doms[d], p = Math.round(v.correct / v.total * 100);
+        return '<div style="display:flex;justify-content:space-between;gap:8px;margin-top:6px"><span>' + esc(d) + "</span><span>" + v.correct + "/" + v.total + " (" + p + '%)</span></div><div class="bar" style="margin:3px 0 0"><div style="width:' + p + "%;background:" + (p >= 70 ? "var(--green)" : p >= 50 ? "var(--orange)" : "var(--red)") + '"></div></div>';
+      }).join("");
+      return '<details class="hist"><summary class="hist-row" title="results/' + esc(r.file) + '"><span>' + esc(date) + " · " + esc(r.cert_code) + " · " + (r.mode === "exam" ? "Ujian" : "Belajar") + '</span><span class="' + (r.passed === false ? "fail" : r.passed ? "pass" : "") + '"><b>' + r.score_pct + "%</b>" + (r.scaled_score ? " (" + r.scaled_score + ")" : "") + "</span></summary>" +
+        '<div class="hist-detail"><div class="small">' + esc(r.scope || "") + " · " + r.correct + "/" + r.total_questions + " benar · " + fmt(r.duration_seconds || 0) + (r.passed === true ? ' · <span class="pass">LULUS</span>' : r.passed === false ? ' · <span class="fail">BELUM LULUS</span>' : "") + "</div>" + (detail || '<div class="small">Tidak ada data domain.</div>') + "</div></details>";
+    }).join("") + '<p class="small" style="margin-top:8px">' + h.length + (BUNDLE ? ' hasil tersimpan di browser ini. <a href="#" id="exportAll">Unduh semua (JSON)</a>' : " hasil tersimpan di folder results/") + "</p>" : "Belum ada.";
+    if ($("exportAll")) $("exportAll").addEventListener("click", function (e) { e.preventDefault(); downloadJson("aws-practice-riwayat.json", load(RESULTS_KEY) || []); });
+  }).catch(function () { $("history").textContent = "Riwayat tidak bisa dibaca. Jalankan aplikasi lewat start_server.bat."; });
+  var p = load(PROGRESS_KEY);
+  $("resumeBtn").classList.toggle("hidden", !p);
+  if (p) $("resumeBtn").textContent = "▶ Lanjutkan " + (p.mode === "exam" ? "ujian" : "sesi belajar") + " " + p.cert.code + " (" + Object.keys(p.answers).length + "/" + p.questions.length + ", sisa " + (p.mode === "exam" ? fmt(p.remaining) : "—") + ")";
+}
+
+/* ---------- session ---------- */
+function newSession(questions, scope) {
+  var minutes = mode === "exam" ? Math.round(cert.examMinutes * questions.length / cert.examQuestions) : 0;
+  S = { mode: mode, cert: { code: cert.code, title: cert.title, passingScore: cert.passingScore }, scope: scope, candidate: $("candidate").value.trim() || "Peserta",
+    questions: questions, i: 0, answers: {}, struck: {}, flags: {}, hl: {}, revealed: {},
+    total: minutes * 60, remaining: minutes * 60, used: 0, paused: false, pausedSeconds: 0, finished: false };
+}
+function start() {
+  if (mode === "study") {
+    var dom = $("studyDomain").value, pool = studyPool().filter(function (q) { return dom === "all" || q.domain === dom; });
+    if (!pool.length) return;
+    if ($("studyShuffle").checked) pool = shuffle(pool);
+    var pkgLabel = $("studyPkg").value === "all" ? "Semua paket" : cert.packages[+$("studyPkg").value].label;
+    newSession(pool, pkgLabel + " · " + (dom === "all" ? "Semua domain" : dom));
+  } else {
+    var v = $("examPkg").value, qs;
+    if (v === "random") qs = shuffle(uniqueByText([].concat.apply([], cert.packages.map(function (p) { return bankCache[p.file]; })))).slice(0, cert.examQuestions);
+    else qs = bankCache[cert.packages[+v].file].slice();
+    newSession(qs, v === "random" ? "Acak semua paket" : cert.packages[+v].label);
+  }
+  enterQuiz();
+}
+function enterQuiz() {
+  $("modeLabel").textContent = S.mode === "exam" ? "MODE UJIAN" : "MODE BELAJAR";
+  $("quizTitle").textContent = S.cert.code + " · " + S.cert.title + " · " + S.scope;
+  $("candLabel").textContent = "Peserta: " + S.candidate;
+  $("pauseBtn").classList.toggle("hidden", S.mode !== "exam");
+  $("reviewBtn").classList.toggle("hidden", S.mode !== "exam");
+  $("finishBtn").textContent = S.mode === "exam" ? "Akhiri ujian" : "Selesai belajar";
+  $("legend").textContent = S.mode === "exam" ? "Biru = dijawab · ⚑ = ditandai" : "Hijau = benar · Merah = salah · ⚑ = ditandai";
+  show("quiz"); render(); startTicker();
+  if (S.paused) pause(true);
+}
+function save() { if (S && !S.finished) store(PROGRESS_KEY, S); }
+function startTicker() {
+  clearInterval(ticker); lastTick = Date.now();
+  ticker = setInterval(function () {
+    var now = Date.now(), d = (now - lastTick) / 1000; lastTick = now;
+    if (!S || S.finished) return;
+    if (S.paused) { S.pausedSeconds += d; return; }
+    S.used += d;
+    if (S.mode === "exam") { S.remaining -= d; if (S.remaining <= 0) { S.remaining = 0; drawTimer(); return finish(true); } }
+    drawTimer();
+    if (Math.floor(S.used) % 10 === 0) save();
+  }, 500);
+  drawTimer();
+}
+function drawTimer() {
+  $("timer").textContent = S.mode === "exam" ? fmt(S.remaining) : fmt(S.used);
+  $("timer").classList.toggle("warn", S.mode === "exam" && S.remaining <= 300);
+  $("timer").title = S.mode === "exam" ? "Sisa waktu" : "Waktu belajar";
+}
+function pause(on) {
+  S.paused = on; save();
+  $("pauseOverlay").classList.toggle("hidden", !on);
+  $("pauseInfo").textContent = "Sisa waktu " + fmt(S.remaining) + " · dijawab " + Object.keys(S.answers).length + "/" + S.questions.length;
+}
+
+/* ---------- question rendering ---------- */
+function render() {
+  var q = S.questions[S.i], sel = S.answers[S.i] || [], struck = S.struck[S.i] || [], hl = S.hl[S.i] || {}, revealed = S.mode === "study" && S.revealed[S.i];
+  $("qmeta").textContent = "SOAL " + (S.i + 1) + " DARI " + S.questions.length + " · " + q.domain + " · " + q.pkg;
+  $("qtext").innerHTML = hl.q || esc(q.question);
+  $("choose").textContent = q.selectCount > 1 ? "(Pilih " + q.selectCount + " jawaban.)" : "";
+  $("options").innerHTML = q.options.map(function (o) {
+    var cls = ["opt"];
+    if (sel.indexOf(o.id) >= 0) cls.push("selected");
+    if (struck.indexOf(o.id) >= 0) cls.push("struck");
+    if (revealed) { if (q.correct.indexOf(o.id) >= 0) cls.push("right"); else if (sel.indexOf(o.id) >= 0) cls.push("wrong"); }
+    return '<div class="' + cls.join(" ") + '" data-id="' + esc(o.id) + '"><span class="box-in ' + (q.selectCount > 1 ? "check" : "radio") + '">' + (sel.indexOf(o.id) >= 0 ? "✓" : "") + '</span><span class="letter">' + esc(o.id) + '.</span><span class="otext hl-zone" data-zone="' + esc(o.id) + '">' + ((hl.o || {})[o.id] || esc(o.text)) + '</span><button class="strike" title="Coret opsi ini">abc</button></div>';
+  }).join("");
+  Array.prototype.forEach.call($("options").querySelectorAll(".opt"), function (el) {
+    el.addEventListener("click", function (e) {
+      if (e.target.classList.contains("strike")) { e.stopPropagation(); return toggleStrike(el.dataset.id); }
+      if (String(window.getSelection()).length) return; /* user is selecting text */
+      choose(el.dataset.id);
+    });
+    el.addEventListener("contextmenu", function (e) { e.preventDefault(); toggleStrike(el.dataset.id); });
+  });
+  $("explain").innerHTML = revealed ? explainHtml(q, sel) : "";
+  $("prevBtn").disabled = S.i === 0; $("nextBtn").disabled = S.i === S.questions.length - 1;
+  $("flagBtn").textContent = S.flags[S.i] ? "⚑ Hapus tanda" : "⚑ Tandai untuk ditinjau";
+  var answered = Object.keys(S.answers).length;
+  if (S.mode === "study") {
+    var ok = Object.keys(S.revealed).filter(function (k) { return isCorrect(+k); }).length;
+    $("progressText").textContent = "Benar " + ok + " / " + Object.keys(S.revealed).length;
+  } else $("progressText").textContent = "Dijawab " + answered + " / " + S.questions.length;
+  $("answeredCount").textContent = "Dijawab " + answered + " dari " + S.questions.length + (S.mode === "exam" ? " · ditandai " + Object.keys(S.flags).length : "");
+  renderNav();
+}
+function renderNav() {
+  $("navgrid").innerHTML = S.questions.map(function (q, i) {
+    var c = ["nb"];
+    if (S.mode === "study" && S.revealed[i]) c.push(isCorrect(i) ? "ok" : "bad");
+    else if (S.answers[i] && S.answers[i].length) c.push("answered");
+    if (i === S.i) c.push("current"); if (S.flags[i]) c.push("flagged");
+    return '<button class="' + c.join(" ") + '" data-i="' + i + '">' + (i + 1) + "</button>";
+  }).join("");
+  Array.prototype.forEach.call($("navgrid").querySelectorAll("button"), function (b) { b.addEventListener("click", function () { go(+b.dataset.i); }); });
+}
+function go(i) { S.i = Math.max(0, Math.min(S.questions.length - 1, i)); save(); show("quiz"); render(); }
+function isCorrect(i) { return sameSet(S.answers[i], S.questions[i].correct); }
+function choose(id) {
+  var q = S.questions[S.i];
+  if (S.mode === "study" && S.revealed[S.i]) return;
+  var sel = (S.answers[S.i] || []).slice();
+  if (q.selectCount > 1) {
+    var k = sel.indexOf(id);
+    if (k >= 0) sel.splice(k, 1);
+    else if (sel.length < q.selectCount) sel.push(id);
+    else { $("choose").textContent = "(Pilih " + q.selectCount + " jawaban. Batalkan salah satu pilihan untuk mengganti.)"; return; }
+  } else sel = [id];
+  var st = S.struck[S.i] || []; if (st.indexOf(id) >= 0) st.splice(st.indexOf(id), 1);
+  if (sel.length) S.answers[S.i] = sel; else delete S.answers[S.i];
+  if (S.mode === "study" && sel.length === q.selectCount) S.revealed[S.i] = true;
+  save(); render();
+}
+function toggleStrike(id) {
+  var st = S.struck[S.i] = S.struck[S.i] || [], k = st.indexOf(id);
+  if (k >= 0) st.splice(k, 1);
+  else { st.push(id); var sel = S.answers[S.i]; if (sel && sel.indexOf(id) >= 0 && !(S.mode === "study" && S.revealed[S.i])) { sel.splice(sel.indexOf(id), 1); if (!sel.length) delete S.answers[S.i]; } }
+  save(); render();
+}
+function explainHtml(q, sel) {
+  var ok = sameSet(sel, q.correct);
+  var refs = (q.references || []).filter(function (u) { return /^https?:\/\//.test(u); });
+  return '<div class="explain"><div class="verdict ' + (ok ? "ok" : "bad") + '">' + (ok ? "✔ Benar" : sel && sel.length ? "✘ Salah" : "— Tidak dijawab") + '</div><p>Jawaban benar: <b>' + esc(q.correct.join(", ")) + "</b></p>" +
+    (q.explanation.correct ? '<p><b>Pembahasan jawaban benar</b></p><div class="pre">' + esc(q.explanation.correct) + "</div>" : "") +
+    (q.explanation.incorrect ? '<p style="margin-top:10px"><b>Mengapa opsi lain salah</b></p><div class="pre">' + esc(q.explanation.incorrect) + "</div>" : "") +
+    (refs.length ? '<p style="margin-top:10px"><b>Referensi</b></p><div class="refs">' + refs.map(function (u) { return '<div><a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(u) + "</a></div>"; }).join("") + "</div>" : "") + "</div>";
+}
+
+/* ---------- highlight ---------- */
+function zoneOf(node) { while (node && node !== document.body) { if (node.classList && node.classList.contains("hl-zone")) return node; node = node.parentNode; } return null; }
+function applyHighlight(color) {
+  var sel = window.getSelection();
+  if (!sel.rangeCount || sel.isCollapsed) return false;
+  var range = sel.getRangeAt(0), zones = Array.prototype.filter.call(document.querySelectorAll("#quiz .hl-zone"), function (z) { return range.intersectsNode(z); });
+  if (!zones.length) return false;
+  zones.forEach(function (zone) {
+    var walker = document.createTreeWalker(zone, NodeFilter.SHOW_TEXT), nodes = [], n;
+    while ((n = walker.nextNode())) if (range.intersectsNode(n)) nodes.push(n);
+    nodes.forEach(function (node) {
+      var start = node === range.startContainer ? range.startOffset : 0, end = node === range.endContainer ? range.endOffset : node.length;
+      if (end <= start) return;
+      var mid = node.splitText(start); mid.splitText(end - start);
+      var mark = document.createElement("mark"); mark.className = "hl"; mark.style.background = color;
+      mid.parentNode.insertBefore(mark, mid); mark.appendChild(mid);
+    });
+  });
+  sel.removeAllRanges(); saveHighlights(); return true;
+}
+function saveHighlights() {
+  var h = { q: $("qtext").innerHTML, o: {} };
+  Array.prototype.forEach.call($("options").querySelectorAll(".otext"), function (z) { h.o[z.dataset.zone] = z.innerHTML; });
+  S.hl[S.i] = h; save();
+}
+function renderSwatches() {
+  $("swatches").innerHTML = COLORS.map(function (c) { return '<button class="sw' + (c === hlColor ? " active" : "") + '" style="background:' + c + '" data-c="' + c + '" title="Highlight warna ini"></button>'; }).join(" ");
+  Array.prototype.forEach.call($("swatches").querySelectorAll(".sw"), function (b) {
+    b.addEventListener("mousedown", function (e) { e.preventDefault(); }); /* keep the text selection */
+    b.addEventListener("click", function () { hlColor = b.dataset.c; applyHighlight(hlColor); renderSwatches(); });
+  });
+}
+
+/* ---------- finish & results ---------- */
+function finish(auto) {
+  if (!auto && S.mode === "exam") {
+    var un = S.questions.length - Object.keys(S.answers).length, fl = Object.keys(S.flags).length;
+    if (!confirm((un ? un + " soal belum dijawab. " : "") + (fl ? fl + " soal masih ditandai. " : "") + "Akhiri ujian dan lihat hasil? Jawaban tidak dapat diubah lagi.")) return;
+  }
+  if (!auto && S.mode === "study" && !confirm("Akhiri sesi belajar dan lihat ringkasan?")) return;
+  clearInterval(ticker); S.finished = true; S.auto = !!auto; $("pauseOverlay").classList.add("hidden");
+  store(PROGRESS_KEY, null);
+  var qs = S.mode === "study" ? S.questions.filter(function (q, i) { return S.revealed[i]; }) : S.questions;
+  var idx = S.mode === "study" ? S.questions.map(function (q, i) { return i; }).filter(function (i) { return S.revealed[i]; }) : S.questions.map(function (q, i) { return i; });
+  var correct = idx.filter(isCorrect).length, total = idx.length || 0;
+  var pct = total ? Math.round(correct / total * 10000) / 100 : 0, scaled = total ? Math.round(100 + 900 * correct / total) : 0;
+  var passed = S.mode === "exam" ? scaled >= S.cert.passingScore : null;
+  var domains = {};
+  idx.forEach(function (i) { var d = S.questions[i].domain; domains[d] = domains[d] || { total: 0, correct: 0 }; domains[d].total++; if (isCorrect(i)) domains[d].correct++; });
+  S.result = { idx: idx, correct: correct, total: total, pct: pct, scaled: scaled, passed: passed, domains: domains };
+
+  $("resPill").textContent = S.mode === "exam" ? "HASIL UJIAN" : "RINGKASAN BELAJAR";
+  $("resTitle").textContent = S.cert.code + " · " + S.cert.title;
+  $("resSub").textContent = "Peserta: " + S.candidate + " · " + S.scope + (auto ? " · Waktu habis, dikumpulkan otomatis" : "");
+  $("resScaled").textContent = S.mode === "exam" ? scaled : pct + "%";
+  $("resPassLine").textContent = S.mode === "exam" ? "Skala 100–1000 · lulus " + S.cert.passingScore : "Soal yang dikerjakan";
+  $("resCorrect").textContent = correct + " / " + total; $("resPct").textContent = pct + "%";
+  $("resDuration").textContent = fmt(S.used); $("resPaused").textContent = S.pausedSeconds >= 1 ? "Dijeda " + fmt(S.pausedSeconds) : "";
+  $("resStatus").innerHTML = passed === null ? "—" : passed ? '<span class="pass">LULUS</span>' : '<span class="fail">BELUM LULUS</span>';
+  $("resDomains").innerHTML = Object.keys(domains).map(function (d) { var v = domains[d], p = Math.round(v.correct / v.total * 100); return '<div style="display:flex;justify-content:space-between;gap:10px"><b>' + esc(d) + "</b><span>" + v.correct + "/" + v.total + " (" + p + '%)</span></div><div class="bar"><div style="width:' + p + '%;background:' + (p >= 70 ? "var(--green)" : p >= 50 ? "var(--orange)" : "var(--red)") + '"></div></div>'; }).join("") || '<p class="small">Belum ada soal yang dijawab.</p>';
+  renderResultList("all");
+  show("results");
+
+  saveResult();
+}
+function renderResultList(f) {
+  Array.prototype.forEach.call($("resFilter").querySelectorAll("button"), function (b) { b.classList.toggle("active", b.dataset.f === f); });
+  $("resList").innerHTML = S.result.idx.filter(function (i) { return f === "all" || (f === "wrong" && !isCorrect(i)) || (f === "flagged" && S.flags[i]); }).map(function (i) {
+    var q = S.questions[i], sel = S.answers[i] || [], ok = isCorrect(i);
+    return '<details class="rq"><summary>Soal ' + (i + 1) + " · " + (ok ? '<span class="tag ok">Benar</span>' : sel.length ? '<span class="tag bad">Salah</span>' : '<span class="tag skip">Kosong</span>') + (S.flags[i] ? " ⚑" : "") + ' <span class="small">' + esc(q.domain) + '</span></summary><div class="body"><p class="pre"><b>' + esc(q.question) + "</b></p>" +
+      q.options.map(function (o) { var c = q.correct.indexOf(o.id) >= 0, s = sel.indexOf(o.id) >= 0; return '<div class="opt' + (c ? " right" : s ? " wrong" : "") + '" style="cursor:default"><span class="letter">' + esc(o.id) + '.</span><span class="otext">' + esc(o.text) + "</span>" + (s ? '<span class="small">jawaban Anda</span>' : "") + "</div>"; }).join("") +
+      explainHtml(q, sel) + "</div></details>";
+  }).join("") || '<p class="small">Tidak ada soal untuk filter ini.</p>';
+}
+function saveResult() {
+  var r = S.result;
+  var payload = { saved_at: new Date().toISOString(), candidate: S.candidate.slice(0, 100), cert_code: S.cert.code, cert_title: S.cert.title, mode: S.mode, scope: S.scope.slice(0, 300),
+    total_questions: Math.max(1, r.total), answered: r.idx.filter(function (i) { return (S.answers[i] || []).length; }).length, correct: r.correct, score_pct: r.pct,
+    scaled_score: S.mode === "exam" ? r.scaled : null, passing_score: S.mode === "exam" ? S.cert.passingScore : null, passed: r.passed,
+    duration_seconds: Math.round(S.used), paused_seconds: Math.round(S.pausedSeconds), auto_submitted: !!S.auto, domain_breakdown: r.domains,
+    answers: r.idx.map(function (i) { var q = S.questions[i]; return { pkg: q.pkg, id: q.id, domain: q.domain, selected: S.answers[i] || [], correct: q.correct, ok: isCorrect(i), flagged: !!S.flags[i] }; }) };
+  lastResult = payload;
+  if (!r.total) { $("resSave").textContent = "Tidak disimpan: belum ada soal yang dijawab."; return; }
+  if (BUNDLE) {
+    var all = load(RESULTS_KEY) || []; all.unshift(payload); store(RESULTS_KEY, all.slice(0, 200));
+    $("resSave").textContent = load(RESULTS_KEY) ? "✔ Tersimpan di browser ini. Klik Unduh JSON untuk menyimpan file." : "Gagal menyimpan di browser. Klik Unduh JSON.";
+    return;
+  }
+  fetch("api/results", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(payload) })
+    .then(function (res) { return res.json().then(function (d) { if (!res.ok) throw Error(d.error || res.status); return d; }); })
+    .then(function (d) { $("resSave").textContent = "✔ Tersimpan: results/" + d.file; })
+    .catch(function (e) { $("resSave").textContent = "Gagal menyimpan file hasil: " + e.message + " (jalankan lewat start_server.bat)"; });
+}
+
+/* ---------- review screen ---------- */
+function renderReview(f) {
+  Array.prototype.forEach.call($("reviewScreen").querySelectorAll(".review-filter button"), function (b) { b.classList.toggle("active", b.dataset.f === f); });
+  $("rvList").innerHTML = S.questions.map(function (q, i) { return i; }).filter(function (i) { return f === "all" || (f === "unanswered" && !S.answers[i]) || (f === "flagged" && S.flags[i]); }).map(function (i) {
+    return '<button class="rv" data-i="' + i + '"><b>Soal ' + (i + 1) + (S.flags[i] ? " ⚑" : "") + "</b>" + (S.answers[i] ? "Dijawab: " + esc(S.answers[i].join(", ")) : '<span class="fail">Belum dijawab</span>') + "</button>";
+  }).join("") || '<p class="small">Tidak ada soal untuk filter ini.</p>';
+  Array.prototype.forEach.call($("rvList").querySelectorAll(".rv"), function (b) { b.addEventListener("click", function () { go(+b.dataset.i); }); });
+}
+
+/* ---------- wiring ---------- */
+Array.prototype.forEach.call(document.querySelectorAll(".mode"), function (b) { b.addEventListener("click", function () { setMode(b.dataset.mode); }); });
+$("studyPkg").addEventListener("change", updateDomains);
+$("examPkg").addEventListener("change", updateExamInfo);
+$("startBtn").addEventListener("click", function () {
+  if (load(PROGRESS_KEY) && !confirm("Ada sesi yang belum selesai. Mulai sesi baru akan menghapusnya. Lanjutkan?")) return;
+  start();
+});
+$("resumeBtn").addEventListener("click", function () { S = load(PROGRESS_KEY); if (!S) return renderHistory(); S.paused = S.mode === "exam"; enterQuiz(); });
+$("prevBtn").addEventListener("click", function () { go(S.i - 1); });
+$("nextBtn").addEventListener("click", function () { go(S.i + 1); });
+$("flagBtn").addEventListener("click", function () { if (S.flags[S.i]) delete S.flags[S.i]; else S.flags[S.i] = true; save(); render(); });
+$("pauseBtn").addEventListener("click", function () { pause(true); });
+$("resumeExamBtn").addEventListener("click", function () { pause(false); lastTick = Date.now(); });
+$("reviewBtn").addEventListener("click", function () { renderReview("all"); show("reviewScreen"); });
+$("backToQuiz").addEventListener("click", function () { show("quiz"); render(); });
+Array.prototype.forEach.call($("reviewScreen").querySelectorAll(".review-filter button"), function (b) { b.addEventListener("click", function () { renderReview(b.dataset.f); }); });
+$("finishBtn").addEventListener("click", function () { finish(false); });
+$("finishBtn2").addEventListener("click", function () { finish(false); });
+Array.prototype.forEach.call($("resFilter").querySelectorAll("button"), function (b) { b.addEventListener("click", function () { renderResultList(b.dataset.f); }); });
+$("againBtn").addEventListener("click", function () { S = null; renderHistory(); show("start"); });
+$("downloadBtn").addEventListener("click", function () {
+  if (!lastResult) return;
+  var d = new Date(lastResult.saved_at), pad = function (n) { return String(n).padStart(2, "0"); };
+  var stamp = d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate()) + "_" + pad(d.getHours()) + pad(d.getMinutes()) + pad(d.getSeconds());
+  downloadJson(stamp + "_" + lastResult.cert_code + "_" + lastResult.mode + ".json", lastResult);
+});
+$("printBtn").addEventListener("click", function () { Array.prototype.forEach.call(document.querySelectorAll("details.rq"), function (d) { d.open = true; }); window.print(); });
+$("hlBtn").addEventListener("mousedown", function (e) { e.preventDefault(); });
+$("hlBtn").addEventListener("click", function () { applyHighlight(hlColor); });
+$("customColor").addEventListener("input", function () { hlColor = this.value; renderSwatches(); });
+$("customColor").addEventListener("change", function () { applyHighlight(hlColor); });
+$("hlClear").addEventListener("click", function () { delete S.hl[S.i]; save(); render(); });
+document.addEventListener("mouseup", function (e) {
+  if (!$("autoHl").checked || !S || $("quiz").classList.contains("hidden")) return;
+  if (zoneOf(e.target)) setTimeout(function () { applyHighlight(hlColor); }, 0);
+});
+document.addEventListener("keydown", function (e) {
+  if (!S || $("quiz").classList.contains("hidden") || S.paused || /input|select|textarea/i.test(e.target.tagName)) return;
+  if (e.key === "ArrowRight") go(S.i + 1); else if (e.key === "ArrowLeft") go(S.i - 1);
+});
+window.addEventListener("beforeunload", function () { save(); });
+
+/* ---------- protected mode: decrypt bank.enc.json (built by build_protected.py) ---------- */
+function b64bytes(s) { var bin = atob(s), out = new Uint8Array(bin.length); for (var i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i); return out; }
+function bytesB64(buf) { var b = new Uint8Array(buf), s = ""; for (var i = 0; i < b.length; i++) s += String.fromCharCode(b[i]); return btoa(s); }
+function deriveKey(password) {
+  return crypto.subtle.importKey("raw", new TextEncoder().encode(password), "PBKDF2", false, ["deriveKey"]).then(function (base) {
+    return crypto.subtle.deriveKey({ name: "PBKDF2", salt: b64bytes(ENC.salt), iterations: ENC.iterations, hash: "SHA-256" }, base, { name: "AES-GCM", length: 256 }, true, ["decrypt"]);
+  });
+}
+function decryptWith(key) {
+  return crypto.subtle.decrypt({ name: "AES-GCM", iv: b64bytes(ENC.iv) }, key, b64bytes(ENC.data)).then(function (plain) {
+    var stream = new Blob([plain]).stream().pipeThrough(new DecompressionStream("gzip"));
+    return new Response(stream).json();
+  });
+}
+function rememberedKey() {
+  var raw = null; try { raw = sessionStorage.getItem(KEY_STORE) || localStorage.getItem(KEY_STORE); } catch (e) {}
+  if (!raw) return Promise.reject(Error("no key"));
+  var saved = JSON.parse(raw);
+  if (saved.salt !== ENC.salt) return Promise.reject(Error("stale key"));
+  return crypto.subtle.importKey("raw", b64bytes(saved.key), "AES-GCM", true, ["decrypt"]);
+}
+function keepKey(key, remember) {
+  return crypto.subtle.exportKey("raw", key).then(function (raw) {
+    var v = JSON.stringify({ salt: ENC.salt, key: bytesB64(raw) });
+    try { sessionStorage.setItem(KEY_STORE, v); if (remember) localStorage.setItem(KEY_STORE, v); } catch (e) {}
+  });
+}
+function forgetKey() { try { sessionStorage.removeItem(KEY_STORE); localStorage.removeItem(KEY_STORE); } catch (e) {} }
+function unlocked(bundle) {
+  BUNDLE = bundle; $("logoutBtn").classList.remove("hidden");
+  $("history").previousElementSibling.textContent = "Riwayat di browser ini";
+  init();
+}
+
+function init() {
+  show("start"); renderHistory();
+  loadManifest().then(function (m) { manifest = m; renderCerts(); $("topInfo").textContent = m.certs.map(function (c) { return c.code; }).join(" · "); })
+    .catch(function (e) { $("certList").innerHTML = '<p class="fail">' + esc(e.message) + "</p>"; });
+}
+$("loginForm").addEventListener("submit", function (e) {
+  e.preventDefault();
+  var pw = $("password").value; if (!pw) return;
+  $("loginBtn").disabled = true; $("loginStatus").textContent = "Membuka…";
+  var key;
+  deriveKey(pw).then(function (k) { key = k; return decryptWith(k); })
+    .then(function (bundle) { return keepKey(key, $("remember").checked).then(function () { $("password").value = ""; unlocked(bundle); }); })
+    .catch(function () { $("loginStatus").textContent = "Password salah."; $("password").select(); })
+    .then(function () { $("loginBtn").disabled = false; });
+});
+$("logoutBtn").addEventListener("click", function () {
+  if (S && !S.finished) save();
+  forgetKey(); location.reload();
+});
+
+renderSwatches();
+fetch("bank.enc.json", { cache: "no-store" }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }).then(function (enc) {
+  if (!enc) return init(); /* local mode: plain manifest.json + server.py */
+  ENC = enc;
+  if (!window.crypto || !crypto.subtle || typeof DecompressionStream === "undefined") { show("login"); $("loginStatus").textContent = "Browser ini tidak mendukung dekripsi. Gunakan Chrome, Edge, Firefox, atau Safari terbaru."; return; }
+  rememberedKey().then(decryptWith).then(unlocked).catch(function () { forgetKey(); show("login"); $("password").focus(); });
+});
+</script>
+</body>
+</html>
